@@ -1,0 +1,181 @@
+[
+  {
+    "id": "TC-01",
+    "title": "Variation applies on the cart (Check-Out button found inside the code's 15s wait)",
+    "pass": true,
+    "detail": "combo=2, applied=true, VWO ran at 2462ms, Check-Out appeared 10415ms later (limit 15000ms)",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-cart.png"
+    ]
+  },
+  {
+    "id": "TC-02",
+    "title": "\"Your cart\" heading: bold navy #002B49 sans, 32px (24px mobile) per wireframe/v6.css",
+    "pass": false,
+    "detail": "{\"text\":\"Your cart\",\"family\":\"LexiaRegular\",\"size\":\"32px\",\"weight\":\"700\",\"color\":\"rgb(0, 43, 73)\"}",
+    "shots": []
+  },
+  {
+    "id": "TC-03",
+    "title": "Table = Item · Quantity · Amount, rows/amount/total match eWeb ($50, qty 1, Total (USD) $50)",
+    "pass": true,
+    "detail": "heads=[\"Item\",\"Quantity\",\"Amount\"] rows=[[\"AFP Webinar: Optimizing DPO: A Strategic Approach to Working Capital (12/02/2026)\",\"1\",\"$50\",\"\"]] total=Total (USD)$50 grid=[{\"net\":\"50.00\",\"item\":\"AFP Webinar: Optimizing DPO: A Strategic Approach to Working Capital (12/02/2026)\",\"disc\":\"0.00\",\"ship\":\"0.00\",\"tax\":\"0.00\",\"qty\":\"1.00\"}] inv={\"total\":\"50.00\",\"net\":\"50.00\",\"disc\":\"0.00\",\"tax\":\"0.00\",\"ship\":\"0.00\"}",
+    "shots": []
+  },
+  {
+    "id": "TC-04",
+    "title": "Zero Discount / Shipping / Tax are not shown",
+    "pass": true,
+    "detail": "extra total lines=[]",
+    "shots": []
+  },
+  {
+    "id": "TC-05",
+    "title": "Original cart grid, Cart Total, Discounts, Cancel, Check-Out, tab row, MORE and footer hidden; new CTA shown",
+    "pass": true,
+    "detail": "{\"header\":false,\"grid\":false,\"cartTotal\":false,\"discounts\":false,\"cancel\":false,\"checkout\":false,\"footer\":false,\"tabs\":false,\"more\":false}",
+    "shots": []
+  },
+  {
+    "id": "TC-06",
+    "title": "\"Need help?\" footer: copy per wireframe, email goes to AFP's real customerservice@financialprofessionals.org",
+    "pass": false,
+    "detail": "links=[\"mailto:customerservice@financeprofessionals.org\",\"tel:+13019072862\"] | Need help? Email customerservice@financeprofessionals.org or call +1 301-907-2862 Customer service hours (ET): Monday–Thursday: 8:30 a.m. to 5:00 p.m. Friday: 8:30 a.m. to 1:00 p.m. Closed on U.S. federal holidays.",
+    "shots": []
+  },
+  {
+    "id": "TC-07",
+    "title": "Header shows \"My Account ⌄\" + cart icon (wireframe title case), MORE removed",
+    "pass": true,
+    "detail": "acct={\"text\":\"My Account\",\"visible\":true} cart={\"visible\":true,\"img\":\"https://v2.crocdn.com/AFP/test38/cart.svg\"}",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-header.png"
+    ]
+  },
+  {
+    "id": "TC-24",
+    "title": "Mobile: tapping \"My Account\" opens the account menu",
+    "pass": true,
+    "detail": "shown: [\"My profile\",\"Email preferences\",\"My purchases\",\"Logout\"]",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-account-tap.png"
+    ]
+  },
+  {
+    "id": "TC-10",
+    "title": "Non-member sees the blue alert (copy per wireframe); \"View membership benefits\" opens /membership/explore-membership/join in a new tab",
+    "pass": true,
+    "detail": "Not an AFP member or need to renew? Add membership to see your updated cart total with any eligible member discounts. Get 12 months of benefits for $545, including webinars, workshop recordings and research. Add AFP membership · $545 View membership benefits | {\"href\":\"https://www.financialprofessionals.org/membership/explore-membership/join?__hstc=140697453.7f5d8b4828f88c669691fe254c0ca846.1794567999975.1794567999975.1794567999975.1&__hssc=140697453.4.1794567999975&__hsfp=f5eb3597b6718664ff808117db2977a1\",\"target\":\"_blank\",\"rel\":\"noopener\",\"text\":\"View membership benefits\"}",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-alert.png"
+    ]
+  },
+  {
+    "id": "TC-11",
+    "title": "\"Have a discount code?\" hides the field until clicked; click reveals it and focuses the input",
+    "pass": true,
+    "detail": "before hidden=true, after={\"hidden\":false,\"expanded\":\"true\",\"focused\":true}",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-discount-open.png"
+    ]
+  },
+  {
+    "id": "TC-12",
+    "title": "Invalid discount code: eWeb error shown under the field in red, field stays open",
+    "pass": true,
+    "detail": "{\"text\":\"Please enter a valid discount code.\",\"error\":true,\"color\":\"rgb(217, 45, 32)\",\"fieldOpen\":true,\"siteErr\":[\"LabelMessageTop:Please enter a valid discount code.:false\",\"LabelMessage:Please enter a valid discount code.:false\"]}",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-discount-invalid.png"
+    ]
+  },
+  {
+    "id": "TC-13",
+    "title": "\"Continue to checkout\" fires the original Check-Out button (spied + cancelled, no checkout started)",
+    "pass": true,
+    "detail": "Check-Out clicks seen=1, still on WebCode=AFPCOE&inv_cst_key=91a3489f-498c-4fa1-b015-0217fcff1ae1&Reg_evt_key=49f7d1b3-854f-4419-a760-9122ddce59b5&Site=afp",
+    "shots": []
+  },
+  {
+    "id": "TC-14",
+    "title": "\"Add AFP membership · $545\" adds the membership (same as control's Membership link); alert then hides",
+    "pass": true,
+    "detail": "rows=[[\"AFP Webinar: Optimizing DPO: A Strategic Approach to Working Capital (12/02/2026)\",\"1\",\"$0\",\"\"],[\"AFP Membership Package\",\"1\",\"$545\",\"\"]] total=Total (USD)$545 alertVisible=false",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-after-add-membership.png"
+    ]
+  },
+  {
+    "id": "TC-15",
+    "title": "Bin icon removes that line (membership); webinar back to $50 and the alert returns",
+    "pass": true,
+    "detail": "rows=[[\"AFP Webinar: Optimizing DPO: A Strategic Approach to Working Capital (12/02/2026)\",\"1\",\"$50\",\"\"]] total=Total (USD)$50 alert=true",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-after-remove-membership.png"
+    ]
+  },
+  {
+    "id": "TC-16",
+    "title": "Removing the last item shows \"Your shopping cart is empty.\" with table, alert, discount and CTA hidden",
+    "pass": true,
+    "detail": "applied=true empty=true alert=false cta=false rows=0",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-empty.png"
+    ]
+  },
+  {
+    "id": "TC-17",
+    "title": "Mobile: no horizontal overflow on the cart",
+    "pass": true,
+    "detail": "scrollWidth - innerWidth = 0px",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-cart.png"
+    ]
+  },
+  {
+    "id": "TC-18",
+    "title": "Variation does not touch other eWeb pages (My Info, Event Registration)",
+    "pass": true,
+    "detail": "My Info: class=false cart=false help=false acct=\"MENU\" ; Event Registration: class=false cart=false help=false acct=\"MENU\"",
+    "shots": [
+      "mobile-chrome-pixel-5-/v-other-my-info.png",
+      "mobile-chrome-pixel-5-/v-other-event-registration.png"
+    ]
+  },
+  {
+    "id": "TC-19",
+    "title": "No JS errors from cre-t-38",
+    "pass": true,
+    "detail": "all page errors: []",
+    "shots": []
+  },
+  {
+    "id": "INFO-GOALS",
+    "title": "VWO goals defined on exp 87",
+    "pass": true,
+    "detail": "{\"goals\":[\"1:CUSTOM_GOAL:\",\"2:CUSTOM_GOAL:\",\"3:CUSTOM_GOAL:\",\"4:CUSTOM_GOAL:\",\"5:CUSTOM_GOAL:.cre-t-38-checkout\",\"6:CUSTOM_GOAL:#WizardContentTable [value=\\\"Cancel\\\"]\",\"7:CUSTOM_GOAL:.cre-t-38-apply , #ExtensionApplyDiscountButton[value=\\\"apply\\\"]\",\"8:CUSTOM_GOAL:.cre-t-38-discount-toggle\",\"9:CUSTOM_GOAL:.cre-t-38-add-membership\",\"10:CUSTOM_GOAL:.cre-t-38-benefits\",\"11:CUSTOM_GOAL:.cre-t-38-remove\",\"12:CUSTOM_GOAL:[aria-label=\\\"Open Mobile Menu\\\"]\",\"13:CUSTOM_GOAL:.dropdown-menu li:nth-child(1) .cre-t-38-account-link , #eWebFrameWorkTopRow [title*=\\\"Link to My Information\\\"]\",\"14:CUSTOM_GOAL:.dropdown-menu li:nth-child(2) .cre-t-38-account-link , #eWebFrameWorkTopRow [title*=\\\"Link to email preferences\\\"]\",\"15:CUSTOM_GOAL:.dropdown-menu li:nth-child(3) .cre-t-38-account-link , #eWebFrameWorkTopRow [title=\\\"Transactions\\\"]\",\"16:CUSTOM_GOAL:.dropdown-menu:has(.cre-t-38-account-link) li:nth-child(4) , #eWebFrameWorkTopRow [title*=\\\"Logged in Membership\\\"]\",\"17:CUSTOM_GOAL:\",\"18:CUSTOM_GOAL:\"],\"others\":[]}",
+    "shots": []
+  },
+  {
+    "id": "TC-20",
+    "title": "Control: original cart (grid, Cart Total, Discounts, Cancel + Check-Out, tab row, footer), no cre-t-38 markup",
+    "pass": false,
+    "detail": "combo=undefined applied=false old={\"header\":false,\"grid\":false,\"cartTotal\":false,\"discounts\":false,\"cancel\":false,\"checkout\":false,\"footer\":false,\"tabs\":false,\"more\":false}",
+    "shots": [
+      "mobile-chrome-pixel-5-/c-cart.png"
+    ]
+  },
+  {
+    "id": "TC-21",
+    "title": "Control \"Membership\" link (what the variation button replicates) exists",
+    "pass": false,
+    "detail": "href=null",
+    "shots": []
+  },
+  {
+    "id": "TC-22",
+    "title": "Checkout spy sanity: control Check-Out click is captured and cancelled",
+    "pass": false,
+    "detail": "ReturnUrl=https%3a%2f%2feweb.afponline.org%2feweb%2fDynamicPage.aspx%3fWebCode%3dAFPCOE%26inv_cst_key%3d91a3489f-498c-4fa1-b015-0217fcff1ae1%26Reg_evt_key%3d49f7d1b3-854f-4419-a760-9122ddce59b5%26Site%3dafp%26_n%3d2681&Site=afp",
+    "shots": []
+  }
+]

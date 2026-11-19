@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thumbtack Optimizely Check</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --surface: #ffffff; --text: #1d1d1b; --muted: #5f5f5a; --border: #e2e2dd;
+    --ok: #1f7a4a; --ok-bg: #e6f4ec; --warn: #9a5b00; --warn-bg: #fdf1dc;
+    --bad: #b3261e; --bad-bg: #fbe7e5; --info: #24539b; --info-bg: #e7eefa; --code-bg: #f0f0ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161615; --surface: #1f1f1d; --text: #ececE8; --muted: #a3a39c; --border: #33332f;
+      --ok: #6fcf97; --ok-bg: #16301f; --warn: #f2b35a; --warn-bg: #33270f; --bad: #f2867c; --bad-bg: #3a1a17;
+      --info: #8fb4f0; --info-bg: #182640; --code-bg: #2a2a27;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #161615; --surface: #1f1f1d; --text: #ececE8; --muted: #a3a39c; --border: #33332f;
+    --ok: #6fcf97; --ok-bg: #16301f; --warn: #f2b35a; --warn-bg: #33270f; --bad: #f2867c; --bad-bg: #3a1a17;
+    --info: #8fb4f0; --info-bg: #182640; --code-bg: #2a2a27;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 36px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 20px 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+  .verdict { border-left: 5px solid var(--ok); }
+  .verdict strong { color: var(--ok); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+  .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+  .stat .label { color: var(--muted); font-size: 13px; }
+  .stat .value { font-size: 17px; font-weight: 600; margin-top: 2px; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--code-bg); font-weight: 600; }
+  tr:last-child td { border-bottom: none; }
+  .pill { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .ok { color: var(--ok); background: var(--ok-bg); }
+  .warn { color: var(--warn); background: var(--warn-bg); }
+  .bad { color: var(--bad); background: var(--bad-bg); }
+  .info { color: var(--info); background: var(--info-bg); }
+  code { background: var(--code-bg); padding: 1px 5px; border-radius: 4px; font-size: 13px; word-break: break-word; }
+  ul, ol { padding-left: 22px; } li { margin: 4px 0; }
+  .muted { color: var(--muted); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Thumbtack: Optimizely Security Incident Check</h1>
+<p class="meta">Checked 17 Nov 2026 · Brillmark QA · Projects: Edge <code>21098500546</code> and Web <code>20611073899</code> (account <code>20611073899</code>)</p>
+
+<div class="card verdict">
+  <strong>Result: clean as of 17 Nov 2026.</strong> None of the published attack indicators appear in Thumbtack's current Optimizely Edge or Web code, and no unexpected domains were found.
+  <br><span class="muted">This shows the state <em>today</em>. Optimizely says it removed injected code by about 21:52 UTC on 16 Nov, so it doesn't show whether Thumbtack was affected during the attack window. See "Still open" below.</span>
+</div>
+
+<div class="grid">
+  <div class="stat"><div class="label">Edge Project JS</div><div class="value"><span class="pill ok">Clean</span></div></div>
+  <div class="stat"><div class="label">Edge bundle on /pro (2.4 MB)</div><div class="value"><span class="pill ok">Clean</span></div></div>
+  <div class="stat"><div class="label">Web snippet 20611073899.js</div><div class="value"><span class="pill ok">Clean</span></div></div>
+  <div class="stat"><div class="label">Payment pages</div><div class="value"><span class="pill warn">Not checked</span></div></div>
+  <div class="stat"><div class="label">16 Nov attack window</div><div class="value"><span class="pill warn">Unknown</span></div></div>
+</div>
+
+<h2>1. The incident</h2>
+<p>Sources: Optimizely status page (status.optimizely.com, "Web Experimentation Security Incident", status Monitoring as of 17 Nov 01:02 UTC) and Report URI's write-up, "World's largest brands infected with malware via Optimizely".</p>
+<ul>
+  <li><strong>What happened:</strong> on 16 Nov 2026 an attacker wrote a loader into the <em>Project JavaScript</em> field of 188 Optimizely snippets belonging to 178 organisations. That field runs on every page of a site. The code was served from <code>cdn.optimizely.com</code> with a valid certificate. How the attacker got write access is not public.</li>
+  <li><strong>What the code did:</strong> swapped crypto wallet addresses, skimmed card details from the site's own forms (from 13:43 UTC; hosted payment iframes were not affected), stole cookies and page screenshots, and served exploit chains to iPhone and iPad visitors.</li>
+  <li><strong>Timeline (UTC, 16 Nov):</strong> first injection 04:21 · card skimmer added 13:43 · mass cleanup 20:40–21:10 · all but one snippet clean by 21:52.</li>
+  <li><strong>Unrelated, lower-impact issue:</strong> a partial outage in Optimizely Recommendations tracking and reporting. It doesn't affect Thumbtack's experiments.</li>
+</ul>
+
+<h2>2. What we checked</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>#</th><th>Check</th><th>How</th><th>Result</th></tr>
+  <tr><td>1</td><td>Incident confirmed</td><td>Read the Optimizely status page directly</td><td><span class="pill info">Confirmed</span></td></tr>
+  <tr><td>2</td><td>Scripts loaded on <code>/pro</code></td><td>Opened the page in Chrome (through VPN) and listed every script and network domain</td><td><span class="pill ok">Expected only</span></td></tr>
+  <tr><td>3</td><td>Edge bundle compared with the saved 22 Oct copy</td><td>Downloaded the bundle with Playwright, compared domains and risky code patterns, and read the code around every new domain</td><td><span class="pill ok">Explained</span></td></tr>
+  <tr><td>4</td><td>Attack indicators in the Edge bundle</td><td>Searched for every indicator in the Report URI article</td><td><span class="pill ok">0 hits</span></td></tr>
+  <tr><td>5</td><td>Edge Project JS review</td><td>Read the full code line by line</td><td><span class="pill ok">Clean</span> <span class="pill warn">Bugs</span></td></tr>
+  <tr><td>6</td><td>Web Project JS review</td><td>Read the full code line by line</td><td><span class="pill ok">Clean</span> <span class="pill warn">Bugs</span></td></tr>
+  <tr><td>7</td><td>Live Web snippet <code>cdn.optimizely.com/js/20611073899.js</code></td><td>Downloaded it and checked the revision, Project JS, domains and indicators</td><td><span class="pill ok">Clean</span></td></tr>
+</table>
+</div>
+
+<h3>Attack indicators searched for (0 found)</h3>
+<p><code>1688360.cc</code> <code>webshell.lol</code> <code>linkforge.cc</code> <code>.icu</code> domains <code>track.js</code> <code>card.php</code> <code>hit.php</code> <code>html2canvas</code> <code>atob(</code> <code>window._k7</code> <code>window.__k7b</code> <code>data-channel-code="02111110"</code> <code>BIGNIAO</code></p>
+
+<h2>3. Findings in detail</h2>
+
+<h3>Edge setup (project 21098500546)</h3>
+<ul>
+  <li>Loaded on <code>/pro</code> through Thumbtack's proxy <code>optimizely.thumbtack.com/edge-client/v1/20611073899/21098500546</code>, plus <code>cdn.optimizely.com</code>.</li>
+  <li>Active experiments seen: <code>6329439777193984</code>, <code>6154131621019648</code> (TTOD), <code>5870164508409856</code>.</li>
+  <li>Other domains on the page are the usual analytics and ad services: Google, Facebook, TikTok, Reddit, Bing, Pinterest, New Relic, Branch, Propensity and Genesys. Propensity is written into Thumbtack's own page HTML, not added by Optimizely.</li>
+</ul>
+<p>Every domain that is new compared with the 22 Oct copy was checked and explained:</p>
+<div class="table-wrap">
+<table>
+  <tr><th>Found</th><th>What it is</th><th>Verdict</th></tr>
+  <tr><td><code>9v3dpmup32.execute-api.us-west-2.amazonaws.com/dev/</code></td><td>The Brillmark "TT: Exit Intent V2" <em>Request a call</em> form, which sends name, phone and email. It's also in the older <code>ttod-recon/live-bundle.js</code>, so it predates the incident.</td><td><span class="pill ok">Ours, legitimate</span></td></tr>
+  <tr><td><code>bm-test-dev.s3…</code>, <code>d27c6j8064skg9.cloudfront.net</code></td><td>Brillmark test images (exit intent, testimonials, Qualified Leads)</td><td><span class="pill ok">Ours</span></td></tr>
+  <tr><td><code>unpkg.com/swiper@7</code></td><td>Carousel library used by our tests; in the October copy too</td><td><span class="pill ok">Expected</span></td></tr>
+  <tr><td><code>fastly.picsum.photos</code></td><td>Placeholder profile photos in a roofing testimonials test</td><td><span class="pill ok">Harmless</span></td></tr>
+  <tr><td><code>eval(</code>, <code>fromCharCode</code></td><td>Optimizely's standard library code</td><td><span class="pill ok">Standard</span></td></tr>
+  <tr><td>Experiment "TEST - CP doconnor"</td><td>A test set up by Thumbtack's own team</td><td><span class="pill ok">Normal</span></td></tr>
+</table>
+</div>
+
+<h3>Web snippet (project 20611073899)</h3>
+<ul>
+  <li>Live revision <strong>2280</strong> matches the code the client shared. The Project JS has only the login-status check and the TT-182 cookie block, with nothing added.</li>
+  <li><strong>No experiments</strong> (<code>"layers": []</code>), no pages and no audiences. It has one event (<code>request_submit</code>) and one attribute (<code>persistent_id</code>).</li>
+  <li>The only domains it can contact belong to Optimizely: <code>cdn</code>, <code>logx</code>, <code>rum</code>, <code>prediction.cmab</code>, <code>app</code> and <code>develrc-app</code> (visual editor), and <code>a20611073899.cdn</code> (cross-domain storage). The <code>localhost:9888</code> address is Optimizely's own developer switch for its editor and only turns on with a special cookie.</li>
+</ul>
+
+<h2>4. Code issues found (not security)</h2>
+<div class="table-wrap">
+<table>
+  <tr><th>Severity</th><th>Where</th><th>Issue</th><th>Fix</th></tr>
+  <tr><td><span class="pill bad">High</span></td><td>Edge, test 158/160 code</td><td>If a keyword page's path isn't in <code>urlobject</code>, or has a trailing slash, <code>urlobject[pagePath].includes()</code> crashes. The error is caught, so <strong>neither test 158 nor test 160 activates</strong> on that page.</td><td><code>var ids = urlobject[pagePath.replace(/\/$/, '')] || [];</code></td></tr>
+  <tr><td><span class="pill bad">High</span></td><td>Edge, GA events</td><td><code>trackGAEvent</code> uses Universal Analytics (<code>ga.getAll()</code>), which Google has shut down, so all "Competitive Advantage V2" click events are lost.</td><td>Move to GA4 or <code>dataLayer.push</code></td></tr>
+  <tr><td><span class="pill warn">Medium</span></td><td>Edge and Web</td><td>The two versions disagree on who is logged in. Web counts <code>ll_remember_me</code> <em>or</em> <code>remember_me</code>; Edge counts only <code>ll_remember_me</code> and actively removes the class otherwise. The <code>logged_in_users</code> class flips depending on which script runs last.</td><td>Use the same cookie check in both</td></tr>
+  <tr><td><span class="pill warn">Medium</span></td><td>Edge, service-page trigger</td><td>The "exit intent" timer never resets on user activity, so it fires on any mouse movement 30 seconds after load. It never fires on phones, which have no <code>mousemove</code>.</td><td>Reset the timer on activity and add a touch trigger</td></tr>
+  <tr><td><span class="pill warn">Medium</span></td><td>Edge, top level</td><td>The second <code>waitForElement</code> and <code>getCookie</code>, plus <code>urlobject</code>, <code>url</code>, <code>match</code> and <code>kwId</code>, become global variables that can clash with the site or other tests.</td><td>Wrap them in an IIFE</td></tr>
+  <tr><td><span class="pill info">Low</span></td><td>Edge and Web</td><td>The TT-182 block is duplicated in both projects. The Web version pushes to <code>optimizelyEdge</code>, so on its own it does nothing.</td><td>Keep it in Edge only</td></tr>
+  <tr><td><span class="pill info">Low</span></td><td>Edge</td><td>The non-service-page idle timer activates <code>exit_intent_excluding_</code> after 5 seconds without activity, which makes the mouse-leave handler largely pointless. Listeners can also stack up if the dataLayer event fires more than once.</td><td>Confirm this is intended</td></tr>
+  <tr><td><span class="pill info">Low</span></td><td>Edge</td><td>Brittle selectors and matching: an auto-generated class <code>.Fu-ioshlo_Bv6bF9AaQbF</code>, a loose <code>regex</code> string, and <code>indexOf("/pro")</code> also matches <code>/pros…</code>.</td><td>Tighten them</td></tr>
+</table>
+</div>
+
+<h2>5. Still open: actions for the client</h2>
+<ol>
+  <li><strong>Did Optimizely notify Thumbtack?</strong> Affected account owners were contacted directly.</li>
+  <li><strong>Check change history</strong> for both projects (Web <code>20611073899</code>, Edge <code>21098500546</code>) on <strong>16 Nov 2026</strong>. Look for Project JS or experiment edits nobody made on purpose, especially any containing <code>atob(</code> or an unfamiliar script URL.</li>
+  <li><strong>Change credentials:</strong> review users, API tokens and integrations with write access to Optimizely.</li>
+  <li><strong>If affected:</strong> treat card data typed into Thumbtack's own forms on 16 Nov as possibly stolen, change secrets held in cookies that page scripts can read, and consider notifying customers.</li>
+  <li><strong>Payment pages:</strong> confirm whether the Optimizely snippet loads on logged-in checkout or payment pages. We couldn't check without a login.</li>
+  <li><strong>Consider removing the Web snippet:</strong> it runs no experiments and duplicates Edge logic, so removing it gives an attacker one less way in. Confirm first that nothing depends on <code>logged_in_users</code> or <code>request_submit</code>.</li>
+  <li><strong>Longer term:</strong> a strict Content Security Policy (<code>script-src</code>, <code>connect-src</code>, no <code>'unsafe-eval'</code>, with reporting turned on) blocked this attack on the sites that had one. Allowing <code>cdn.optimizely.com</code> alone gave no protection.</li>
+  <li><strong>Separate note:</strong> the exit-intent form sends visitor name, phone and email to an AWS endpoint whose address ends in <code>/dev/</code>. Confirm that's the intended live endpoint.</li>
+</ol>
+
+<h2>6. Limits of this check</h2>
+<ul>
+  <li>This is a point-in-time check from 17 Nov 2026. It can't show what was served during the 16 Nov attack window.</li>
+  <li>Only the logged-out <code>/pro</code> page was loaded. Other templates and logged-in pages weren't checked.</li>
+  <li>Thumbtack's bot protection blocks automated browsers without the VPN, so the browser checks ran through the VPN.</li>
+</ul>
+
+<footer>
+  Supporting files (local scratchpad): <code>tt-incident-check.js</code> (comparison script), <code>tt-live-bundle-2026-11-17.js</code> (Edge bundle), <code>tt-web-20611073899.js</code> (Web snippet). October baseline: <code>my-playwright-project/testing/ttod-recon/r2/live-bundle.js</code>.
+</footer>
+
+</main>
+</body>
+</html>

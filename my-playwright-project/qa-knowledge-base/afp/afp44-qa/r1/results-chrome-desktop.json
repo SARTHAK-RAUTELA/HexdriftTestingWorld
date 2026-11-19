@@ -1,0 +1,236 @@
+[
+  {
+    "id": "TC-01",
+    "title": "Variation applied: new pricing section inserted once in place of the old top blocks (intro, Pricing heading, table, CTAs, Affirm)",
+    "pass": true,
+    "detail": "combo=2, sections=1, visible=true, hidden={\"intro\":true,\"heading\":true,\"table\":true,\"ctas\":true,\"affirm\":true}",
+    "shots": [
+      "chrome-desktop/v-1440-top.png",
+      "chrome-desktop/v-section.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-02",
+    "title": "Title (single H1), meta line and intro copy match the wireframe",
+    "pass": true,
+    "detail": "title=\"Register for the FP&A Forum\" (H1, kepler-std-semicondensed-dis 48px, rgb(0, 43, 73), font loaded=true), visible H1s=1; meta=\"March 22–24, 2027 · Hyatt Regency, 601 Loyola Avenue, New Orleans, LA\"; intro=\"Join 500+ finance professionals for three days of learning and networking, with sessions, hands-on workshops, keynotes and meals included in full-event registration.\"",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-03",
+    "title": "\"Pricing\" subtitle + orange callout (cream bg, orange left border)",
+    "pass": true,
+    "detail": "subtitle=\"Pricing\", callout=\"Register by December 11 to save $200 on full-event registration.\", bg=rgb(254, 241, 226), border=rgb(251, 143, 46)",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-04",
+    "title": "Table header: 5 columns + grey sub-labels on navy (#002B49)",
+    "pass": true,
+    "detail": "Registration Deadline | Insider / Attended the Forum in 2025 or 2026 | Member or FPAC / AFP member or FPAC credential holder | Team / 2+ attendees from the same company | Non-Member",
+    "shots": [
+      "chrome-desktop/v-table.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-05",
+    "title": "All 12 prices equal the live control table (read dynamically, not hard-coded)",
+    "pass": true,
+    "detail": "control=[[\"$985\",\"$1,185\",\"$985\",\"$1,385\"],[\"$1,185\",\"$1,385\",\"$1,185\",\"$1,585\"],[\"$1,385\",\"$1,585\",\"$1,385\",\"$1,785\"]] variation=[[\"$985\",\"$1,185\",\"$985\",\"$1,385\"],[\"$1,185\",\"$1,385\",\"$1,185\",\"$1,585\"],[\"$1,385\",\"$1,585\",\"$1,385\",\"$1,785\"]]",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-06",
+    "title": "Row labels — row 3 must read \"Register after February 19 and onsite\" (client answer)",
+    "pass": false,
+    "detail": "got [\"Register by December 11\",\"Register by February 19\",\"Register after February 19\"]; expected [\"Register by December 11\",\"Register by February 19\",\"Register after February 19 and onsite\"]",
+    "shots": [],
+    "severity": "High"
+  },
+  {
+    "id": "TC-07",
+    "title": "Early-bird row: light-blue bg, bold text, green \"Save $X\" badge; other rows white",
+    "pass": true,
+    "detail": "row1 bg=rgb(231, 241, 248) font=GothamNarrowBold, badge={\"text\":\"Save $200\",\"bg\":\"rgb(59, 122, 71)\",\"color\":\"rgb(255, 255, 255)\"}, other rows=rgb(255, 255, 255),rgb(255, 255, 255)",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-08",
+    "title": "Primary CTA reads \"Register Now & Save $400\" (client confirmed $400, not Figma $200)",
+    "pass": false,
+    "detail": "register=\"Register Now & Save $200\", team=\"Register Your Team\"",
+    "shots": [
+      "chrome-desktop/v-actions.png"
+    ],
+    "severity": "High"
+  },
+  {
+    "id": "TC-09",
+    "title": "One savings figure on the page (callout, badge, top CTA, bottom \"Register Now and Save\" CTA)",
+    "pass": false,
+    "detail": "callout=\"Register by December 11 to save $200 on full-event registration.\", badge=\"Save $200\", CTA=\"Register Now & Save $200\", bottom CTA(s)=[\"REGISTER NOW AND SAVE $400\"] → amounts [\"200\",\"200\",\"200\",\"400\"]",
+    "shots": [],
+    "severity": "Medium"
+  },
+  {
+    "id": "TC-10",
+    "title": "Footnote copy, right-aligned under the table",
+    "pass": true,
+    "detail": "\"Full-event registration. All prices are per person.\", align=right",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-11",
+    "title": "Register CTA → eWeb FPAForumMbrRedirector, Team CTA → DocuSign PowerForm (same as control)",
+    "pass": true,
+    "detail": "register=https://eweb.afponline.org/eWeb/DynamicPage.aspx?REg_evt_key=1ae0ca38-2181-4561-9722-958a1b915527&RegPath=EventRegFees&evt_bundled_flag_ext=0&ObjectKeyFrom=1a83491a-9853-4c87-86a4-f7d95601c2e2&WebCode=FPAForumMbrRedirector&action=add&site=afp (control https://eweb.afponline.org/eWeb/DynamicPage.aspx?REg_evt_key=1ae0ca38-2181-4561-9722-958a1b915527&RegPath=EventRegFees&evt_bundled_flag_ext=0&ObjectKeyFrom=1a83491a-9853-4c87-86a4-f7d95601c2e2&WebCode=FPAForumMbrRedirector&action=add&site=afp); team=https://powerforms.docusign.net/db0e2785-885e-4a7f-bfe2-533772304274?env=na2&acct=1a432a83-9313-4683-9e1f-72f3f903013f&accountId=1a432a83-9313-4683-9e1f-72f3f903013fp; control team links=[\"https://powerforms.docusign.net/db0e2785-885e-4a7f-bfe2-533772304274?env=na2&acct=1a432a83-9313-4683-9e1f-72f3f903013f&accountId=1a432a83-9313-4683-9e1f-72f3f903013fp\"]",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-12",
+    "title": "Team CTA DocuSign link opens the Team Registrant PowerForm",
+    "pass": true,
+    "detail": "accountId=1a432a83-9313-4683-9e1f-72f3f903013fp. Note: copied from the first control team link, which carries a stray trailing \"p\" (…903013fp). DocuSign ignores it — the form loads identically to the clean link. Inherited control typo, info only.",
+    "shots": [],
+    "severity": "Info"
+  },
+  {
+    "id": "TC-13",
+    "title": "CTAs: orange #FB8F2E pills, navy text, sentence case; hover → #7A4616 / white",
+    "pass": true,
+    "detail": "base bg=rgb(251, 143, 46) color=rgb(0, 43, 73) radius=999px h=52; hover bg=rgb(122, 70, 22) color=rgb(255, 255, 255)",
+    "shots": [
+      "chrome-desktop/v-actions-hover.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-14",
+    "title": "Register / Team / Affirm block sit on one row; Affirm logo image loads; copy matches",
+    "pass": true,
+    "detail": "tops=[1055,1055,1060], logo loaded=true (/images/default-source/default-album/affirm_black_logo-white_bg.png?sfvrsn=c66ce46b_0), text=\"U.S. customers can select Affirm at checkout to pay over time.\"",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-15",
+    "title": "Notes copy; \"View eligibility details\" → same eligibility page as control (client answer), page returns 200",
+    "pass": true,
+    "detail": "notes=[\"This is a corporate practitioner-focused event and may require registration review based on your job function. View eligibility details.\",\"Registering a team? Complete your team’s information in DocuSign. AFP reviews eligibility and processes registration.\"]; link=/afp-fp-a--forum/general-information/Eligibility → HTTP 200",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-16",
+    "title": "Content below the new section (Special Pricing Options, Team/Day Pass cards, What’s Included, Make Your Case, bottom CTA) still renders",
+    "pass": true,
+    "detail": "[{\"t\":\"Special Pricing Options\",\"vis\":true},{\"t\":\"Team Registration\",\"vis\":true},{\"t\":\"Day Pass\",\"vis\":true},{\"t\":\"What's Included\",\"vis\":true},{\"t\":\"Make Your Case for Approval\",\"vis\":true}]",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-17",
+    "title": "No variation JS errors; no page/table horizontal overflow at 1440",
+    "pass": true,
+    "detail": "all errors=[\"Uncaught SyntaxError: Invalid or unexpected token\"]; overflowX=false; table {\"w\":1336,\"sw\":1334,\"cw\":1334}",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-18-1200",
+    "title": "Layout at 1200px: section shown, no horizontal overflow, table fits",
+    "pass": true,
+    "detail": "visible=true, overflowX=false, table={\"w\":1136,\"sw\":1134,\"cw\":1134}, actions one row=true tops=[1090,1090,1095]",
+    "shots": [
+      "chrome-desktop/v-1200-top.png",
+      "chrome-desktop/v-1200-actions.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-18-1280",
+    "title": "Layout at 1280px: section shown, no horizontal overflow, table fits",
+    "pass": true,
+    "detail": "visible=true, overflowX=false, table={\"w\":1216,\"sw\":1214,\"cw\":1214}, actions one row=true tops=[1047,1047,1052]",
+    "shots": [
+      "chrome-desktop/v-1280-top.png",
+      "chrome-desktop/v-1280-actions.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-18-1920",
+    "title": "Layout at 1920px: section shown, no horizontal overflow, table fits",
+    "pass": true,
+    "detail": "visible=true, overflowX=false, table={\"w\":1336,\"sw\":1334,\"cw\":1334}, actions one row=true tops=[1080,1080,1085]",
+    "shots": [
+      "chrome-desktop/v-1920-top.png",
+      "chrome-desktop/v-1920-actions.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-19",
+    "title": "1199px (e.g. 1440 laptop at 125% zoom): bucketed into Variation but sees control",
+    "pass": false,
+    "detail": "combo=2, new section visible=false, control table visible=true. Code falls back cleanly, but these visitors are counted as Variation while seeing control → result dilution (same as AFP43 BUG-02).",
+    "shots": [
+      "chrome-desktop/v-1199-top.png"
+    ],
+    "severity": "Medium"
+  },
+  {
+    "id": "TC-20",
+    "title": "Resize after load swaps cleanly between control (<1200) and variation (≥1200); never both / neither",
+    "pass": true,
+    "detail": "1100: section=none, control table=block; back to 1440: section=block, control table=none, count=1",
+    "shots": [],
+    "severity": ""
+  },
+  {
+    "id": "TC-21",
+    "title": "CTAs and eligibility link focusable; CTA focus state visible",
+    "pass": true,
+    "detail": "[{\"sel\":\"#cre-t-44-cta-register\",\"active\":true,\"bg\":\"rgb(122, 70, 22)\",\"outline\":\"auto 1px\"},{\"sel\":\"#cre-t-44-cta-team\",\"active\":true,\"bg\":\"rgb(122, 70, 22)\",\"outline\":\"auto 1px\"},{\"sel\":\".cre-t-44-notes a\",\"active\":true,\"bg\":\"rgba(0, 0, 0, 0)\",\"outline\":\"auto 1px\"}]",
+    "shots": [
+      "chrome-desktop/v-actions-focus.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-22",
+    "title": "Clicking \"Register Now\" lands on the eWeb registration flow",
+    "pass": true,
+    "detail": "landed: https://eweb.afponline.org/eWeb/DynamicPage.aspx?WebCode=LoginRequired&expires=yes&Site=afp",
+    "shots": [
+      "chrome-desktop/v-register-click.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-23",
+    "title": "Control: no cre-t-44 class/section, original table + CTAs visible",
+    "pass": true,
+    "detail": "combo=1, body has cre-t-44=false, sections=0, table rows=4, row3=\"After February 19 and Onsite\"",
+    "shots": [
+      "chrome-desktop/c-1440-top.png"
+    ],
+    "severity": ""
+  },
+  {
+    "id": "TC-24",
+    "title": "Goals cover the CTAs on this page (Register / Register Your Team clicks)",
+    "pass": false,
+    "detail": "1: FP&A Info Session Registration (CUSTOM_GOAL, fpAInfoSessionRegistration) · 2: Visits to FP&A Registration Page (CUSTOM_GOAL, vwo_pageView) · 3: FP&A Certification Registrations (CUSTOM_GOAL, fpACertificationRegistrations) — no click goal for the new CTAs; only 3 site-wide custom events.",
+    "shots": [],
+    "severity": "Question"
+  }
+]

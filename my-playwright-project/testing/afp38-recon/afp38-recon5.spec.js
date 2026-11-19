@@ -1,0 +1,30 @@
+// AFP38 recon 5: variation — account dropdown contents, Add-membership destination, mobile header. No checkout.
+const { test } = require('@playwright/test');
+const fs = require('fs'); const path = require('path');
+const R = require('./afp38-shared');
+test('recon5', async ({ page }) => {
+  test.setTimeout(500000);
+  const out = {};
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await R.login(page, 'variation');
+  await R.addWebinar(page);
+  await page.addStyleTag({ content: '#vwo-debugger,[id*=vwo_debug]{display:none!important}' }).catch(() => {});
+  const tb = await page.locator('.more-nav.desktopHide .dropdown > .dropdown-toggle').boundingBox(); out.toggleBox = tb; out.hitAtToggle = await page.evaluate(([x,y]) => { const e = document.elementFromPoint(x,y); return e && (e.tagName + '.' + e.className + ' in ' + (e.closest('.dropdown') ? e.closest('.dropdown').className + '|' + e.closest('.dropdown').parentElement.className : '')); }, [tb.x + tb.width/2, tb.y + tb.height/2]); await page.mouse.click(tb.x + tb.width/2, tb.y + tb.height/2);
+  await page.waitForTimeout(800);
+  out.dropdown = await page.evaluate(() => [...document.querySelectorAll('.more-nav.desktopHide .dropdown-menu a, .more-nav.desktopHide .dropdown-menu li')].filter(e => e.getBoundingClientRect().height > 0 && getComputedStyle(e).visibility !== 'hidden').map(e => e.tagName + ' ' + e.textContent.replace(/\s+/g, ' ').trim().slice(0, 40)));
+  await page.screenshot({ path: path.join(__dirname, 'v-dropdown.png') });
+  await page.keyboard.press('Escape'); await page.mouse.click(10, 400);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.waitForTimeout(1000);
+  await page.screenshot({ path: path.join(__dirname, 'v-mobile-390.png'), fullPage: true });
+  out.mobileMenuImg = await page.evaluate(() => { const i = document.querySelector('[aria-label="Open Mobile Menu"] img'); return i && i.getAttribute('src'); });
+  out.mobileCartLink = await page.evaluate(() => [...document.querySelectorAll('a[href*="afpcoe"]')].map(a => ({ vis: a.getBoundingClientRect().width > 0, html: a.innerHTML.slice(0, 120) })));
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.waitForTimeout(800);
+  await Promise.all([page.waitForLoadState('load').catch(() => {}), page.locator('.cre-t-38-add-membership').click()]);
+  await page.waitForTimeout(8000);
+  out.afterMembership = { url: page.url(), title: await page.title() };
+  await page.screenshot({ path: path.join(__dirname, 'v-after-add-membership.png'), fullPage: true });
+  out.memberControls = await page.evaluate(() => [...document.querySelectorAll('input:not([type=hidden]),button,a,select')].filter(e => e.offsetParent && !e.closest('.footer-content')).map(e => `${e.tagName}#${e.id}[${e.type || ''}] ${(e.value || e.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 50)}`).slice(8, 60));
+  fs.writeFileSync(path.join(__dirname, 'recon5.json'), JSON.stringify(out, null, 1));
+});

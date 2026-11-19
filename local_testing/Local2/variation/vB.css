@@ -1,206 +1,239 @@
-/* top bar: hide old register button (added by cre-t-05) */
-html body:has(.cre-t-43-nav-bar) .cre-t-05-reg {
-  display: none;
+/* tablet + mobile: keep control as is, new section not shown */
+@media (max-width: 1199px) {
+  body.cre-t-44 .cre-t-44-pricing {
+    display: none;
+  }
 }
 
+/* desktop only: control blocks replaced by the new section (hidden only once it is inserted) */
 @media (min-width: 1200px) {
-  /* hero logo and date block removed */
-  html body:has(.cre-t-43-nav-bar) .banner_site-logo {
+  body.cre-t-44.cre-t-44-ready .cre-t-44-hide {
     display: none;
   }
+}
 
-  /* nav bar under the breadcrumb */
-  /* main stops being a box so the bar sticks for the whole page, like the site header */
-  html body main#site-main:has(.cre-t-43-nav-bar) {
-    display: contents;
-  }
+body.cre-t-44 .cre-t-44-pricing {
+  padding: 0 0 24px;
+  color: #002b49;
+  font-family: GothamNarrow, Arial, Helvetica, sans-serif;
+  letter-spacing: 0.25px;
+}
 
-  html body .sub-header.cre-t-43-nav-bar {
-    margin: 0 0 48px;
-  }
+body.cre-t-44 .cre-t-44-pricing p {
+  margin: 0;
+}
 
-  /* home page only: room left by the removed hero logo block */
-  html body main#site-main:has(.banner_site-logo) > .sub-header.cre-t-43-nav-bar {
-    margin-bottom: 80px;
-  }
+/* intro */
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-title {
+  margin: 0 0 22px;
+  padding: 0;
+  color: #002b49 !important;
+  font-family: kepler-std-semicondensed-dis, "Kepler Std", Baskerville, Garamond, Georgia, serif;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .sub-header__inner {
-    align-items: center;
-    min-height: 89px;
-    padding: 0 12px 0 0;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-meta {
+  margin-bottom: 18px;
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.4;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .sub-header__logo {
-    padding: 0 12px;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-intro {
+  max-width: 1010px;
+  color: #333f48;
+  font-size: 17px;
+  line-height: 1.6;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .sub-header__navigation {
-    margin: 0 0 0 auto;
-  }
+/* pricing heading + callout */
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-subtitle {
+  margin: 40px 0 20px;
+  color: #002b49;
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  line-height: 1.3;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list {
-    align-items: center;
-    gap: 42px;
-    height: auto;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-callout {
+  margin-bottom: 20px;
+  padding: 20px 24px;
+  border-left: 4px solid #fb8f2e;
+  border-radius: 0 4px 4px 0;
+  background: #fef1e2;
+  font-size: 18px;
+  line-height: 1.4;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > .cre-t-43-registration-item {
-    display: none;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-callout strong {
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
+}
 
-  /* orange Pricing & Register pill, matched from Figma */
-  html body .sub-header.cre-t-43-nav-bar .cre-t-43-cta-item {
-    display: block;
-    margin: 0;
-    padding: 0;
-  }
+/* table */
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table-wrap {
+  overflow: hidden;
+  border: 1px solid #d3dce2;
+  border-radius: 6px;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .cre-t-43-cta {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-    min-height: 52px;
-    line-height: 1;
-    font-family: GothamNarrowMedium, Arial, Helvetica, sans;
-    font-size: 1rem;
-    font-weight: 400;
-    letter-spacing: 1px;
-    text-align: center;
-    text-transform: uppercase;
-    text-decoration: none;
-    padding: 0.75rem 1.75rem;
-    min-width: 0;
-    border: 0;
-    transition: all 0.2s ease-out;
-    border-radius: 2rem;
-    color: #000;
-    background: #fb8f2e;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .cre-t-43-cta:hover {
-    text-decoration: none !important;
-    color: #fff;
-    background: #7a4616;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table th,
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table td {
+  padding: 16px 17px;
+  border: 0;
+  border-left: 1px solid #d3dce2;
+  color: #002b49;
+  font-family: GothamNarrow, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  vertical-align: middle;
+}
 
-  /* dropdown panels: one column by default (Hotel, Sponsors) */
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .afp-nav__sub-nav {
-    grid-template-columns: 1fr;
-    row-gap: 12px;
-    padding: 30px 44px 25px;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table th:first-child {
+  width: 32%;
+  border-left: 0;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__sub-nav > li {
-    width: auto;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table thead th {
+  padding: 18px 17px 16px;
+  border-left-color: #2a4a63;
+  background: #002b49;
+  color: #fff;
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
+  vertical-align: top;
+}
 
-  /* Program: two columns, divider, Past Forum Sessions */
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu {
-    grid-template-columns: 524px 1fr;
-    grid-auto-flow: row;
-    grid-template-rows: none;
-    column-gap: 0;
-    row-gap: 12px;
-    padding-top: 24px;
-    padding-bottom: 25px;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table thead th span {
+  display: block;
+  margin-top: 6px;
+  color: #dce5ec;
+  font-family: GothamNarrow, Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-heading {
-    margin: 0 0 4px;
-    color: #ffffff;
-    font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    letter-spacing: 1.5px;
-    line-height: 22px;
-    text-transform: uppercase;
-    list-style: none;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table tbody tr {
+  background: #fff;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-heading-sessions {
-    grid-column: 1;
-    grid-row: 1;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table tbody tr + tr th,
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table tbody tr + tr td {
+  border-top: 1px solid #d3dce2;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-heading-networking {
-    grid-column: 2;
-    grid-row: 1;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table tbody .cre-t-44-row-early {
+  background: #e7f1f8;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-educational {
-    grid-column: 1;
-    grid-row: 2;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table .cre-t-44-row-early th,
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-table .cre-t-44-row-early td {
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-keynote {
-    grid-column: 1;
-    grid-row: 3;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-badge {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 7px;
+  border-radius: 3px;
+  background: #3b7a47;
+  color: #fff;
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+  vertical-align: 2px;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-schedule {
-    grid-column: 1;
-    grid-row: 4;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-footnote {
+  margin-top: 10px;
+  color: #5b6770;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: right;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-networking-link {
-    grid-column: 2;
-    grid-row: 2;
-  }
+/* CTAs + Affirm */
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-feedback {
-    grid-column: 2;
-    grid-row: 3;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 26px;
+  border-radius: 999px;
+  background: #fb8f2e;
+  color: #002b49;
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: 0.25px;
+  text-decoration: none !important;
+  transition: background 0.2s ease-out, color 0.2s ease-out;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-divider {
-    grid-column: 1 / -1;
-    grid-row: 5;
-    height: 1px;
-    width: 1000px;
-    margin: 11px 0 6px -12px;
-    background-color: #569abf;
-    list-style: none;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-cta:hover,
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-cta:focus {
+  background: #7a4616;
+  color: #fff;
+}
 
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-past {
-    grid-column: 1;
-    grid-row: 6;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-affirm {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 14px;
+}
 
-  /* Past Forum Sessions link is slightly larger in Figma; host font-size is !important */
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .cre-t-43-program-menu > .cre-t-43-program-past > a {
-    font-size: 17px !important;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-affirm img {
+  display: block;
+  width: 64px;
+  height: auto;
+}
 
-  /* orange underline under the open item: thinner and lower, matched from Figma */
-  html body .sub-header.cre-t-43-nav-bar .afp-nav__list > li > .afp-nav__link.has-sub::before {
-    top: auto;
-    bottom: -8px;
-    height: 3px;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-affirm p {
+  max-width: 220px;
+  color: #5b6770;
+  font-size: 14px;
+  line-height: 1.5;
+}
 
-  /* ----------------------------------------------------------------------- */
-  /* ----------------------------------------------------------------------- */
+/* eligibility notes */
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-notes {
+  margin-top: 26px;
+  padding: 2px 0 2px 14px;
+  border-left: 3px solid #d3dce2;
+  color: #5b6770;
+  font-size: 17px;
+  line-height: 1.5;
+}
 
-  html body .sub-header__navigation .afp-nav .afp-nav__list > li > .afp-nav__link {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-notes p + p {
+  margin-top: 12px;
+}
 
-  html body .sub-header .afp-nav__link.has-sub::after {
-    position: relative;
-    margin-bottom: 3px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition:
-      transform 0.3s ease-in-out,
-      color 0.3s ease-in-out,
-      margin-bottom 0.3s ease-in-out;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-notes a {
+  color: #0076a8;
+  text-decoration: underline;
+}
 
-  html body .sub-header .afp-nav__link.has-sub.active::after {
-    margin-bottom: -3px;
-  }
+body.cre-t-44 .cre-t-44-pricing .cre-t-44-notes strong {
+  color: #002b49;
+  font-family: GothamNarrowBold, Arial, Helvetica, sans-serif;
 }

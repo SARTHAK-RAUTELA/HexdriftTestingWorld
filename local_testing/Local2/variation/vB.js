@@ -1,167 +1,289 @@
 (function () {
   try {
-    /* main variables */
     var debug = 0;
-    var variation_name = "cre-t-44";
+    var variation_name = "cre-t-170";
 
-    /* fallback copy from Figma, used only if the live table can't be read */
-    var fallbackPrices = [
-      ["$985", "$1,185", "$985", "$1,385"],
-      ["$1,185", "$1,385", "$1,185", "$1,585"],
-      ["$1,385", "$1,585", "$1,385", "$1,785"],
-    ];
-    var fallbackRegisterHref =
-      "https://eweb.afponline.org/eWeb/DynamicPage.aspx?REg_evt_key=1ae0ca38-2181-4561-9722-958a1b915527&RegPath=EventRegFees&evt_bundled_flag_ext=0&ObjectKeyFrom=1a83491a-9853-4c87-86a4-f7d95601c2e2&WebCode=FPAForumMbrRedirector&action=add&site=afp";
-    var fallbackTeamHref =
-      "https://powerforms.docusign.net/db0e2785-885e-4a7f-bfe2-533772304274?env=na2&acct=1a432a83-9313-4683-9e1f-72f3f903013f&accountId=1a432a83-9313-4683-9e1f-72f3f903013f";
-    var affirmLogo = "/images/default-source/default-album/affirm_black_logo-white_bg.png?sfvrsn=c66ce46b_0";
+    // TODO: replace with the Convert goal ID for "SWF170 - Clicks on Check Prices Button in Hero"
+    var heroCtaGoalId = "SWF170_GOAL_ID";
 
-    /* all Pure helper functions */
+    // Set by the hero form, read once on /quote to skip the "Where to?" step
+    var skipKey = "cre-t-170-skip-destination";
 
+    // Same lists the live funnel uses (popular first, then all countries)
+    var popularCountries = ["Italy", "France", "Spain", "Greece", "Germany", "Canada", "Japan", "Mexico", "United Kingdom", "Portugal"];
+    var allCountries = ["Afghanistan", "Aland Islands", "Albania", "Algeria", "American Samoa", "Andorra", "Angola", "Anguilla", "Antarctica", "Antigua and Barbuda", "Argentina", "Armenia", "Aruba", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bermuda", "Bhutan", "Bolivia", "Bonaire", "Bosnia and Herzegovina", "Botswana", "Bouvet Island", "Brazil", "British Indian Ocean Territory", "British Virgin Islands", "Brunei", "Bulgaria", "Burkina Faso", "Burundi", "Cabo Verde", "Cambodia", "Cameroon", "Canada", "Cayman Islands", "Central African Republic", "Chad", "Chile", "China", "Christmas Island", "Cocos Islands", "Colombia", "Comoros", "Congo (Congo-Brazzaville)", "Cook Islands", "Costa Rica", "Cote d'Ivoire", "Croatia", "Cuba", "Curaçao", "Cyprus", "Czechia", "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Eswatini", "Ethiopia", "Falkland Islands", "Faroe Islands", "Fiji", "Finland", "France", "French Guiana", "French Polynesia", "French Southern Territories", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece", "Greenland", "Grenada", "Guadeloupe", "Guam", "Guatemala", "Guernsey", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Heard Island and McDonald Islands", "Honduras", "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Isle of Man", "Israel", "Italy", "Jamaica", "Japan", "Jersey", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Macau", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Martinique", "Mauritania", "Mauritius", "Mayotte", "Mexico", "Micronesia", "Moldova", "Monaco", "Mongolia", "Montenegro", "Montserrat", "Morocco", "Mozambique", "Myanmar", "Namibia", "Nauru", "Nepal", "Netherlands", "New Caledonia", "New Zealand", "Nicaragua", "Niger", "Nigeria", "Niue", "Norfolk Island", "North Korea", "North Macedonia", "Northern Mariana Islands", "Norway", "Oman", "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Pitcairn", "Poland", "Portugal", "Puerto Rico", "Qatar", "Reunion", "Romania", "Russia", "Rwanda", "Saint Barthelemy", "Saint Helena, Ascension and Tristan da Cunha", "Saint Kitts and Nevis", "Saint Lucia", "Saint Martin", "Saint Pierre and Miquelon", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Scotland", "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Sint Maarten", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Georgia and the South Sandwich Islands", "South Korea", "South Sudan", "Spain", "Sri Lanka", "Sudan", "Suriname", "Svalbard and Jan Mayen", "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "Timor-Leste", "Togo", "Tokelau", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos Islands", "Tuvalu", "U.S. Virgin Islands", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "United States Minor Outlying Islands", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City", "Venezuela", "Vietnam", "Wallis and Futuna", "Western Sahara", "Yemen", "Zambia", "Zimbabwe"];
+    var unavailableCountries = ["Afghanistan", "Myanmar", "Burkina Faso", "Chad", "Congo (Congo-Brazzaville)", "Equatorial Guinea", "Eritrea", "Haiti", "Iran", "Laos", "Libya", "Mali", "Niger", "Sierra Leone", "Somalia", "South Sudan", "Sudan", "Syria", "Yemen", "Angola", "Antigua and Barbuda", "Benin", "Burundi", "Cote d'Ivoire", "Cuba", "Dominica", "Gabon", "Gambia", "Malawi", "Mauritania", "Nigeria", "Senegal", "Tanzania", "Togo", "Tonga", "Venezuela", "Zambia", "Zimbabwe"];
+
+    var chevronIcon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+
+    /** Utility: Wait for element **/
     function waitForElement(selector, trigger, delayInterval = 50, delayTimeout = 15000) {
+      const interval = setInterval(() => {
+        if (document.querySelector(selector)) {
+          clearInterval(interval);
+          clearTimeout(timeout);
+          trigger(document.querySelector(selector));
+        }
+      }, delayInterval);
+      const timeout = setTimeout(() => clearInterval(interval), delayTimeout);
+    }
+
+    /** Utility: Live event binding (pass capture = true to run before the site's handlers) **/
+    function live(selector, event, callback, context = document, capture = false) {
+      function addEvent(el, type, handler) {
+        el.addEventListener(type, handler, capture);
+      }
+
+      if (!Element.prototype.matches) {
+        Element.prototype.matches =
+          Element.prototype.webkitMatchesSelector ||
+          Element.prototype.msMatchesSelector ||
+          function (s) {
+            const matches = (this.document || this.ownerDocument).querySelectorAll(s);
+            let i = matches.length;
+            while (--i >= 0 && matches.item(i) !== this) {}
+            return i > -1;
+          };
+      }
+
+      addEvent(context, event, function (e) {
+        let el = e.target;
+        while (el && el !== context && !el.matches(selector)) el = el.parentElement;
+        if (el && el !== context && el.matches(selector)) callback.call(el, e);
+      });
+    }
+
+    /** Utility: Debounce **/
+    function debounce(func, timeout = 300) {
+      let timer;
+      return (...args) => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          func.apply(this, args);
+        }, timeout);
+      };
+    }
+
+    /** Utility: Observe Selector (returns a function that disconnects the observer) **/
+    function observeSelector(selector, callback, options = {}) {
+      const document = options.document || window.document;
+      const processed = new Map();
+      let obs;
+      let isDone = false;
+
+      const done = () => {
+        if (obs) obs.disconnect();
+        isDone = true;
+      };
+
+      const processElement = (el) => {
+        if (!processed.has(el)) {
+          processed.set(el, true);
+          callback(el);
+          if (options.once) {
+            done();
+            return true;
+          }
+        }
+        return false;
+      };
+
+      const lookForSelector = () => {
+        const elParent = document.documentElement;
+        if (elParent.matches(selector) || elParent.querySelector(selector)) {
+          elParent.querySelectorAll(selector).forEach((el) => processElement(el));
+        }
+      };
+
+      const debouncedLookForSelector = debounce(lookForSelector, 100);
+
+      // Initial check for the selector on page load
+      lookForSelector();
+
+      if (!isDone) {
+        obs = new MutationObserver(() => {
+          debouncedLookForSelector();
+        });
+        obs.observe(document, { attributes: false, childList: true, subtree: true });
+      }
+
+      return done;
+    }
+
+    function waitFor(condition, trigger, delayInterval = 50, delayTimeout = 15000) {
       var interval = setInterval(function () {
-        if (document && document.querySelector(selector) && document.querySelectorAll(selector).length > 0) {
+        if (condition()) {
           clearInterval(interval);
           trigger();
         }
       }, delayInterval);
-
       setTimeout(function () {
         clearInterval(interval);
       }, delayTimeout);
     }
 
-    /* Variation functions */
-
-    /* wrapper div (direct child of the content container) holding a live content block */
-    function getBlockWrapper(el) {
-      var block = el && el.closest(".sfContentBlock");
-      return block ? block.parentElement : null;
-    }
-
-    /* tag the control blocks the new section replaces, so CSS can hide them */
-    function markControlBlocks() {
-      var blocks = {
-        intro: document.querySelector(".sfContentBlock h1#REGISTER"),
-        table: document.querySelector(".sfContentBlock table"),
-        ctas: document.querySelector(".sfContentBlock a.afp-button-pill[href*='eweb.afponline.org']"),
-        affirm: document.querySelector(".sfContentBlock img[alt='Pay with Affirm']"),
+    // Next.js routes client-side, so re-run when the path changes
+    function historyChangeListener(callback) {
+      var lastPath = location.pathname;
+      var notify = function () {
+        if (location.pathname === lastPath) return;
+        lastPath = location.pathname;
+        callback();
       };
-
-      Object.keys(blocks).forEach(function (key) {
-        var wrapper = getBlockWrapper(blocks[key]);
-        if (wrapper) wrapper.classList.add("cre-t-44-hide", "cre-t-44-hide-" + key);
+      ["pushState", "replaceState"].forEach(function (method) {
+        var original = history[method];
+        history[method] = function () {
+          var result = original.apply(this, arguments);
+          notify();
+          return result;
+        };
       });
-
-      /* centered "Pricing" heading block sits between intro and table */
-      document.querySelectorAll(".sfContentBlock h3").forEach(function (heading) {
-        if (heading.textContent.trim() === "Pricing") {
-          var wrapper = getBlockWrapper(heading);
-          if (wrapper) wrapper.classList.add("cre-t-44-hide", "cre-t-44-hide-heading");
-        }
-      });
+      window.addEventListener("popstate", notify);
     }
 
-    /* read prices from the live table so the variation stays in sync with control */
-    function getPrices() {
-      var rows = document.querySelectorAll(".cre-t-44-hide-table table tr");
-      var prices = [];
-      for (var r = 1; r <= 3; r++) {
-        var cells = rows[r] ? rows[r].querySelectorAll("td") : [];
-        if (cells.length < 5) return fallbackPrices;
-        var rowPrices = [];
-        for (var c = 1; c <= 4; c++) {
-          var value = cells[c].textContent.trim();
-          if (value.indexOf("$") !== 0) return fallbackPrices;
-          rowPrices.push(value);
-        }
-        prices.push(rowPrices);
+    function trackHeroCta() {
+      window._conv_q = window._conv_q || [];
+      _conv_q.push(["triggerConversion", heroCtaGoalId]);
+    }
+
+    function countryOptions() {
+      function option(country) {
+        var unavailable = unavailableCountries.indexOf(country) > -1;
+        return `<option value="${country}"${unavailable ? " disabled" : ""}>${country}${unavailable ? " — Coverage currently not available" : ""}</option>`;
       }
-      return prices;
+      return `<option value="" disabled selected>Select destination e.g. Italy, France…</option>
+        <optgroup label="Popular destinations">${popularCountries.map(option).join("")}</optgroup>
+        <optgroup label="All countries">${allCountries.filter((c) => popularCountries.indexOf(c) === -1).map(option).join("")}</optgroup>`;
     }
 
-    function getHref(selector, fallback) {
-      var link = document.querySelector(selector);
-      return link && link.getAttribute("href") ? link.getAttribute("href") : fallback;
+    function destinationHTML() {
+      return `<div class="cre-t-170-dest">
+  <label class="cre-t-170-dest__label" for="cre-t-170-dest-select">Choose your main travel destination to see prices</label>
+  <form class="cre-t-170-dest__form" novalidate>
+    <div class="cre-t-170-dest__field">
+      <select id="cre-t-170-dest-select" name="destination" required aria-describedby="cre-t-170-dest-error">${countryOptions()}</select>
+      <span class="cre-t-170-dest__chevron">${chevronIcon}</span>
+    </div>
+    <button type="submit" class="cre-t-170-dest__btn">Check Prices<img src="/arrow.svg" alt="" width="14" height="14"></button>
+  </form>
+  <p class="cre-t-170-dest__error" id="cre-t-170-dest-error" role="alert">Please select your main destination</p>
+  <p class="cre-t-170-dest__note">No email or payment details needed to see prices.</p>
+</div>`;
     }
 
-    function getRowHTML(label, rowPrices, rowClass, badge) {
-      var cells = rowPrices
-        .map(function (price) {
-          return `<td>${price}</td>`;
-        })
-        .join("");
-      return `<tr class="${rowClass}"><th scope="row"><span>${label}</span>${badge || ""}</th>${cells}</tr>`;
+    // Hero = the first page section that holds the funnel CTA (header CTAs are outside <section>)
+    function getHero() {
+      var heroForm = document.querySelector('main section form[action="/go/quote"]');
+      return heroForm ? heroForm.closest("section") : null;
     }
 
-    function getSectionHTML() {
-      var prices = getPrices();
-      var registerHref = getHref(".cre-t-44-hide-ctas a[href*='eweb.afponline.org']", fallbackRegisterHref);
-      var teamHref = getHref(".cre-t-44-hide-ctas a[href*='powerforms.docusign.net']", fallbackTeamHref);
-
-      return `
-        <section class="cre-t-44-pricing" aria-labelledby="cre-t-44-title">
-          <h1 class="cre-t-44-title" id="cre-t-44-title">Register for the FP&amp;A Forum</h1>
-          <p class="cre-t-44-meta">March 22–24, 2027 · Hyatt Regency, 601 Loyola Avenue, New Orleans, LA</p>
-          <p class="cre-t-44-intro">Join 500+ finance professionals for three days of learning and networking, with sessions, hands-on workshops, keynotes and meals included in full-event registration.</p>
-
-          <h2 class="cre-t-44-subtitle">Pricing</h2>
-          <div class="cre-t-44-callout"><strong>Register by December 11 to save $400</strong> on full-event registration.</div>
-
-          <div class="cre-t-44-table-wrap">
-            <table class="cre-t-44-table">
-              <thead>
-                <tr>
-                  <th scope="col">Registration Deadline</th>
-                  <th scope="col">Insider<span>Attended the Forum in 2025 or 2026</span></th>
-                  <th scope="col">Member or FPAC<span>AFP member or FPAC credential holder</span></th>
-                  <th scope="col">Team<span>2+ attendees from the same company</span></th>
-                  <th scope="col">Non-Member</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${getRowHTML("Register by December 11", prices[0], "cre-t-44-row-early", `<span class="cre-t-44-badge">Save $400</span>`)}
-                ${getRowHTML("Register by February 19", prices[1], "cre-t-44-row")}
-                ${getRowHTML("Register after February 19 and onsite", prices[2], "cre-t-44-row")}
-              </tbody>
-            </table>
-          </div>
-          <p class="cre-t-44-footnote">Full-event registration. All prices are per person.</p>
-
-          <div class="cre-t-44-actions">
-            <a class="cre-t-44-cta cre-t-44-cta-register" id="cre-t-44-cta-register" href="${registerHref}">Register Now &amp; Save $400</a>
-            <a class="cre-t-44-cta cre-t-44-cta-team" id="cre-t-44-cta-team" href="${teamHref}">Register Your Team</a>
-            <div class="cre-t-44-affirm">
-              <img src="${affirmLogo}" alt="Pay with Affirm" width="64">
-              <p>U.S. customers can select Affirm at checkout to pay over time.</p>
-            </div>
-          </div>
-
-          <div class="cre-t-44-notes">
-            <p>This is a corporate practitioner-focused event and may require registration review based on your job function. <a href="/afp-fp-a--forum/general-information/Eligibility">View eligibility details</a>.</p>
-            <p><strong>Registering a team?</strong> Complete your team’s information in DocuSign. AFP reviews eligibility and processes registration.</p>
-          </div>
-        </section>`;
-    }
-
-    function addPricingSection() {
-      if (document.querySelector(".cre-t-44-pricing")) return;
-      var anchor = document.querySelector(".cre-t-44-hide-intro");
-      if (!anchor) return;
-      anchor.insertAdjacentHTML("beforebegin", getSectionHTML());
+    function addDestinationField() {
+      var hero = getHero();
+      var heading = hero && hero.querySelector("h1");
+      if (!heading) {
+        // Fallback: never leave the original CTA hidden without our field
+        document.body.classList.remove(variation_name + "-ready");
+        return;
+      }
+      hero.classList.add(variation_name + "-hero");
+      if (!hero.querySelector(".cre-t-170-dest")) {
+        heading.insertAdjacentHTML("afterend", destinationHTML());
+      }
       document.body.classList.add(variation_name + "-ready");
     }
 
-    /* Variation Init */
-    function init() {
-      document.body.classList.add(variation_name);
-      markControlBlocks();
-      addPricingSection();
+    var heroObserver;
+
+    function initHome() {
+      waitForElement('main section form[action="/go/quote"]', function () {
+        addDestinationField();
+        // React hydration can replace the hero markup, so re-add for the first few seconds
+        if (heroObserver) heroObserver();
+        heroObserver = observeSelector('main section form[action="/go/quote"]', function () {
+          var hero = getHero();
+          if (hero && !hero.querySelector(".cre-t-170-dest")) addDestinationField();
+        });
+        var currentObserver = heroObserver;
+        setTimeout(currentObserver, 11000);
+      });
     }
 
-    /* Initialise variation */
-    waitForElement(".sfContentBlock img[alt='Pay with Affirm']", init, 50, 15000);
+    // /quote: the destination is already prefilled from ?dest=, so advance past step 1 once
+    function skipDestinationStep() {
+      var destination = sessionStorage.getItem(skipKey);
+      if (!destination) return;
+      sessionStorage.removeItem(skipKey);
+      if (new URLSearchParams(location.search).get("dest") !== destination) return;
+
+      var skippingClass = variation_name + "-skipping";
+      var reveal = function () {
+        document.body.classList.remove(skippingClass);
+      };
+      var stepTitle = function () {
+        var title = document.querySelector("main form") && document.querySelector("main h2");
+        return title ? title.textContent.trim() : "";
+      };
+      var nextButton = function () {
+        return Array.prototype.find.call(document.querySelectorAll("main form button"), function (button) {
+          return button.textContent.trim() === "Next" && !button.disabled;
+        });
+      };
+
+      document.body.classList.add(skippingClass);
+      // Fallback: show the funnel as-is if the step can't be advanced
+      setTimeout(reveal, 4000);
+
+      waitFor(function () {
+        return stepTitle() === "Where to?" && nextButton();
+      }, function () {
+        nextButton().click();
+        waitFor(function () {
+          return stepTitle() && stepTitle() !== "Where to?";
+        }, reveal, 50, 4000);
+      }, 50, 4000);
+    }
+
+    function eventHandler() {
+      live(".cre-t-170-dest__btn", "click", function () {
+        if (debug) console.log("hero Check Prices clicked");
+        trackHeroCta();
+      });
+
+      live(".cre-t-170-dest__form", "submit", function (e) {
+        e.preventDefault();
+        var wrapper = this.closest(".cre-t-170-dest");
+        var destination = this.querySelector("select").value;
+        if (!destination) {
+          wrapper.classList.add("is-invalid");
+          return;
+        }
+        sessionStorage.setItem(skipKey, destination);
+        window.location.href = "/quote?dest=" + encodeURIComponent(destination);
+      });
+
+      live(".cre-t-170-dest select", "change", function () {
+        this.closest(".cre-t-170-dest").classList.remove("is-invalid");
+      });
+
+      historyChangeListener(function () {
+        if (location.pathname === "/") initHome();
+      });
+    }
+
+    function init() {
+      document.body.classList.add(variation_name);
+
+      if (location.pathname === "/") initHome();
+      if (location.pathname === "/quote") skipDestinationStep();
+
+      if (!window.cre_t_170_events) {
+        eventHandler();
+        window.cre_t_170_events = true;
+      }
+    }
+
+    waitForElement("body", init);
   } catch (e) {
-    if (debug) console.log(e, "error in Test" + variation_name);
+    if (debug) console.log(e, "error in Test " + variation_name);
   }
 })();

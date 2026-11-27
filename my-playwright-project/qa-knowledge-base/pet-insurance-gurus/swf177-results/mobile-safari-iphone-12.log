@@ -1,0 +1,1166 @@
+
+Running 20 tests using 1 worker
+
+[1A[2K[1/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  1) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control / — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: control-home-card1 (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-home-card1-4c6e4a4fff90a887df4192af3be35ae0cf925b35.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: control-home-best (image/png) ───────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-home-best-1e7b4dcdbc5f28fff4e16ab79332ccc598217ede.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: control-home-list (image/png) ───────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-home-list-e299558578ffbc70aab6b8ea753f88e0c17d8237.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[2/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  2) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /home/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[3/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  3) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #1 partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Lemonade"[39m
+    Received: [31m"Spot"[39m
+
+       97 |   slots.forEach((s, i) => {
+       98 |     const [name, total, cls] = expected[i];
+    >  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+          |                                                   ^
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+      101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+      102 |   });
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:99:51)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Embrace"[39m
+    Received: [31m"Pumpkin"[39m
+
+       97 |   slots.forEach((s, i) => {
+       98 |     const [name, total, cls] = expected[i];
+    >  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+          |                                                   ^
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+      101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+      102 |   });
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:99:51)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #5 partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Pumpkin"[39m
+    Received: [31m"Embrace"[39m
+
+       97 |   slots.forEach((s, i) => {
+       98 |     const [name, total, cls] = expected[i];
+    >  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+          |                                                   ^
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+      101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+      102 |   });
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:99:51)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #8 Liberty-Mutual rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"5.1 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #9 Odie rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.8 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #10 AKC rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.3 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #1 VIEW PLANS href
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/go\.petinsurancegurus\.com\/9W598\/GTSC3\//[39m
+    Received string:  [31m"https://go.petinsurancegurus.com/9W598/548B3D/"[39m
+
+      121 |         const want = PARTNER[FIRST[arm]];
+      122 |         const c1 = L.slots[0];
+    > 123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);
+          |                                                       ^
+      124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+      125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+      126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:123:55
+
+    Error: #1 logo href
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/go\.petinsurancegurus\.com\/9W598\/GTSC3\//[39m
+    Received string:  [31m"https://go.petinsurancegurus.com/9W598/548B3D/"[39m
+
+      122 |         const c1 = L.slots[0];
+      123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);
+    > 124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+          |                                                  ^
+      125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+      126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+      127 |
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:124:50
+
+    Error: #1 logo
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/lemonade-logo/[39m
+    Received string:  [31m"https://petinsurancegurus.com/wp-content/uploads/2026/11/spot-logo.png"[39m
+
+      123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);
+      124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+    > 125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+          |                                         ^
+      126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+      127 |
+      128 |         // pricing removed (V2/V3) or kept and correct for the partner (control/V1)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:125:41
+
+    Error: #1 yellow bar
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/84,492 people ranked Lemonade as 4\.9 on/[39m
+    Received string:  [31m"Bonus! You're Eligible for a $25 Visa Gift Card*"[39m
+
+      124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+      125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+    > 126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+          |                                              ^
+      127 |
+      128 |         // pricing removed (V2/V3) or kept and correct for the partner (control/V1)
+      129 |         for (const s of L.slots) {
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:126:46
+
+    Error: #1 shows its own plan cost
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/\$20\.28\/mo|\$23\.44\/mo/[39m
+    Received string:  [31m"AVERAGE PLAN COST $24.90/mo | $24.90/mo | REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000"[39m
+
+      132 |         if (!NO_PRICE[arm]) {
+      133 |           const joined = c1.priceTexts.join(' | ');
+    > 134 |           expect.soft(joined, '#1 shows its own plan cost').toMatch(want.price);
+          |                                                             ^
+      135 |           expect.soft(joined, '#1 shows its own annual benefit').toContain(want.benefit);
+      136 |         }
+      137 |
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:134:61
+
+    Error: #1 shows its own annual benefit
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+    Expected substring: [32m"$20,000"[39m
+    Received string:    [31m"AVERAGE PLAN COST $24.90/mo | $24.90/mo | REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000"[39m
+
+      133 |           const joined = c1.priceTexts.join(' | ');
+      134 |           expect.soft(joined, '#1 shows its own plan cost').toMatch(want.price);
+    > 135 |           expect.soft(joined, '#1 shows its own annual benefit').toContain(want.benefit);
+          |                                                                  ^
+      136 |         }
+      137 |
+      138 |         // V2/V3 layout from the wireframe
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:135:66
+
+    Error: Best Overall partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Lemonade"[39m
+    Received: [31m"Spot"[39m
+
+      148 |         // Best Overall = #1 listing
+      149 |         if (L.best) {
+    > 150 |           expect.soft(short(L.best.du), 'Best Overall partner').toBe(FIRST[arm]);
+          |                                                                 ^
+      151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);
+      152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);
+      153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:150:65
+
+    Error: Best Overall href
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/go\.petinsurancegurus\.com\/9W598\/GTSC3\//[39m
+    Received string:  [31m"https://go.petinsurancegurus.com/9W598/548B3D/"[39m
+
+      149 |         if (L.best) {
+      150 |           expect.soft(short(L.best.du), 'Best Overall partner').toBe(FIRST[arm]);
+    > 151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);
+          |                                                            ^
+      152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);
+      153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);
+      154 |           const bestLoc = page.locator('[data-unique="best-overall"], .plan-repeater[data-unique="comparison-table"] > :has(.best-overall-bubble)').first();
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:151:60
+
+    Error: Best Overall plan cost
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/\$20\.28\/mo|\$23\.44\/mo/[39m
+    Received string:  [31m"AVERAGE PLAN COST $28.79/mo | $28.79/mo | REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000"[39m
+
+      151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);
+      152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);
+    > 153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);
+          |                                                                                     ^
+      154 |           const bestLoc = page.locator('[data-unique="best-overall"], .plan-repeater[data-unique="comparison-table"] > :has(.best-overall-bubble)').first();
+      155 |           await bestLoc.scrollIntoViewIfNeeded().catch(() => {});
+      156 |           await shot(bestLoc, info, `${arm}${slug(p) ? '-' + slug(p) : '-home'}-best`);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:153:85
+
+    attachment #1: control-comparison-card1 (image/png) ────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-comparison-card1-9bcdc7d64c2edfb736108ce6ae7635e94ba470ea.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: control-comparison-best (image/png) ─────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-comparison-best-651f1637d311741fd8e3a4b055e58aad78aab983.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: control-comparison-list (image/png) ─────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-comparison-list-1d1d955720b14b03005988b550b7380b5028f9ab.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[4/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  4) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: control-compare-card1 (image/png) ───────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-compare-card1-64f07b0e4a92262766f9a1a23fa005872108cee0.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: control-compare-best (image/png) ────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-compare-best-82687b0b7f522fa5b91199c0c49ea0143b2e226c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: control-compare-list (image/png) ────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\control-compare-list-e54705d9a39b6b0a4d61a29b519d7a54748c1c6c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[5/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 control › control / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K  5) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 control › control / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #8 Liberty-Mutual rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"5.1 Average"[39m
+    Received: [31m"6.4 Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #9 Odie rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"[7m4.8[27m Average"[39m
+    Received: [31m"[7m5.9[27m Average"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:183:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:183:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:183:9
+
+    attachment #1: control-showmore (image/png) ────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\attachments\control-showmore-d1b3b8ad37c3d1ba7c9e29b6d53532eef57ee08a.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[6/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  6) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 / — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6e823-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-6e823-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[7/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  7) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /home/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-112ae-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-112ae-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[8/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  8) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #8 Liberty-Mutual rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"5.1 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #9 Odie rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.8 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #10 AKC rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.3 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: v1-comparison-card1 (image/png) ─────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v1-comparison-card1-bdbd928a6981114d9aac2beee330114c0cd0c4ed.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: v1-comparison-best (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v1-comparison-best-de214d9458a13b46fb265dc5d7182145823942a1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: v1-comparison-list (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v1-comparison-list-2528605ed4c74eaecccd81e3bfba35eeca7ebc99.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[9/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  9) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-eca1b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-eca1b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[10/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v1 › v1 / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K  10) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v1 › v1 / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:166:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-b808d-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-b808d-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[11/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[12/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  11) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /home/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-c95f9-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-c95f9-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[13/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  12) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #8 Liberty-Mutual rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"5.1 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #9 Odie rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.8 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #10 AKC rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.3 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: v2-comparison-card1 (image/png) ─────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-68d46-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v2-comparison-card1-38c805b01dea64957cb5b4bb965810246feda13b.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: v2-comparison-best (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-68d46-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v2-comparison-best-b30f3156b995ac89293aa226f600fb7fb50912de.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: v2-comparison-list (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-68d46-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v2-comparison-list-fb3522804570ddc700f9fb48f9f7581b34f3b96c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-68d46-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-68d46-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[14/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  13) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-3485e-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-3485e-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[15/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v2 › v2 / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K  14) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v2 › v2 / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:166:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-20e35-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-20e35-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[16/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[17/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  15) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /home/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-71be6-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-71be6-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[18/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  16) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #8 Liberty-Mutual rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"5.1 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #9 Odie rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.8 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #10 AKC rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"4.3 Average"[39m
+    Received: [31m""[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: v3-comparison-card1 (image/png) ─────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6013c-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v3-comparison-card1-97f78c57cdb1739a0de8d8ced13e1c41cb956378.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: v3-comparison-best (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6013c-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v3-comparison-best-2726f5048fd5de6b76713204c5d13c7ad9aeebdf.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: v3-comparison-list (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6013c-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\attachments\v3-comparison-list-e6d808cf52a0f0df7b4678e9e773eb032ab96de8.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-6013c-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-6013c-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[19/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  17) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:109:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-ce78b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-ce78b-isting-Best-Overall-pricing-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K[20/20] [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v3 › v3 / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K  18) [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v3 › v3 / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+
+    TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('.plan-box')[22m
+
+
+      49 |   page.on('pageerror', e => errors.push(e.message));
+      50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    > 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });
+         |              ^
+      52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More
+      53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));
+      54 |   return errors;
+        at open (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:51:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:166:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-1777a-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-1777a-ratings-Show-Less-collapses-Mobile-Safari-iPhone-12-\error-context.md
+
+
+[1A[2K  18 failed
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control / — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /home/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 control › control / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 / — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /home/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v1 › v1 / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /home/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v2 › v2 / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /home/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Mobile Safari (iPhone 12)] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v3 › v3 / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+  2 passed (18.0m)

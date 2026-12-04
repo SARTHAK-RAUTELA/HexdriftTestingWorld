@@ -28,6 +28,12 @@
   unrelated code path re-ran). See [cre-t-144-vet-faq-top.md](cre-t-144-vet-faq-top.md) BUG-E and
   [_shared/troubleshooting-changes-not-showing.md](../_shared/troubleshooting-changes-not-showing.md) for the
   full diagnostic playbook — this pattern is likely cloned into other tests on this site/template family.
+- **Two listing sources on comparison pages (found 2026-12-04, SWF177).** Server HTML (Oxygen/PHP) renders one partner list, then the React plugin
+  `insurance-finder-plugin13` (`#insurance-finder-react-js`) fetches `/wp-json/insurance-finder/v1/options?path=<page>` (`options.initialQuotes`:
+  providerName, ratingNumber, standardPlanCost, annualBenefit, defaultSeePlansLink…) and **re-renders the whole list ~0.5–2s later**.
+  If the two disagree you get a flash (e.g. /comparison/ HTML Spot #1 → plugin Lemonade #1, no Spot) that happens even with `convert_optout=1`.
+  Before blaming a Convert test for a listing change: compare the raw HTML order with the wp-json payload, and stack-trace the DOM moves
+  (`testing/swf177-recon/spotprobe.js`). Clearing cache does not fix a mismatch; the plugin data must be edited in WP admin.
 - **`?convert_optout=1` in the URL also bypasses the Cloudflare/WP Rocket page cache, so "fixed by opt-out" does NOT prove a Convert test is the cause.**
   The site serves cached pages with WP Rocket "Remove Unused CSS" (`<style id="wpr-usedcss">`). If that saved CSS is stale or incomplete for one URL,
   the layout breaks only on cached loads, and *any* query string (`?x=123`) loads the full CSS and looks correct. To tell them apart:

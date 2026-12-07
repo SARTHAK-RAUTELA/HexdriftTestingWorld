@@ -1,0 +1,376 @@
+een and (max-width:767px) {\r\n  html body .cre-t-164-container .cre-t-164-wrapper .cre-t-164-top-content2 {\r\n    display: none;\r\n  }\r\n}","js":function(convertContext){ 
+(function () {
+  try {
+    var debug = 0;
+    var variation_name = "cre-t-177";
+
+    /* ===== CONFIG ===== */
+    var RANK1_PARTNER = "Spot"; // V1: "Spot"
+
+    var RANK_2_TO_10 = [
+      { slug: "ASPCA", total: "8.7", classification: "Excellent" },
+      { slug: "Fetch", total: "8.4", classification: "Excellent" },
+      { slug: "Embrace", total: "8.5", classification: "Excellent" },
+      { slug: "Pumpkin", total: "8.1", classification: "Very Good" },
+      { slug: "Figo", total: "7.4", classification: "Very Good" },
+      { slug: "Trupanion", total: "6.9", classification: "Good" },
+      { slug: "LibertyMutual", total: "5.1", classification: "Average" },
+      { slug: "Odie", total: "4.8", classification: "Average" },
+      { slug: "AKC", total: "4.3", classification: "Average" }
+    ];
+
+    var RANK1_DATA = { slug: RANK1_PARTNER, total: "9.6", classification: "Exceptional" };
+    var partnerRatingData = [RANK1_DATA].concat(RANK_2_TO_10);
+
+    var SPOT_STATIC = {
+      logoSrc: "https://petinsurancegurus.com/wp-content/uploads/2026/11/spot-logo.png",
+      logoAlt: "Spot logo",
+      href: "https://go.petinsurancegurus.com/9W598/548B3D/",
+      priceOriginal: "$28.79/mo",
+      priceDiscounted: "$24.90/mo",
+      reimbursement: "90%",
+      annualBenefit: "$10,000",
+      descriptionHtml: "<ul><li>Spot insures more than 1 million pets and offers plans from less than $1/day</li><li>They include 24/7 vet telehealth with every policy and offer up to 10% off for eligible discounts</li><li>Founded in 2019 and underwritten by Independence American Insurance Company</li></ul>",
+      ratingBarHtml: '<img width="166" height="30" alt="" class="ct-image rating-stars" src="https://petinsurancegurus.com/wp-content/uploads/2025/01/5-stars.png"><div class="ct-text-block rating-text"><span class="ct-span"><p><strong>Bonus!</strong> You\'re Eligible for a $25 Visa Gift Card*</p></span></div><img width="750" height="471" alt="" class="ct-image rating-logo" src="https://petinsurancegurus.com/wp-content/uploads/2026/11/visa.svg">'
+    };
+
+    /* ===== helpers ===== */
+    function waitForElement(selector, trigger, delayInterval, delayTimeout) {
+      delayInterval = delayInterval || 50;
+      delayTimeout = delayTimeout || 15000;
+      var interval = setInterval(function () {
+        if (document.querySelector(selector)) {
+          clearInterval(interval);
+          trigger();
+        }
+      }, delayInterval);
+      setTimeout(function () { clearInterval(interval); }, delayTimeout);
+    }
+
+    function live(selector, event, callback) {
+      document.addEventListener(event, function (e) {
+        var el = e.target.closest(selector);
+        if (el) callback.call(el, e);
+      });
+    }
+
+    function normalizeSlug(raw) {
+      return (raw || "")
+        .replace(/^outbound-partner-clicks-/, "")
+        .replace(/-Listing-Only$/, "")
+        .replace(/[^a-zA-Z]/g, "")
+        .toLowerCase();
+    }
+
+    function dataUniqueFor(node) {
+      return node.getAttribute && node.getAttribute("data-unique");
+    }
+
+    /* ===== state ===== */
+    var defaultClass = "cre-t-177-default";
+
+    /* ===== containers / cards ===== */
+    function getContainers() {
+      return Array.prototype.slice.call(
+        document.querySelectorAll('.plan-repeater[data-unique="comparison-table"]')
+      );
+    }
+
+    function isReorderableCard(node) {
+      if (!node || node.nodeType !== 1) return false;
+      var du = dataUniqueFor(node);
+      if (!du || du.indexOf("outbound-partner-clicks-") !== 0) return false;
+      if (node.classList.contains("best-overall-container")) return false;
+      if (node.querySelector(".best-overall-bubble")) return false;
+      return true;
+    }
+
+    function getSlotCards() {
+      var cards = [];
+      getContainers().forEach(function (container) {
+        Array.prototype.forEach.call(container.children, function (node) {
+          if (isReorderableCard(node)) cards.push(node);
+        });
+      });
+      return cards;
+    }
+
+    function getCardsBySlug() {
+      var map = {};
+      getSlotCards().forEach(function (node) {
+        var slug = normalizeSlug(dataUniqueFor(node));
+        if (slug) map[slug] = node;
+      });
+      return map;
+    }
+
+    function getPartnerCard(slug) {
+      return getCardsBySlug()[normalizeSlug(slug)] || null;
+    }
+
+    /* sort inside each container only, never across containers */
+    function reorderWithinContainers(order) {
+      var cardsBySlug = getCardsBySlug();
+      getContainers().forEach(function (container) {
+        var here = Array.prototype.filter.call(container.children, isReorderableCard)
+          .map(function (c) { return normalizeSlug(dataUniqueFor(c)); });
+        var desiredHere = order.filter(function (s) { return here.indexOf(s) !== -1; })
+          .map(function (s) { return cardsBySlug[s]; })
+          .filter(Boolean);
+
+        var live_ = Array.prototype.filter.call(container.children, isReorderableCard);
+        for (var i = 0; i < desiredHere.length; i++) {
+          if (live_[i] === desiredHere[i]) continue;
+          container.insertBefore(desiredHere[i], live_[i] || null);
+          live_ = Array.prototype.filter.call(container.children, isReorderableCard);
+        }
+      });
+    }
+
+    function desiredSlugOrder() {
+      return partnerRatingData.map(function (d) { return normalizeSlug(d.slug); });
+    }
+
+    function applyRankOrder() {
+      reorderWithinContainers(desiredSlugOrder());
+    }
+
+    /* ===== rating text ===== */
+    function applyScorecardText(card, total, classification) {
+      var ratingEl = card.querySelector(".scorecard .rating, .score .rating");
+      if (!ratingEl) return;
+
+      // span version (.scorecard on /comparison/): classify each span by its content
+      var spans = ratingEl.querySelectorAll("span.ct-span");
+      if (spans.length) {
+        Array.prototype.forEach.call(spans, function (s) {
+          var current = s.textContent.trim();
+          var isNumber = /^\d+(\.\d+)?$/.test(current);
+          var isWord = /^[A-Za-z][A-Za-z\s]*$/.test(current);
+          if (isNumber && current !== total) s.textContent = total;
+          else if (isWord && current !== classification) s.textContent = classification;
+        });
+        return;
+      }
+
+      // text-node version (.score on /, /home/, /compare/)
+      var first = ratingEl.firstChild;
+      var last = ratingEl.lastChild;
+      if (first && first.nodeType === 3 && first.nodeValue !== total + " ") first.nodeValue = total + " ";
+      if (last && last.nodeType === 3 && last.nodeValue !== "  " + classification) last.nodeValue = "  " + classification;
+    }
+
+    function applyAllScorecardText() {
+      var map = getCardsBySlug();
+      partnerRatingData.forEach(function (d) {
+        var card = map[normalizeSlug(d.slug)];
+        if (card) applyScorecardText(card, d.total, d.classification);
+      });
+    }
+
+    /* ===== Best Overall ===== */
+    function getBestOverallCard() {
+      return document.querySelector('[data-unique="best-overall"] > [data-unique^="outbound-partner-clicks-"]')
+        || document.querySelector('.plan-repeater[data-unique="comparison-table"] > [data-unique^="outbound-partner-clicks-"]:has(.best-overall-bubble)');
+    }
+
+    function syncBestOverall() {
+      var best = getBestOverallCard();
+      if (!best) return;
+      var source = getPartnerCard(partnerRatingData[0].slug);
+      if (!source) return;
+
+      ["plan-col-1", "plan-col-2"].forEach(function (cls) {
+        var dst = best.querySelector("." + cls);
+        var src = source.querySelector("." + cls);
+        if (dst && src && dst.innerHTML !== src.innerHTML) dst.innerHTML = src.innerHTML;
+      });
+
+      // rating bar sits outside the columns
+      var dstBar = best.querySelector(".rating-bar");
+      var srcBar = source.querySelector(".rating-bar");
+      if (dstBar && srcBar && dstBar.innerHTML !== srcBar.innerHTML) dstBar.innerHTML = srcBar.innerHTML;
+
+      var du = dataUniqueFor(source);
+      if (du && dataUniqueFor(best) !== du) best.setAttribute("data-unique", du);
+
+      applyScorecardText(best, partnerRatingData[0].total, partnerRatingData[0].classification);
+    }
+
+    /* ===== plan detail helpers ===== */
+    function setPlanDetail(card, headingRegex, value) {
+      Array.prototype.forEach.call(card.querySelectorAll(".plan-detail-column"), function (col) {
+        var h = col.querySelector(".plan-detail-heading");
+        var c = col.querySelector(".plan-detail-content .ct-span") || col.querySelector(".plan-detail-content");
+        if (h && c && headingRegex.test(h.textContent) && c.textContent.trim() !== value) c.textContent = value;
+      });
+    }
+
+    function planDetailValue(card, headingRegex) {
+      var found = null;
+      Array.prototype.forEach.call(card.querySelectorAll(".plan-detail-column"), function (col) {
+        var h = col.querySelector(".plan-detail-heading");
+        var c = col.querySelector(".plan-detail-content .ct-span") || col.querySelector(".plan-detail-content");
+        if (h && c && headingRegex.test(h.textContent)) found = c.textContent.trim();
+      });
+      return found;
+    }
+
+    /* ===== Spot override: turns the native Lemonade card into Spot (identity + static content) ===== */
+    function applySpotOverride() {
+      if (RANK1_PARTNER !== "Spot") return;
+
+      var map = getCardsBySlug();
+      if (map["spot"]) return;            // Spot already native or already swapped
+      var card = map["lemonade"];
+      if (!card) return;
+
+      var logo = card.querySelector(".provider-logo");
+      if (logo) {
+        logo.setAttribute("src", SPOT_STATIC.logoSrc);
+        logo.setAttribute("alt", SPOT_STATIC.logoAlt);
+        logo.removeAttribute("srcset");
+        logo.removeAttribute("data-lazy-srcset");
+      }
+      var link = card.querySelector(".provider-link");
+      if (link) link.setAttribute("href", SPOT_STATIC.href);
+
+      var desc = card.querySelector(".plan-description-container .ct-text-block");
+      if (desc) desc.innerHTML = '<span class="ct-span">' + SPOT_STATIC.descriptionHtml + "</span>";
+
+      var cta = card.querySelector(".see-plans-button");
+      if (cta) cta.setAttribute("href", SPOT_STATIC.href);
+
+      var bar = card.querySelector(".rating-bar");
+      if (bar) bar.innerHTML = SPOT_STATIC.ratingBarHtml;
+
+      card.setAttribute("data-unique", "outbound-partner-clicks-Spot-Listing-Only");
+      card.setAttribute("data-cre-t-177-swapped", "1");
+    }
+
+    /* prices and plan details are re-written on EVERY pass for swapped cards,
+       because other code (CRE-T-143 / SWF173) can restore Lemonade's values */
+    function syncSwappedContent() {
+      if (RANK1_PARTNER !== "Spot") return;
+      var card = getPartnerCard("Spot");
+      if (!card || !card.hasAttribute("data-cre-t-177-swapped")) return;
+
+      var po = card.querySelector(".cre-t-143-price-original-hidden");
+      var pd = card.querySelector(".cre-t-143-discounted-price");
+      if (po && po.textContent !== SPOT_STATIC.priceOriginal) po.textContent = SPOT_STATIC.priceOriginal;
+      if (pd && pd.textContent !== SPOT_STATIC.priceDiscounted) pd.textContent = SPOT_STATIC.priceDiscounted;
+
+      var swf = card.querySelector(".SWF173-price");
+      if (swf) {
+        if (swf.getAttribute("data-price") !== SPOT_STATIC.priceDiscounted) swf.setAttribute("data-price", SPOT_STATIC.priceDiscounted);
+        var amt = swf.querySelector(".SWF173-amount");
+        var amtText = SPOT_STATIC.priceDiscounted.replace("/mo", "");
+        if (amt && amt.firstChild && amt.firstChild.nodeType === 3 && amt.firstChild.nodeValue.trim() !== amtText) amt.firstChild.nodeValue = amtText;
+      }
+
+      setPlanDetail(card, /reimbursement/i, SPOT_STATIC.reimbursement);
+      setPlanDetail(card, /annual benefit/i, SPOT_STATIC.annualBenefit);
+    }
+
+    /* ===== plan numbers ===== */
+    function updatePlanNumbers() {
+      getSlotCards().forEach(function (card, i) {
+        var el = card.querySelector(".plan-number");
+        if (el && el.textContent.trim() !== String(i + 1)) el.textContent = String(i + 1);
+      });
+    }
+
+    /* ===== main pass (never clicks Show More / Show Less) ===== */
+    function runFullPass() {
+      document.body.classList.add(defaultClass);
+      if (!getContainers().length) return false;
+
+      applySpotOverride();
+      syncSwappedContent();
+      applyRankOrder();
+      applyAllScorecardText();
+      updatePlanNumbers();
+      syncBestOverall();
+      return true;
+    }
+
+    /* ===== verify / repair (tolerates partial card counts) ===== */
+    function isEverythingCorrect() {
+      var slots = getSlotCards();
+      if (!slots.length) return false;
+
+      var present = slots.map(function (c) { return normalizeSlug(dataUniqueFor(c)); });
+      var desired = desiredSlugOrder().filter(function (s) { return present.indexOf(s) !== -1; });
+      for (var i = 0; i < present.length; i++) {
+        if (present[i] !== desired[i]) return false;
+      }
+
+      if (RANK1_PARTNER === "Spot" && present.indexOf("spot") === -1) return false;
+
+      for (var j = 0; j < slots.length; j++) {
+        var n = slots[j].querySelector(".plan-number");
+        if (n && n.textContent.trim() !== String(j + 1)) return false;
+        var data = partnerRatingData.filter(function (x) { return normalizeSlug(x.slug) === present[j]; })[0];
+        var rel = slots[j].querySelector(".scorecard .rating, .score .rating");
+        if (data && rel && rel.textContent.replace(/\s+/g, "") !== (data.total + data.classification).replace(/\s+/g, "")) return false;
+      }
+
+      // swapped Spot card: price and annual benefit must be Spot's
+      var sc = getPartnerCard("Spot");
+      if (RANK1_PARTNER === "Spot" && sc && sc.hasAttribute("data-cre-t-177-swapped")) {
+        var pd = sc.querySelector(".cre-t-143-discounted-price");
+        if (pd && pd.textContent.trim() !== SPOT_STATIC.priceDiscounted) return false;
+        var ab = planDetailValue(sc, /annual benefit/i);
+        if (ab !== null && ab !== SPOT_STATIC.annualBenefit) return false;
+      }
+
+      var best = getBestOverallCard();
+      if (best && normalizeSlug(dataUniqueFor(best)) !== desiredSlugOrder()[0]) return false;
+
+      return true;
+    }
+
+    function verifyAndRepair() {
+      if (!isEverythingCorrect()) runFullPass();
+    }
+
+    function scheduleVerify() {
+      setTimeout(verifyAndRepair, 400);
+      setTimeout(verifyAndRepair, 1000);
+      setTimeout(verifyAndRepair, 1800);
+      setTimeout(verifyAndRepair, 2500);
+    }
+
+    function initNativeToggleListener() {
+      live(".oxy-read-more-link", "click", function () {
+        scheduleVerify();
+      });
+    }
+
+    /* ===== init ===== */
+    function init() {
+      if (document.body.classList.contains(variation_name)) return;
+      document.body.classList.add(variation_name);
+
+      if (!window.cre_177_listenerAdded) {
+        window.cre_177_listenerAdded = true;
+
+        initNativeToggleListener();
+
+
+        const listenerInterval = setInterval(function () {
+          runFullPass();
+        }, 250);
+
+        setTimeout(function () {
+          clearInterval(listenerInterval);
+        }, 15000);
+      }
+    }
+
+    waitForElement('.plan-repeater[data-unique="comparison-table"]', init, 50, 15000);
+  } catch (e) {
+    if (debug) console.log(e, "error in Test " + variation_name);
+  }
+})();
+}}}],"traffic_allocation":25},{"id":"1000258162","name":"Var #1000258162","key":null,"status":"running","changes":[{"id":1000154171,"type":"defaultCode","data":{"js":null,"css":"","custom_js":null}},{"id":1000154170,"type":"customCode","data":{"css":"\/* ===== cre-t-177 CSS ===== *\/\r\n\r\n\r\n\/* Hide filters entirely (all 3 variations) *\/\r\n\r\n\/* ===== cre-t-177 CSS ===== *\/\r\n\r\n\/* Hide filters entirely (all 3 variations) *\/

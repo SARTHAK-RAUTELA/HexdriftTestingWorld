@@ -1,0 +1,721 @@
+
+Running 20 tests using 1 worker
+
+[1A[2K[1/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  1) [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control / — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: control-home-card1 (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-home-card1-7e8544fa9deee4bb187862acb60b42c60eb8d8d5.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: control-home-best (image/png) ───────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-home-best-6793eefd32d3eaaadbb0cdad37c0fb80fd47786c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: control-home-list (image/png) ───────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-home-list-eb3faca233070f7f563a54d40f6e7090ccd3cff2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Chrome-Desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Chrome-Desktop\error-context.md
+
+
+[1A[2K[2/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  2) [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /home/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: control-home-card1 (image/png) ──────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-home-card1-7e8544fa9deee4bb187862acb60b42c60eb8d8d5.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: control-home-best (image/png) ───────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-home-best-6793eefd32d3eaaadbb0cdad37c0fb80fd47786c.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: control-home-list (image/png) ───────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-home-list-eb3faca233070f7f563a54d40f6e7090ccd3cff2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Chrome-Desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Chrome-Desktop\error-context.md
+
+
+[1A[2K[3/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  3) [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #1 partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Lemonade"[39m
+    Received: [31m"Spot"[39m
+
+       97 |   slots.forEach((s, i) => {
+       98 |     const [name, total, cls] = expected[i];
+    >  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+          |                                                   ^
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+      101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+      102 |   });
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:99:51)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Embrace"[39m
+    Received: [31m"Pumpkin"[39m
+
+       97 |   slots.forEach((s, i) => {
+       98 |     const [name, total, cls] = expected[i];
+    >  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+          |                                                   ^
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+      101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+      102 |   });
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:99:51)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #5 partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Pumpkin"[39m
+    Received: [31m"Embrace"[39m
+
+       97 |   slots.forEach((s, i) => {
+       98 |     const [name, total, cls] = expected[i];
+    >  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+          |                                                   ^
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+      101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+      102 |   });
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:99:51)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #8 Liberty-Mutual rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"5.1 Average"[39m
+    Received: [31m"6.4 Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #9 Odie rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"[7m4.8[27m Average"[39m
+    Received: [31m"[7m5.9[27m Average"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #1 VIEW PLANS href
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/go\.petinsurancegurus\.com\/9W598\/GTSC3\//[39m
+    Received string:  [31m"https://go.petinsurancegurus.com/9W598/548B3D/"[39m
+
+      121 |         const want = PARTNER[FIRST[arm]];
+      122 |         const c1 = L.slots[0];
+    > 123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);
+          |                                                       ^
+      124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+      125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+      126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:123:55
+
+    Error: #1 logo href
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/go\.petinsurancegurus\.com\/9W598\/GTSC3\//[39m
+    Received string:  [31m"https://go.petinsurancegurus.com/9W598/548B3D/"[39m
+
+      122 |         const c1 = L.slots[0];
+      123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);
+    > 124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+          |                                                  ^
+      125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+      126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+      127 |
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:124:50
+
+    Error: #1 logo
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/lemonade-logo/[39m
+    Received string:  [31m"https://petinsurancegurus.com/wp-content/uploads/2026/11/spot-logo.png"[39m
+
+      123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);
+      124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+    > 125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+          |                                         ^
+      126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+      127 |
+      128 |         // pricing removed (V2/V3) or kept and correct for the partner (control/V1)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:125:41
+
+    Error: #1 yellow bar
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/84,492 people ranked Lemonade as 4\.9 on/[39m
+    Received string:  [31m"Bonus! You're Eligible for a $25 Visa Gift Card*"[39m
+
+      124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);
+      125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);
+    > 126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);
+          |                                              ^
+      127 |
+      128 |         // pricing removed (V2/V3) or kept and correct for the partner (control/V1)
+      129 |         for (const s of L.slots) {
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:126:46
+
+    Error: #1 shows its own plan cost
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/\$20\.28\/mo|\$23\.44\/mo/[39m
+    Received string:  [31m"REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000 | AVERAGE PLAN COST $24.90/mo"[39m
+
+      132 |         if (!NO_PRICE[arm]) {
+      133 |           const joined = c1.priceTexts.join(' | ');
+    > 134 |           expect.soft(joined, '#1 shows its own plan cost').toMatch(want.price);
+          |                                                             ^
+      135 |           expect.soft(joined, '#1 shows its own annual benefit').toContain(want.benefit);
+      136 |         }
+      137 |
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:134:61
+
+    Error: #1 shows its own annual benefit
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoContain[2m([22m[32mexpected[39m[2m) // indexOf[22m
+
+    Expected substring: [32m"$20,000"[39m
+    Received string:    [31m"REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000 | AVERAGE PLAN COST $24.90/mo"[39m
+
+      133 |           const joined = c1.priceTexts.join(' | ');
+      134 |           expect.soft(joined, '#1 shows its own plan cost').toMatch(want.price);
+    > 135 |           expect.soft(joined, '#1 shows its own annual benefit').toContain(want.benefit);
+          |                                                                  ^
+      136 |         }
+      137 |
+      138 |         // V2/V3 layout from the wireframe
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:135:66
+
+    Error: Best Overall partner
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"Lemonade"[39m
+    Received: [31m"Spot"[39m
+
+      148 |         // Best Overall = #1 listing
+      149 |         if (L.best) {
+    > 150 |           expect.soft(short(L.best.du), 'Best Overall partner').toBe(FIRST[arm]);
+          |                                                                 ^
+      151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);
+      152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);
+      153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:150:65
+
+    Error: Best Overall href
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/go\.petinsurancegurus\.com\/9W598\/GTSC3\//[39m
+    Received string:  [31m"https://go.petinsurancegurus.com/9W598/548B3D/"[39m
+
+      149 |         if (L.best) {
+      150 |           expect.soft(short(L.best.du), 'Best Overall partner').toBe(FIRST[arm]);
+    > 151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);
+          |                                                            ^
+      152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);
+      153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);
+      154 |           const bestLoc = page.locator('[data-unique="best-overall"], .plan-repeater[data-unique="comparison-table"] > :has(.best-overall-bubble)').first();
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:151:60
+
+    Error: Best Overall plan cost
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoMatch[2m([22m[32mexpected[39m[2m)[22m
+
+    Expected pattern: [32m/\$20\.28\/mo|\$23\.44\/mo/[39m
+    Received string:  [31m"REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000 | AVERAGE PLAN COST $28.79/mo"[39m
+
+      151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);
+      152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);
+    > 153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);
+          |                                                                                     ^
+      154 |           const bestLoc = page.locator('[data-unique="best-overall"], .plan-repeater[data-unique="comparison-table"] > :has(.best-overall-bubble)').first();
+      155 |           await bestLoc.scrollIntoViewIfNeeded().catch(() => {});
+      156 |           await shot(bestLoc, info, `${arm}${slug(p) ? '-' + slug(p) : '-home'}-best`);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:153:85
+
+    attachment #1: control-comparison-card1 (image/png) ────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-comparison-card1-fc5e7ad43b2123a6b98c50859cc670f6ae3c7c97.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: control-comparison-best (image/png) ─────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-comparison-best-38244f3dececcc0170822907005b66f6f05ecf7d.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: control-comparison-list (image/png) ─────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-comparison-list-df51ea649e511e0aa10a886dd81c0430a7db4cae.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Chrome-Desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Chrome-Desktop\error-context.md
+
+
+[1A[2K[4/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K  4) [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:118:9
+
+    attachment #1: control-compare-card1 (image/png) ───────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-compare-card1-978f3cbb2a796f8e2b3b4e945d5f9b47466c68f2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: control-compare-best (image/png) ────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-compare-best-2cbec423846bdac405d856d31ce27b77dfb33216.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: control-compare-list (image/png) ────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Chrome-Desktop\attachments\control-compare-list-a10ece71ad0fc265491b67d5d86d2e2a0c32edff.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Chrome-Desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Chrome-Desktop\error-context.md
+
+
+[1A[2K[5/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 control › control / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K  5) [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 control › control / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #8 Liberty-Mutual rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"5.1 Average"[39m
+    Received: [31m"6.4 Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #9 Odie rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"[7m4.8[27m Average"[39m
+    Received: [31m"[7m5.9[27m Average"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:176:9
+
+    Error: #3 Fetch rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m4[27m Excellent"[39m
+    Received: [31m"8.[7m5[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:183:9
+
+    Error: #4 Embrace rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"8.[7m5[27m Excellent"[39m
+    Received: [31m"8.[7m4[27m Excellent"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:183:9
+
+    Error: #7 Trupanion rating
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"6.[7m9[27m Good"[39m
+    Received: [31m"6.[7m8[27m Good"[39m
+
+       99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);
+      100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));
+    > 101 |     expect.soft(s.score.replace(/\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);
+          |                                                                           ^
+      102 |   });
+      103 | }
+      104 |
+        at forEach (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:101:75)
+        at checkOrderAndRatings (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:97:9)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\swf177-remove-pricing.spec.js:183:9
+
+    attachment #1: control-showmore (image/png) ────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Chrome-Desktop\attachments\control-showmore-1fa3fc4c18ffeb6981e45c0720cae2d412d95c7b.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Chrome-Desktop\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Chrome-Desktop\error-context.md
+
+
+[1A[2K[6/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[7/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[8/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[9/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v1 › v1 /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[10/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v1 › v1 / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K[11/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[12/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[13/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[14/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v2 › v2 /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[15/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v2 › v2 / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K[16/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 / — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[17/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /home/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[18/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /comparison/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[19/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 v3 › v3 /compare/ — order, ratings, #1 listing, Best Overall, pricing
+[1A[2K[20/20] [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 v3 › v3 / — Show More reveals #8–#10 with correct ratings, Show Less collapses
+[1A[2K  5 failed
+    [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control / — order, ratings, #1 listing, Best Overall, pricing 
+    [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /home/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /comparison/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:108:7 › SWF177 control › control /compare/ — order, ratings, #1 listing, Best Overall, pricing 
+    [Chrome Desktop] › testing\swf177-remove-pricing.spec.js:165:5 › SWF177 control › control / — Show More reveals #8–#10 with correct ratings, Show Less collapses 
+  15 passed (11.5m)

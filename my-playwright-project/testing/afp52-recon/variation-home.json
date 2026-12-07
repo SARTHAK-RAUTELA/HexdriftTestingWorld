@@ -1,0 +1,271 @@
+{
+  "url": "https://www.financialprofessionals.org/?_vis_preview_data=eyJhIjoiMDg0ODI1ODRmOWUxYzM5MjliMjg1NDlhYzRkMWMwYTYiLCJlIjp7IjkzIjp7InYiOiIyIiwiZCI6MCwicyI6MCwidGciOjAsInQiOjAsInRkIjowLCJsIjowLCJhbGgiOjAsImlwbGUiOjAsImlobyI6MCwicGFoaSI6bnVsbCwic2FiZXIiOm51bGwsIm5ld1F1ZXJ5Qm94IjpudWxsLCJkYXRhUmVnaW9uIjpudWxsLCJtYXRjaFR5cGUiOm51bGwsImNuIjoidW5kZWZpbmVkIiwidXJsIjoiaHR0cHMlMjUzQSUyNTJGJTI1MkZ3d3cuZmluYW5jaWFscHJvZmVzc2lvbmFscy5vcmclMjUyRiIsImFwcCI6ImFwcCIsInRzIjoxNzk1Nzg2OTYwMTY1fX19",
+  "exp": {
+    "name": "[QA] AFP52 - Other - Member Benefits Reposition",
+    "type": "VISUAL_AB",
+    "combo": "2",
+    "status": "RUNNING",
+    "urlRegex": "",
+    "segment": "true",
+    "sections": {
+      "1": {
+        "path": "",
+        "triggers": [],
+        "globalWidgetSnippetIds": {
+          "1": [],
+          "2": []
+        },
+        "editorXPaths": {
+          "1": [],
+          "2": []
+        },
+        "segment": {
+          "1": "0",
+          "2": "0"
+        },
+        "variations": {
+          "1": [],
+          "2": [
+            {
+              "tag": "C_1165615_93_1_2_0",
+              "xpath": "HEAD",
+              "cpath": "",
+              "rtag": "R_1165615_93_1_2_0"
+            }
+          ]
+        },
+        "variation_names": {
+          "1": "Control",
+          "2": "Variation-1"
+        },
+        "loaded": {
+          "0": true
+        }
+      }
+    },
+    "goals": {
+      "1": {
+        "mca": false,
+        "identifier": "memberBrochureDownloads",
+        "type": "CUSTOM_GOAL",
+        "name": "Member Brochure Downloads"
+      },
+      "2": {
+        "mca": false,
+        "identifier": "newMembershipRegistrations",
+        "type": "CUSTOM_GOAL",
+        "name": "New Membership Registrations"
+      },
+      "3": {
+        "mca": false,
+        "identifier": "vwo_pageView",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Visit Join Us Page"
+      },
+      "4": {
+        "mca": false,
+        "identifier": "vwo_pageView",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Visit Membership Brochure Page"
+      },
+      "5": {
+        "mca": false,
+        "identifier": "vwo_pageView",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Visit Corporate Membership Page"
+      },
+      "6": {
+        "mca": false,
+        "identifier": "vwo_pageView",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Visit Member Benefits Page"
+      },
+      "7": {
+        "mca": false,
+        "url": ".afp-nav__item a[href=\"/membership/explore-membership/join\"]",
+        "identifier": "vwo_dom_click",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Clicks on ‘Join AFP/Explore AFP Membership’ Link"
+      },
+      "8": {
+        "mca": false,
+        "url": ".afp-nav__item a[href=\"/membership/explore-membership/afp-membership-brochure\"]",
+        "identifier": "vwo_dom_click",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Clicks on ‘AFP Membership Brochure’ Link"
+      },
+      "9": {
+        "mca": false,
+        "url": ".afp-nav__item a[href=\"/membership/explore-membership/afp-corporate-membership\"]",
+        "identifier": "vwo_dom_click",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Clicks on ’AFP Corporate Membership” Link"
+      },
+      "10": {
+        "mca": false,
+        "url": ".hs-submit [type=\"submit\"][value=\"Download\"]",
+        "identifier": "vwo_dom_click",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Clicks on Corporate Membership ‘Download Brochure' Button"
+      },
+      "11": {
+        "mca": false,
+        "url": ".afp-button-primary[href=\"mailto:corporatemembership@financialprofessionals.org\"]",
+        "identifier": "vwo_dom_click",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Clicks on Corporate Membership ‘Talk to Sales' Button"
+      },
+      "12": {
+        "mca": false,
+        "url": ".afp-button-primary-alt[href*=\"https://na2.docusign.net/Member/PowerFormSigning.aspx\"]",
+        "identifier": "vwo_dom_click",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Clicks on Corporate Membership ‘Register Your Team' Button"
+      },
+      "13": {
+        "mca": false,
+        "url": ".afp-nav__item [href=\"/membership/explore-membership/benefits\"]",
+        "identifier": "vwo_dom_click",
+        "type": "CUSTOM_GOAL",
+        "name": "AFP52 - Clicks on ‘All AFP Member Benefits/Member Benefits’ Link"
+      }
+    }
+  },
+  "bodyClass": "AFP_52",
+  "navCount": 1,
+  "navs": [
+    "<li class=\"afp-nav__item\">\n            <button type=\"button\" class=\"afp-nav__link has-sub\" aria-expanded=\"false\">\n                Membership\n            </button>\n            <ul class=\"afp-nav__sub-nav\">\n                            <li class=\"afp-nav__item\">\n                <div href=\"/membership/member-resources\" class=\"afp-nav__link afp-nav__sub-nav-title\">\n                    Member Resources\n                </div>\n                <button type=\"button\" class=\"afp-nav__link has-sub\" aria-expanded=\"false\">\n                    Member Resources\n                </button>\n                <ul class=\"afp-nav__sub-nav\"><li class=\" afp-nav__item\">\n                <a href=\"/membership/explore-membership/benefits\" target=\"_self\" class=\"afp-nav__link\">Member Benefits</a>\n            </li>\n                                <li class=\" afp-nav__item\">\n                <a href=\"/membership/member-resources/renew\" target=\"_self\" class=\"afp-nav__link\">Renew Your Membership</a>\n            </li>\n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/member-resources/member-only-tools\" target=\"_self\" class=\"afp-nav__link\">Member-Only Tools</a>\n            </li>\n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/member-resources/member-only-training\" target=\"_self\" class=\"afp-nav__link\">Member-Only Training</a>\n            </li>\n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/member-resources/certified-member-perks\" target=\"_self\" class=\"afp-nav__link\">Certified Member Perks</a>\n            </li>\n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/member-resources/afp-collaborate\" target=\"_self\" class=\"afp-nav__link\">AFP Collaborate</a>\n            </li>\n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/member-resources/afp-connection-hub\" target=\"_self\" class=\"afp-nav__link\">AFP Connection Hub</a>\n            </li>\n\n                </ul>\n            </li>\n            <li class=\"afp-nav__item\">\n                <div href=\"/membership/explore-membership\" class=\"afp-nav__link afp-nav__sub-nav-title\">\n                    Explore Membership\n                </div>\n                <button type=\"button\" class=\"afp-nav__link has-sub\" aria-expanded=\"false\">\n                    Explore Membership\n                </button>\n                <ul class=\"afp-nav__sub-nav\">\n                                <li class=\" afp-nav__item\">\n                <a href=\"/membership/explore-membership/join\" target=\"_self\" class=\"afp-nav__link\">Explore AFP Membership</a>\n            </li>\n            \n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/explore-membership/afp-membership-brochure\" target=\"_self\" class=\"afp-nav__link\">AFP Membership Brochure</a>\n            </li>\n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/explore-membership/afp-corporate-membership\" target=\"_self\" class=\"afp-nav__link\">AFP Corporate Membership</a>\n            </li>\n            <li class=\" afp-nav__item\">\n                <a href=\"/membership/explore-membership/get-involved\" target=\"_self\" class=\"afp-nav__link\">Volunteer Opportunities</a>\n            </li>\n\n                </ul>\n            </li>\n\n            </ul>\n        </li>"
+  ],
+  "subLinks": [
+    {
+      "t": "Member Benefits",
+      "h": "/membership/explore-membership/benefits",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "Renew Your Membership",
+      "h": "/membership/member-resources/renew",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "Member-Only Tools",
+      "h": "/membership/member-resources/member-only-tools",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "Member-Only Training",
+      "h": "/membership/member-resources/member-only-training",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "Certified Member Perks",
+      "h": "/membership/member-resources/certified-member-perks",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "AFP Collaborate",
+      "h": "/membership/member-resources/afp-collaborate",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "AFP Connection Hub",
+      "h": "/membership/member-resources/afp-connection-hub",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "Explore AFP Membership",
+      "h": "/membership/explore-membership/join",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "AFP Membership Brochure",
+      "h": "/membership/explore-membership/afp-membership-brochure",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "AFP Corporate Membership",
+      "h": "/membership/explore-membership/afp-corporate-membership",
+      "vis": false,
+      "liVis": false
+    },
+    {
+      "t": "Volunteer Opportunities",
+      "h": "/membership/explore-membership/get-involved",
+      "vis": false,
+      "liVis": false
+    }
+  ],
+  "intro": "\n    <div class=\"card--hero__media\" style=\"background-image: url('/images/default-source/afponline-images/afp-26_website_header_image_sep.jpg?sfvrsn=ca25c96b_0')\"></div>\n    <div class=\"container container--large\">\n        <div class=\"card--hero__content\">\n            <h1 class=\"card--hero__title\">Become a Member of AFP</h1>\n            <p class=\"card--hero__text\">Practitioner-driven. Peer-informed. Grounded in real-world experience. AFP connects corporate finance professionals to each other—and to ideas and solutions that translate into real impact.</p>\n                <a class=\"card--hero__btn\" href=\"https://www.financialprofessionals.org/membership/explore-membership/join\">Join AFP</a>\n        </div>\n    </div>\n",
+  "title": "[V1]AFP | The Association for Financial Professionals",
+  "joinLinksAnywhere": [
+    {
+      "t": "Join",
+      "h": "/membership/benefits/join-now",
+      "vis": true,
+      "inSub": false
+    },
+    {
+      "t": "Member Benefits",
+      "h": "/membership/explore-membership/benefits",
+      "vis": false,
+      "inSub": true
+    },
+    {
+      "t": "Explore AFP Membership",
+      "h": "/membership/explore-membership/join",
+      "vis": false,
+      "inSub": true
+    },
+    {
+      "t": "AFP Membership Brochure",
+      "h": "/membership/explore-membership/afp-membership-brochure",
+      "vis": false,
+      "inSub": true
+    },
+    {
+      "t": "AFP Corporate Membership",
+      "h": "/membership/explore-membership/afp-corporate-membership",
+      "vis": false,
+      "inSub": true
+    },
+    {
+      "t": "Benefits of Certification",
+      "h": "/certification/looking-to-be-certified/benefits-of-certification",
+      "vis": false,
+      "inSub": true
+    },
+    {
+      "t": "AFP Corporate Training",
+      "h": "/training-resources/afp-learn/afp-corporate-training",
+      "vis": false,
+      "inSub": true
+    },
+    {
+      "t": "Join AFP",
+      "h": "https://www.financialprofessionals.org/membership/explore-membership/join",
+      "vis": true,
+      "inSub": false
+    },
+    {
+      "t": "Benefits of Certification",
+      "h": "/certification/looking-to-be-certified/benefits-of-certification",
+      "vis": true,
+      "inSub": false
+    },
+    {
+      "t": "AFP Corporate Training",
+      "h": "/training-resources/afp-learn/afp-corporate-training",
+      "vis": true,
+      "inSub": false
+    }
+  ]
+}

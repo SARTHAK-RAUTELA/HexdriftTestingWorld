@@ -1,479 +1,429 @@
 (function () {
   try {
     var debug = 0;
-    var variation_name = "cre-t-170";
+    var variation_name = "cre-t-177";
 
-    // TODO: replace with the Convert goal ID for "SWF170 - Clicks on Check Prices Button in Hero"
-    var heroCtaGoalId = "SWF170_GOAL_ID";
+    /* ===== CONFIG: set per variation ===== */
+    var RANK1_PARTNER = "Spot"; // V1 and V3: "Spot", V2: "Lemonade"
 
-    var maxTravelers = 10;
+    var RANK_2_TO_10 = [
+      { slug: "ASPCA", total: "8.7", classification: "Excellent" },
+      { slug: "Fetch", total: "8.4", classification: "Excellent" },
+      { slug: "Embrace", total: "8.5", classification: "Excellent" },
+      { slug: "Pumpkin", total: "8.1", classification: "Very Good" },
+      { slug: "Figo", total: "7.4", classification: "Very Good" },
+      { slug: "Trupanion", total: "6.9", classification: "Good" },
+      { slug: "LibertyMutual", total: "5.1", classification: "Average" },
+      { slug: "Odie", total: "4.8", classification: "Average" },
+      { slug: "AKC", total: "4.3", classification: "Average" }
+    ];
 
-    // Same lists the live funnel uses (popular first, then all countries)
-    var popularCountries = ["Italy", "France", "Spain", "Greece", "Germany", "Canada", "Japan", "Mexico", "United Kingdom", "Portugal"];
-    var allCountries = ["Afghanistan", "Aland Islands", "Albania", "Algeria", "American Samoa", "Andorra", "Angola", "Anguilla", "Antarctica", "Antigua and Barbuda", "Argentina", "Armenia", "Aruba", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bermuda", "Bhutan", "Bolivia", "Bonaire", "Bosnia and Herzegovina", "Botswana", "Bouvet Island", "Brazil", "British Indian Ocean Territory", "British Virgin Islands", "Brunei", "Bulgaria", "Burkina Faso", "Burundi", "Cabo Verde", "Cambodia", "Cameroon", "Canada", "Cayman Islands", "Central African Republic", "Chad", "Chile", "China", "Christmas Island", "Cocos Islands", "Colombia", "Comoros", "Congo (Congo-Brazzaville)", "Cook Islands", "Costa Rica", "Cote d'Ivoire", "Croatia", "Cuba", "Curaçao", "Cyprus", "Czechia", "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Eswatini", "Ethiopia", "Falkland Islands", "Faroe Islands", "Fiji", "Finland", "France", "French Guiana", "French Polynesia", "French Southern Territories", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece", "Greenland", "Grenada", "Guadeloupe", "Guam", "Guatemala", "Guernsey", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Heard Island and McDonald Islands", "Honduras", "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Isle of Man", "Israel", "Italy", "Jamaica", "Japan", "Jersey", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Macau", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Martinique", "Mauritania", "Mauritius", "Mayotte", "Mexico", "Micronesia", "Moldova", "Monaco", "Mongolia", "Montenegro", "Montserrat", "Morocco", "Mozambique", "Myanmar", "Namibia", "Nauru", "Nepal", "Netherlands", "New Caledonia", "New Zealand", "Nicaragua", "Niger", "Nigeria", "Niue", "Norfolk Island", "North Korea", "North Macedonia", "Northern Mariana Islands", "Norway", "Oman", "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Pitcairn", "Poland", "Portugal", "Puerto Rico", "Qatar", "Reunion", "Romania", "Russia", "Rwanda", "Saint Barthelemy", "Saint Helena, Ascension and Tristan da Cunha", "Saint Kitts and Nevis", "Saint Lucia", "Saint Martin", "Saint Pierre and Miquelon", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Scotland", "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Sint Maarten", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Georgia and the South Sandwich Islands", "South Korea", "South Sudan", "Spain", "Sri Lanka", "Sudan", "Suriname", "Svalbard and Jan Mayen", "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "Timor-Leste", "Togo", "Tokelau", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos Islands", "Tuvalu", "U.S. Virgin Islands", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "United States Minor Outlying Islands", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City", "Venezuela", "Vietnam", "Wallis and Futuna", "Western Sahara", "Yemen", "Zambia", "Zimbabwe"];
-    var unavailableCountries = ["Afghanistan", "Myanmar", "Burkina Faso", "Chad", "Congo (Congo-Brazzaville)", "Equatorial Guinea", "Eritrea", "Haiti", "Iran", "Laos", "Libya", "Mali", "Niger", "Sierra Leone", "Somalia", "South Sudan", "Sudan", "Syria", "Yemen", "Angola", "Antigua and Barbuda", "Benin", "Burundi", "Cote d'Ivoire", "Cuba", "Dominica", "Gabon", "Gambia", "Malawi", "Mauritania", "Nigeria", "Senegal", "Tanzania", "Togo", "Tonga", "Venezuela", "Zambia", "Zimbabwe"];
-    var states = [["AL", "Alabama"], ["AK", "Alaska"], ["AZ", "Arizona"], ["AR", "Arkansas"], ["CA", "California"], ["CO", "Colorado"], ["CT", "Connecticut"], ["DE", "Delaware"], ["FL", "Florida"], ["GA", "Georgia"], ["HI", "Hawaii"], ["ID", "Idaho"], ["IL", "Illinois"], ["IN", "Indiana"], ["IA", "Iowa"], ["KS", "Kansas"], ["KY", "Kentucky"], ["LA", "Louisiana"], ["ME", "Maine"], ["MD", "Maryland"], ["MA", "Massachusetts"], ["MI", "Michigan"], ["MN", "Minnesota"], ["MS", "Mississippi"], ["MO", "Missouri"], ["MT", "Montana"], ["NE", "Nebraska"], ["NV", "Nevada"], ["NH", "New Hampshire"], ["NJ", "New Jersey"], ["NM", "New Mexico"], ["NY", "New York"], ["NC", "North Carolina"], ["ND", "North Dakota"], ["OH", "Ohio"], ["OK", "Oklahoma"], ["OR", "Oregon"], ["PA", "Pennsylvania"], ["RI", "Rhode Island"], ["SC", "South Carolina"], ["SD", "South Dakota"], ["TN", "Tennessee"], ["TX", "Texas"], ["UT", "Utah"], ["VT", "Vermont"], ["VA", "Virginia"], ["WA", "Washington"], ["WV", "West Virginia"], ["WI", "Wisconsin"], ["WY", "Wyoming"], ["DC", "District of Columbia"]];
+    var RANK1_DATA = { slug: RANK1_PARTNER, total: "9.6", classification: "Exceptional" };
+    var partnerRatingData = [RANK1_DATA].concat(RANK_2_TO_10);
+    var EXPECTED_CARDS = partnerRatingData.length;
 
-    // Copied from the funnel's tooltips (quoteStepTooltips in the CMS); ages uses the funnel's step description
-    var tooltips = {
-      destination: "Select the country where you’ll spend the most time during your trip.",
-      departureDate: "Enter the date you leave home to start your trip.",
-      returnDate: "Enter the date you expect to return home from your trip.",
-      residenceState: "Select your primary state of residence. Available plans and coverage may vary by state.",
-      ages: "Add the age of everyone in your group.",
-      tripCost: "Enter the total prepaid, non-refundable trip cost for all travelers you want to insure.",
-      tripPurchaseDate: "Enter the date you made your first payment or deposit toward this trip. This may affect eligibility for certain benefits.",
+    var SPOT_STATIC = {
+      logoSrc: "https://petinsurancegurus.com/wp-content/uploads/2026/11/spot-logo.png",
+      logoAlt: "Spot logo",
+      href: "https://go.petinsurancegurus.com/9W598/548B3D/",
+      priceOriginal: "$28.79/mo",
+      priceDiscounted: "$24.90/mo",
+      descriptionHtml: "<ul><li>Spot insures more than 1 million pets and offers plans from less than $1/day</li><li>They include 24/7 vet telehealth with every policy and offer up to 10% off for eligible discounts</li><li>Founded in 2019 and underwritten by Independence American Insurance Company</li></ul>",
+      ratingBarHtml: '<img width="166" height="30" alt="" class="ct-image rating-stars" src="https://petinsurancegurus.com/wp-content/uploads/2025/01/5-stars.png"><div class="ct-text-block rating-text"><span class="ct-span"><p><strong>Bonus!</strong> You\'re Eligible for a $25 Visa Gift Card*</p></span></div><img width="750" height="471" alt="" class="ct-image rating-logo" src="https://petinsurancegurus.com/wp-content/uploads/2026/11/visa.svg">'
     };
+    var SPOT_FIRST_BULLET_TEXT = "Spot insures more than 1 million pets and offers plans from less than $1/day";
 
-    var infoIcon = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>';
-    var chevronIcon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
-
-    /** Utility: Wait for element **/
-    function waitForElement(selector, trigger, delayInterval = 50, delayTimeout = 15000) {
-      const interval = setInterval(() => {
+    /* ===== helpers ===== */
+    function waitForElement(selector, trigger, delayInterval, delayTimeout) {
+      delayInterval = delayInterval || 50;
+      delayTimeout = delayTimeout || 15000;
+      var interval = setInterval(function () {
         if (document.querySelector(selector)) {
           clearInterval(interval);
-          clearTimeout(timeout);
-          trigger(document.querySelector(selector));
+          trigger();
         }
       }, delayInterval);
-      const timeout = setTimeout(() => clearInterval(interval), delayTimeout);
+      setTimeout(function () { clearInterval(interval); }, delayTimeout);
     }
 
-    /** Utility: Live event binding (pass capture = true to run before the site's handlers) **/
-    function live(selector, event, callback, context = document, capture = false) {
-      function addEvent(el, type, handler) {
-        el.addEventListener(type, handler, capture);
-      }
-
-      if (!Element.prototype.matches) {
-        Element.prototype.matches =
-          Element.prototype.webkitMatchesSelector ||
-          Element.prototype.msMatchesSelector ||
-          function (s) {
-            const matches = (this.document || this.ownerDocument).querySelectorAll(s);
-            let i = matches.length;
-            while (--i >= 0 && matches.item(i) !== this) {}
-            return i > -1;
-          };
-      }
-
-      addEvent(context, event, function (e) {
-        let el = e.target;
-        while (el && el !== context && !el.matches(selector)) el = el.parentElement;
-        if (el && el !== context && el.matches(selector)) callback.call(el, e);
+    function live(selector, event, callback) {
+      document.addEventListener(event, function (e) {
+        var el = e.target.closest(selector);
+        if (el) callback.call(el, e);
       });
     }
 
-    /** Utility: Debounce **/
-    function debounce(func, timeout = 300) {
-      let timer;
-      return (...args) => {
-        clearTimeout(timer);
-        timer = setTimeout(() => {
-          func.apply(this, args);
-        }, timeout);
-      };
+    function insertHtmlBefore(el, html) { if (el) el.insertAdjacentHTML("beforebegin", html); }
+    function insertHtmlAfter(el, html) { if (el) el.insertAdjacentHTML("afterend", html); }
+
+    function normalizeSlug(raw) {
+      return (raw || "")
+        .replace(/^outbound-partner-clicks-/, "")
+        .replace(/-Listing-Only$/, "")
+        .replace(/[^a-zA-Z]/g, "")
+        .toLowerCase();
     }
 
-    /** Utility: Observe Selector (returns a function that disconnects the observer) **/
-    function observeSelector(selector, callback, options = {}) {
-      const document = options.document || window.document;
-      const processed = new Map();
-      let obs;
-      let isDone = false;
+    function dataUniqueFor(node) {
+      return node.getAttribute && node.getAttribute("data-unique");
+    }
 
-      const done = () => {
-        if (obs) obs.disconnect();
-        isDone = true;
-      };
+    /* ===== state ===== */
+    var defaultClass = "cre-t-177-default";
+    var listenerInterval = null;
+    var autoExpanded = false;
+    var autoCollapsed = false;
+    var lastExpandClick = 0;
+    var stableTicks = 0;
 
-      const processElement = (el) => {
-        if (!processed.has(el)) {
-          processed.set(el, true);
-          callback(el);
-          if (options.once) {
-            done();
-            return true;
-          }
-        }
-        return false;
-      };
+    function getReadMoreLink() {
+      return document.querySelector(".oxy-read-more-link");
+    }
 
-      const lookForSelector = () => {
-        const elParent = document.documentElement;
-        if (elParent.matches(selector) || elParent.querySelector(selector)) {
-          elParent.querySelectorAll(selector).forEach((el) => processElement(el));
-        }
-      };
+    /* ===== containers / cards ===== */
+    function getContainers() {
+      return Array.prototype.slice.call(
+        document.querySelectorAll('.plan-repeater[data-unique="comparison-table"]')
+      );
+    }
 
-      const debouncedLookForSelector = debounce(lookForSelector, 100);
+    function isReorderableCard(node) {
+      if (!node || node.nodeType !== 1) return false;
+      var du = dataUniqueFor(node);
+      if (!du || du.indexOf("outbound-partner-clicks-") !== 0) return false;
+      if (node.classList.contains("best-overall-container")) return false;
+      if (node.querySelector(".best-overall-bubble")) return false;
+      return true;
+    }
 
-      // Initial check for the selector on page load
-      lookForSelector();
-
-      if (!isDone) {
-        obs = new MutationObserver(() => {
-          debouncedLookForSelector();
+    function getSlotCards() {
+      var cards = [];
+      getContainers().forEach(function (container) {
+        Array.prototype.forEach.call(container.children, function (node) {
+          if (isReorderableCard(node)) cards.push(node);
         });
-        obs.observe(document, { attributes: false, childList: true, subtree: true });
-      }
-
-      return done;
-    }
-
-    // Next.js routes client-side, so re-run when the path changes
-    function historyChangeListener(callback) {
-      var lastPath = location.pathname;
-      var notify = function () {
-        if (location.pathname === lastPath) return;
-        lastPath = location.pathname;
-        callback();
-      };
-      ["pushState", "replaceState"].forEach(function (method) {
-        var original = history[method];
-        history[method] = function () {
-          var result = original.apply(this, arguments);
-          notify();
-          return result;
-        };
       });
-      window.addEventListener("popstate", notify);
+      return cards;
     }
 
-    function scrollToEl(el) {
-      if (!el) return;
-      var top = el.getBoundingClientRect().top + window.pageYOffset - 120;
-      window.scrollTo({ top: Math.max(top, 0), behavior: "smooth" });
-    }
-
-    function trackHeroCta() {
-      window._conv_q = window._conv_q || [];
-      _conv_q.push(["triggerConversion", heroCtaGoalId]);
-    }
-
-    // Local yyyy-mm-dd (the funnel's URL date format)
-    function toISODate(date) {
-      var month = String(date.getMonth() + 1).padStart(2, "0");
-      var day = String(date.getDate()).padStart(2, "0");
-      return date.getFullYear() + "-" + month + "-" + day;
-    }
-
-    function today() {
-      return toISODate(new Date());
-    }
-
-    function oneYearAgo() {
-      var date = new Date();
-      date.setFullYear(date.getFullYear() - 1);
-      return toISODate(date);
-    }
-
-    /* ===== Markup ===== */
-
-    function tooltipHTML(key, label) {
-      return `<span class="cre-t-170-tip" tabindex="0" role="button" aria-label="More info: ${label}">${infoIcon}<span class="cre-t-170-tip__bubble" role="tooltip">${tooltips[key]}</span></span>`;
-    }
-
-    function labelHTML(key, label, forId) {
-      var text = forId ? `<label for="${forId}">${label}</label>` : `<span>${label}</span>`;
-      return `<div class="cre-t-170-label">${text}${tooltipHTML(key, label)}</div>`;
-    }
-
-    function fieldHTML(key, label, forId, control, extraClass) {
-      return `<div class="cre-t-170-field${extraClass ? " " + extraClass : ""}" data-field="${key}">
-        ${labelHTML(key, label, forId)}
-        ${control}
-        <p class="cre-t-170-error" role="alert"></p>
-      </div>`;
-    }
-
-    function countryOptions() {
-      function option(country) {
-        var unavailable = unavailableCountries.indexOf(country) > -1;
-        return `<option value="${country}"${unavailable ? " disabled" : ""}>${country}${unavailable ? " — Coverage currently not available" : ""}</option>`;
-      }
-      return `<option value="" disabled selected>Select a country</option>
-        <optgroup label="Popular destinations">${popularCountries.map(option).join("")}</optgroup>
-        <optgroup label="All countries">${allCountries.filter((c) => popularCountries.indexOf(c) === -1).map(option).join("")}</optgroup>`;
-    }
-
-    function stateOptions() {
-      return `<option value="" disabled selected></option>` + states.map((s) => `<option value="${s[0]}">${s[1]}</option>`).join("");
-    }
-
-    function ageInputHTML(index) {
-      var remove = index > 0 ? `<button type="button" class="cre-t-170-age__remove" aria-label="Remove traveler ${index + 1}">×</button>` : "";
-      return `<span class="cre-t-170-age"><input type="number" name="age" min="1" max="120" inputmode="numeric" aria-label="Traveler ${index + 1} age">${remove}</span>`;
-    }
-
-    function cardHTML() {
-      return `<div class="cre-t-170-card" id="cre-t-170-quote">
-  <h2 class="cre-t-170-card__title">Compare travel insurance quotes now</h2>
-  <form class="cre-t-170-card__form" novalidate>
-    ${fieldHTML("destination", "Main destination", "cre-t-170-dest",
-      `<div class="cre-t-170-control cre-t-170-control--select"><select id="cre-t-170-dest" name="destination" required>${countryOptions()}</select>${chevronIcon}</div>`, "cre-t-170-field--full")}
-    <div class="cre-t-170-row">
-      ${fieldHTML("departureDate", "Departure", "cre-t-170-dep",
-        `<div class="cre-t-170-control"><input type="date" id="cre-t-170-dep" name="departureDate" min="${today()}" required></div>`)}
-      ${fieldHTML("returnDate", "Return", "cre-t-170-ret",
-        `<div class="cre-t-170-control"><input type="date" id="cre-t-170-ret" name="returnDate" min="${today()}" required></div>`)}
-    </div>
-    <div class="cre-t-170-row">
-      ${fieldHTML("residenceState", "State of residence", "cre-t-170-state",
-        `<div class="cre-t-170-control cre-t-170-control--select"><select id="cre-t-170-state" name="residenceState" required>${stateOptions()}</select>${chevronIcon}</div>`)}
-      ${fieldHTML("ages", "Traveler(s) ages", "",
-        `<div class="cre-t-170-ages">${ageInputHTML(0)}<button type="button" class="cre-t-170-ages__add">+ add</button></div>`)}
-    </div>
-    <div class="cre-t-170-row">
-      ${fieldHTML("tripCost", "Total trip cost", "cre-t-170-cost",
-        `<div class="cre-t-170-control cre-t-170-control--cost"><span aria-hidden="true">$</span><input type="number" id="cre-t-170-cost" name="tripCost" min="1" step="0.01" inputmode="decimal"></div>`)}
-      ${fieldHTML("tripPurchaseDate", "First payment date", "cre-t-170-paid",
-        `<div class="cre-t-170-control"><input type="date" id="cre-t-170-paid" name="tripPurchaseDate" min="${oneYearAgo()}" max="${today()}" required></div>`)}
-    </div>
-    <button type="submit" class="cre-t-170-card__btn">Get quotes now<img src="/arrow.svg" alt="" width="14" height="14"></button>
-    <p class="cre-t-170-card__note">No email or payment details required</p>
-  </form>
-</div>`;
-    }
-
-    /* ===== Form logic ===== */
-
-    function setError(form, key, message) {
-      var field = form.querySelector(`.cre-t-170-field[data-field="${key}"]`);
-      if (!field) return;
-      field.classList.toggle("is-invalid", !!message);
-      field.querySelector(".cre-t-170-error").textContent = message || "";
-    }
-
-    // Messages match the funnel's own validation copy
-    function validate(form) {
-      var values = {
-        destination: form.querySelector('[name="destination"]').value,
-        departureDate: form.querySelector('[name="departureDate"]').value,
-        returnDate: form.querySelector('[name="returnDate"]').value,
-        residenceState: form.querySelector('[name="residenceState"]').value,
-        ages: Array.prototype.map.call(form.querySelectorAll('[name="age"]'), (input) => input.value),
-        tripCost: form.querySelector('[name="tripCost"]').value,
-        tripPurchaseDate: form.querySelector('[name="tripPurchaseDate"]').value,
-      };
-      var errors = {};
-
-      if (!values.destination) errors.destination = "Destination is required";
-
-      if (!values.departureDate) errors.departureDate = "Departure date is required";
-      else if (values.departureDate < today()) errors.departureDate = "Departure date must be today or in the future";
-
-      if (!values.returnDate) errors.returnDate = "Return date is required";
-      else if (values.departureDate && values.returnDate < values.departureDate) errors.returnDate = "Return date must be after departure date";
-
-      if (!values.residenceState) errors.residenceState = "Residence state is required";
-
-      values.ages.forEach(function (age) {
-        var number = Number(age);
-        if (!age || number < 1) errors.ages = "Minimum age: 1 year";
-        else if (number > 120) errors.ages = "Maximum age is 120 years";
+    function getCardsBySlug() {
+      var map = {};
+      getSlotCards().forEach(function (node) {
+        var slug = normalizeSlug(dataUniqueFor(node));
+        if (slug) map[slug] = node;
       });
+      return map;
+    }
 
-      var cost = Number(values.tripCost);
-      if (!values.tripCost || cost < 1) errors.tripCost = "Trip cost must be at least $1";
-      else if (cost > 1000000) errors.tripCost = "Trip cost seems too high";
+    function getPartnerCard(slug) {
+      return getCardsBySlug()[normalizeSlug(slug)] || null;
+    }
 
-      if (!values.tripPurchaseDate) errors.tripPurchaseDate = "First payment date is required";
-      else if (values.tripPurchaseDate > today() || values.tripPurchaseDate < oneYearAgo()) errors.tripPurchaseDate = "First payment date must be within the last year";
+    /* sort inside each container only, never across containers */
+    function reorderWithinContainers(order) {
+      var cardsBySlug = getCardsBySlug();
+      getContainers().forEach(function (container) {
+        var here = Array.prototype.filter.call(container.children, isReorderableCard)
+          .map(function (c) { return normalizeSlug(dataUniqueFor(c)); });
+        var desiredHere = order.filter(function (s) { return here.indexOf(s) !== -1; })
+          .map(function (s) { return cardsBySlug[s]; })
+          .filter(Boolean);
 
-      Object.keys(tooltips).forEach(function (key) {
-        setError(form, key, errors[key]);
+        var live_ = Array.prototype.filter.call(container.children, isReorderableCard);
+        for (var i = 0; i < desiredHere.length; i++) {
+          if (live_[i] === desiredHere[i]) continue;
+          container.insertBefore(desiredHere[i], live_[i] || null);
+          live_ = Array.prototype.filter.call(container.children, isReorderableCard);
+        }
       });
-
-      return Object.keys(errors).length ? null : values;
     }
 
-    // Same URL the blog sidebar form builds: /quote?step=select loads the results page directly
-    function quoteUrl(values) {
-      var year = new Date().getFullYear();
-      var params = new URLSearchParams({
-        step: "select",
-        dest: values.destination,
-        dep: values.departureDate,
-        ret: values.returnDate,
-        state: values.residenceState.toUpperCase(),
-        cost: String(Math.round(Number(values.tripCost) * 100) / 100),
-        type: "FLIGHT",
-        paid: values.tripPurchaseDate,
-        dob: values.ages.map((age) => year - Number(age) + "-01-01").join(","),
-      });
-      return "/quote?" + params.toString();
+    function desiredSlugOrder() {
+      return partnerRatingData.map(function (d) { return normalizeSlug(d.slug); });
     }
 
-    // Mobile: the hero background stops halfway down the card so it overlaps both sections
-    function updateCardOffset() {
-      var card = document.querySelector(".cre-t-170-card");
-      if (!card) return;
-      document.body.style.setProperty("--cre-t-170-card-half", Math.round(card.offsetHeight / 2) + "px");
+    function applyRankOrder() {
+      reorderWithinContainers(desiredSlugOrder());
     }
 
-    /* ===== Hero ===== */
+    /* ===== rating text ===== */
+    function applyScorecardText(card, total, classification) {
+      var ratingEl = card.querySelector(".scorecard .rating, .score:not(.cre-t-177-score-mobile):not(.cre-t-177-score-desktop) .rating");
+      if (!ratingEl) return;
 
-    // Hero = the first page section that holds the funnel CTA (header CTAs are outside <section>)
-    function getHero() {
-      var heroForm = document.querySelector('main section form[action="/go/quote"]');
-      return heroForm ? heroForm.closest("section") : null;
-    }
-
-    function addQuoteForm() {
-      var hero = getHero();
-      var heading = hero && hero.querySelector("h1");
-      if (!heading) {
-        // Fallback: never leave the original CTA hidden without our form
-        document.body.classList.remove(variation_name + "-ready");
+      var totalSpan = ratingEl.querySelector(":first-child span");
+      var classSpan = ratingEl.querySelector(":last-child span");
+      if (totalSpan && classSpan) {
+        if (totalSpan.textContent !== total) totalSpan.textContent = total;
+        if (classSpan.textContent !== classification) classSpan.textContent = classification;
         return;
       }
-      var inner = heading.parentElement;
-      var rating = hero.querySelector('img[alt="A+ Rating"]');
-      var background = hero.querySelector('img[data-nimg="fill"]');
 
-      hero.classList.add(variation_name + "-hero");
-      inner.classList.add(variation_name + "-hero-inner");
-      if (rating) rating.parentElement.classList.add(variation_name + "-rating");
-      if (background) background.parentElement.classList.add(variation_name + "-hero-bg");
-      if (heading.nextElementSibling && heading.nextElementSibling.tagName === "P") {
-        heading.nextElementSibling.classList.add(variation_name + "-subheading");
-      }
-
-      if (!inner.querySelector(".cre-t-170-card")) {
-        inner.insertAdjacentHTML("beforeend", cardHTML());
-      }
-      document.body.classList.add(variation_name + "-ready");
-      updateCardOffset();
+      var first = ratingEl.firstChild;
+      var last = ratingEl.lastChild;
+      if (first && first.nodeType === 3 && first.nodeValue !== total + " ") first.nodeValue = total + " ";
+      if (last && last.nodeType === 3 && last.nodeValue !== "  " + classification) last.nodeValue = "  " + classification;
     }
 
-    var heroObserver;
-
-    function initHome() {
-      document.body.classList.add(variation_name + "-home");
-      waitForElement('main section form[action="/go/quote"]', function () {
-        addQuoteForm();
-        // React hydration can replace the hero markup, so re-add for the first few seconds
-        if (heroObserver) heroObserver();
-        heroObserver = observeSelector('main section form[action="/go/quote"]', function () {
-          var hero = getHero();
-          if (hero && !hero.querySelector(".cre-t-170-card")) addQuoteForm();
-        });
-        var currentObserver = heroObserver;
-        setTimeout(currentObserver, 11000);
+    function applyAllScorecardText() {
+      var map = getCardsBySlug();
+      partnerRatingData.forEach(function (d) {
+        var card = map[normalizeSlug(d.slug)];
+        if (card) applyScorecardText(card, d.total, d.classification);
       });
-      // Fallback: if the form never got injected, show the original header CTA again
-      setTimeout(function () {
-        if (!document.querySelector(".cre-t-170-card")) document.body.classList.remove(variation_name + "-home");
-      }, 15000);
     }
 
-    function eventHandler() {
-      live(".cre-t-170-card__btn", "click", function () {
-        if (debug) console.log("hero Get quotes now clicked");
-        trackHeroCta();
+    /* ===== score clones (mobile after native score, desktop before CTA) ===== */
+    var SCORE_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="17" height="16" viewBox="0 0 17 16" fill="none"><path d="M3.25125 16L4.6325 10.0842L0 6.10526L6.12 5.57895L8.5 0L10.88 5.57895L17 6.10526L12.3675 10.0842L13.7487 16L8.5 12.8632L3.25125 16Z" fill="#00C481"></path></svg>';
+
+    function buildScoreCloneHtml(total, classification, cls) {
+      return '<div class="score ' + cls + '"><div class="rating">' + total + ' ' + SCORE_SVG + '  ' + classification + '</div><div class="tag">Pet Insurance Gurus Score</div></div>';
+    }
+
+    function updateScoreCloneText(clone, total, classification) {
+      var r = clone.querySelector(".rating");
+      if (!r) return;
+      if (r.firstChild && r.firstChild.nodeType === 3 && r.firstChild.nodeValue !== total + " ") r.firstChild.nodeValue = total + " ";
+      if (r.lastChild && r.lastChild.nodeType === 3 && r.lastChild.nodeValue !== "  " + classification) r.lastChild.nodeValue = "  " + classification;
+    }
+
+    function ensureScoreClones(card, total, classification) {
+      var original = card.querySelector(".scorecard, .score:not(.cre-t-177-score-mobile):not(.cre-t-177-score-desktop)");
+      if (!original) return;
+
+      var mobile = card.querySelector(".cre-t-177-score-mobile");
+      if (!mobile) insertHtmlAfter(original, buildScoreCloneHtml(total, classification, "cre-t-177-score-mobile"));
+      else updateScoreCloneText(mobile, total, classification);
+
+      var cta = card.querySelector(".see-plans-button");
+      if (!cta) return;
+      var desktop = card.querySelector(".cre-t-177-score-desktop");
+      if (!desktop) insertHtmlBefore(cta, buildScoreCloneHtml(total, classification, "cre-t-177-score-desktop"));
+      else updateScoreCloneText(desktop, total, classification);
+    }
+
+    /* ===== first bullet (mobile only, before CTA) ===== */
+    function getFirstBulletText(card, slug) {
+      var li = card.querySelector(".plan-description-container ul li:first-child");
+      if (li && li.textContent.trim()) return li.textContent.trim();
+      if (normalizeSlug(slug) === "spot") return SPOT_FIRST_BULLET_TEXT;
+      return "";
+    }
+
+    function ensureFirstBulletElement(card, slug) {
+      var cta = card.querySelector(".see-plans-button");
+      if (!cta) return;
+      var text = getFirstBulletText(card, slug);
+      if (!text) return;
+
+      var el = card.querySelector(".cre-t-177-first-bullet");
+      if (!el) insertHtmlBefore(cta, '<div class="cre-t-177-first-bullet">' + text + "</div>");
+      else if (el.textContent !== text) el.textContent = text;
+    }
+
+    /* ===== Best Overall ===== */
+    function getBestOverallCard() {
+      return document.querySelector('[data-unique="best-overall"] > [data-unique^="outbound-partner-clicks-"]')
+        || document.querySelector('.plan-repeater[data-unique="comparison-table"] > [data-unique^="outbound-partner-clicks-"]:has(.best-overall-bubble)');
+    }
+
+    function syncBestOverall() {
+      var best = getBestOverallCard();
+      if (!best) return;
+      var source = getPartnerCard(partnerRatingData[0].slug);
+      if (!source) return;
+
+      ["plan-col-1", "plan-col-2"].forEach(function (cls) {
+        var dst = best.querySelector("." + cls);
+        var src = source.querySelector("." + cls);
+        if (dst && src && dst.innerHTML !== src.innerHTML) dst.innerHTML = src.innerHTML;
       });
 
-      live(".cre-t-170-card__form", "submit", function (e) {
-        e.preventDefault();
-        var values = validate(this);
-        updateCardOffset();
-        if (!values) {
-          var firstError = this.querySelector(".cre-t-170-field.is-invalid input, .cre-t-170-field.is-invalid select");
-          if (firstError) firstError.focus();
-          return;
-        }
-        window.location.href = quoteUrl(values);
-      });
+      // rating bar sits outside the columns
+      var dstBar = best.querySelector(".rating-bar");
+      var srcBar = source.querySelector(".rating-bar");
+      if (dstBar && srcBar && dstBar.innerHTML !== srcBar.innerHTML) dstBar.innerHTML = srcBar.innerHTML;
 
-      // Clear a field's error as soon as it is edited
-      live(".cre-t-170-card__form input, .cre-t-170-card__form select", "change", function () {
-        var field = this.closest(".cre-t-170-field");
-        if (field && field.classList.contains("is-invalid")) {
-          setError(this.form, field.getAttribute("data-field"), "");
-          updateCardOffset();
-        }
-        // Return can't be before departure
-        if (this.name === "departureDate") {
-          var returnInput = this.form.querySelector('[name="returnDate"]');
-          returnInput.min = this.value || today();
-          if (returnInput.value && this.value && returnInput.value < this.value) returnInput.value = "";
-        }
-      });
+      var du = dataUniqueFor(source);
+      if (du && dataUniqueFor(best) !== du) best.setAttribute("data-unique", du);
 
-      live(".cre-t-170-ages__add", "click", function () {
-        var ages = this.closest(".cre-t-170-ages");
-        var count = ages.querySelectorAll(".cre-t-170-age").length;
-        if (count >= maxTravelers) return;
-        this.insertAdjacentHTML("beforebegin", ageInputHTML(count));
-        ages.classList.toggle("is-full", count + 1 >= maxTravelers);
-        this.previousElementSibling.querySelector("input").focus();
-        updateCardOffset();
-      });
+      applyScorecardText(best, partnerRatingData[0].total, partnerRatingData[0].classification);
+    }
 
-      live(".cre-t-170-age__remove", "click", function () {
-        var ages = this.closest(".cre-t-170-ages");
-        this.closest(".cre-t-170-age").remove();
-        ages.classList.remove("is-full");
-        ages.querySelectorAll(".cre-t-170-age input").forEach(function (input, index) {
-          input.setAttribute("aria-label", "Traveler " + (index + 1) + " age");
-        });
-        updateCardOffset();
-      });
+    /* ===== Spot override: rewrites native Lemonade card. Safe to repeat. ===== */
+    function applySpotOverride() {
+      if (RANK1_PARTNER !== "Spot") return;
 
-      // Tap-to-open tooltips for touch devices (hover/focus is handled in CSS)
-      live(".cre-t-170-tip", "click", function (e) {
-        e.preventDefault();
-        var isOpen = this.classList.contains("is-open");
-        document.querySelectorAll(".cre-t-170-tip.is-open").forEach((tip) => tip.classList.remove("is-open"));
-        if (!isOpen) this.classList.add("is-open");
-      });
-      live("body", "click", function (e) {
-        if (!e.target.closest(".cre-t-170-tip")) {
-          document.querySelectorAll(".cre-t-170-tip.is-open").forEach((tip) => tip.classList.remove("is-open"));
-        }
-      });
+      var map = getCardsBySlug();
+      if (map["spot"]) return;            // Spot already native or already applied
+      var card = map["lemonade"];
+      if (!card) return;
 
-      // Body/footer CTAs scroll back to the hero form instead of opening the funnel.
-      // Capture phase so the click is stopped before the site's form submit / Next.js link.
-      live(
-        'form[action="/go/quote"] button, a[href="/quote"], a[href="/go/quote"]',
-        "click",
-        function (e) {
-          if (!document.body.classList.contains(variation_name + "-home")) return;
-          var card = document.querySelector(".cre-t-170-card");
-          if (!card) return;
-          e.preventDefault();
-          e.stopPropagation();
-          scrollToEl(card);
-          card.querySelector("select").focus({ preventScroll: true });
-        },
-        document,
-        true,
+      var logo = card.querySelector(".provider-logo");
+      if (logo) {
+        logo.setAttribute("src", SPOT_STATIC.logoSrc);
+        logo.setAttribute("alt", SPOT_STATIC.logoAlt);
+        logo.removeAttribute("srcset");
+        logo.removeAttribute("data-lazy-srcset");
+      }
+      var link = card.querySelector(".provider-link");
+      if (link) link.setAttribute("href", SPOT_STATIC.href);
+
+      var po = card.querySelector(".cre-t-143-price-original-hidden");
+      var pd = card.querySelector(".cre-t-143-discounted-price");
+      if (po) po.textContent = SPOT_STATIC.priceOriginal;
+      if (pd) pd.textContent = SPOT_STATIC.priceDiscounted;
+
+      var swf = card.querySelector(".SWF173-price");
+      if (swf) {
+        swf.setAttribute("data-price", SPOT_STATIC.priceDiscounted);
+        var amt = swf.querySelector(".SWF173-amount");
+        if (amt && amt.firstChild && amt.firstChild.nodeType === 3) amt.firstChild.nodeValue = SPOT_STATIC.priceDiscounted.replace("/mo", "");
+      }
+
+      var desc = card.querySelector(".plan-description-container .ct-text-block");
+      if (desc) desc.innerHTML = '<span class="ct-span">' + SPOT_STATIC.descriptionHtml + "</span>";
+
+      var cta = card.querySelector(".see-plans-button");
+      if (cta) cta.setAttribute("href", SPOT_STATIC.href);
+
+      var bar = card.querySelector(".rating-bar");
+      if (bar) bar.innerHTML = SPOT_STATIC.ratingBarHtml;
+
+      // remove stale clones/bullet so they rebuild from Spot's content
+      Array.prototype.forEach.call(
+        card.querySelectorAll(".cre-t-177-score-mobile, .cre-t-177-score-desktop, .cre-t-177-first-bullet"),
+        function (n) { n.remove(); }
       );
 
-      window.addEventListener("resize", debounce(updateCardOffset, 150));
+      card.setAttribute("data-unique", "outbound-partner-clicks-Spot-Listing-Only");
+    }
 
-      historyChangeListener(function () {
-        document.body.classList.remove(variation_name + "-home");
-        if (heroObserver) heroObserver();
-        if (location.pathname === "/") initHome();
+    /* ===== plan numbers ===== */
+    function updatePlanNumbers() {
+      getSlotCards().forEach(function (card, i) {
+        var el = card.querySelector(".plan-number");
+        if (el && el.textContent.trim() !== String(i + 1)) el.textContent = String(i + 1);
       });
     }
 
-    function init() {
-      document.body.classList.add(variation_name);
-
-      if (location.pathname === "/") initHome();
-
-      if (!window.cre_t_170_events) {
-        eventHandler();
-        window.cre_t_170_events = true;
+    function collapseBack() {
+      var link = getReadMoreLink();
+      if (autoExpanded && !autoCollapsed && link && link.textContent.trim() === "Show Less") {
+        autoCollapsed = true;
+        link.click();
+        scheduleVerify();
       }
     }
 
-    waitForElement("body", init);
+    /* ===== main pass ===== */
+    function runFullPass(isInitial) {
+      document.body.classList.add(defaultClass);
+      if (!getContainers().length) return false;
+
+      // initial phase: re-expand every time the count is short (a re-render may have reset it)
+      if (isInitial && getSlotCards().length < EXPECTED_CARDS) {
+        stableTicks = 0;
+        var link = getReadMoreLink();
+        if (link && link.textContent.trim() === "Show More" && Date.now() - lastExpandClick > 800) {
+          lastExpandClick = Date.now();
+          autoExpanded = true;
+          link.click(); // no return: process whatever cards exist right now
+        }
+      }
+
+      applySpotOverride();
+      applyRankOrder();
+      applyAllScorecardText();
+
+      partnerRatingData.forEach(function (d) {
+        var card = getPartnerCard(d.slug);
+        if (card) {
+          ensureScoreClones(card, d.total, d.classification);
+          ensureFirstBulletElement(card, d.slug);
+        }
+      });
+
+      updatePlanNumbers();
+      syncBestOverall();
+
+      var complete = getSlotCards().length >= EXPECTED_CARDS;
+      if (isInitial) stableTicks = complete ? stableTicks + 1 : 0;
+      return complete;
+    }
+
+    /* ===== verify / repair (tolerates partial card counts) ===== */
+    function isEverythingCorrect() {
+      var slots = getSlotCards();
+      if (!slots.length) return false;
+
+      var present = slots.map(function (c) { return normalizeSlug(dataUniqueFor(c)); });
+      var desired = desiredSlugOrder().filter(function (s) { return present.indexOf(s) !== -1; });
+      for (var i = 0; i < present.length; i++) {
+        if (present[i] !== desired[i]) return false;
+      }
+
+      if (RANK1_PARTNER === "Spot" && present.indexOf("spot") === -1) return false;
+
+      for (var j = 0; j < slots.length; j++) {
+        if (!slots[j].querySelector(".cre-t-177-score-mobile")) return false;
+        if (!slots[j].querySelector(".cre-t-177-score-desktop")) return false;
+        if (!slots[j].querySelector(".cre-t-177-first-bullet")) return false;
+        var n = slots[j].querySelector(".plan-number");
+        if (n && n.textContent.trim() !== String(j + 1)) return false;
+      }
+
+      var best = getBestOverallCard();
+      if (best) {
+        if (!best.querySelector(".cre-t-177-score-desktop")) return false;
+        if (normalizeSlug(dataUniqueFor(best)) !== desiredSlugOrder()[0]) return false;
+      }
+      return true;
+    }
+
+    function verifyAndRepair() {
+      if (!isEverythingCorrect()) runFullPass(false); // never auto-clicks
+    }
+
+    function scheduleVerify() {
+      setTimeout(verifyAndRepair, 400);
+      setTimeout(verifyAndRepair, 1000);
+      setTimeout(verifyAndRepair, 1800);
+    }
+
+    function initNativeToggleListener() {
+      live(".oxy-read-more-link", "click", function (e) {
+        if (!e.isTrusted) return; // ignore our own auto-click
+        scheduleVerify();
+      });
+    }
+
+    /* ===== init ===== */
+    function init() {
+      if (document.body.classList.contains(variation_name)) return;
+      document.body.classList.add(variation_name);
+
+      if (!window.cre_177_listenerAdded) {
+        window.cre_177_listenerAdded = true;
+
+
+        initNativeToggleListener();
+
+        var tries = 0;
+        listenerInterval = setInterval(function () {
+          tries++;
+          runFullPass(true);
+          // done only after 10 cards held for ~1.5s (6 ticks), or after the 15s cap
+          if (stableTicks >= 6 || tries > 60) {
+            clearInterval(listenerInterval);
+            collapseBack();
+          }
+        }, 250);
+      }
+
+    }
+
+    waitForElement('.plan-repeater[data-unique="comparison-table"]', init, 50, 15000);
   } catch (e) {
     if (debug) console.log(e, "error in Test " + variation_name);
   }

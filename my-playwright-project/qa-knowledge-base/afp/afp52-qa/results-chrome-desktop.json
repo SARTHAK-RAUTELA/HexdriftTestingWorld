@@ -1,0 +1,247 @@
+[
+  {
+    "id": "TC-01",
+    "name": "variation: bucketing (body.AFP_52 present, combo 2)",
+    "pass": true,
+    "actual": "{\"body\":true,\"combo\":\"2\"}",
+    "expected": "{\"body\":true,\"combo\":\"2\"}"
+  },
+  {
+    "id": "TC-02",
+    "name": "control: bucketing (body.AFP_52 absent, combo 1)",
+    "pass": true,
+    "actual": "{\"body\":false,\"combo\":\"1\"}",
+    "expected": "{\"body\":false,\"combo\":\"1\"}"
+  },
+  {
+    "id": "TC-03",
+    "name": "Variation: Member Resources column = wireframe (\"Member Benefits\" first)",
+    "pass": true,
+    "actual": "[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"]",
+    "expected": "[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"]"
+  },
+  {
+    "id": "TC-04",
+    "name": "Variation: Explore Membership column = Explore AFP Membership / AFP Corporate Membership / Volunteer Opportunities",
+    "pass": true,
+    "actual": "[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]",
+    "expected": "[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]"
+  },
+  {
+    "id": "TC-05",
+    "name": "Variation: \"Member Benefits\" keeps href /membership/explore-membership/benefits",
+    "pass": true,
+    "actual": "[\"Member Benefits\",\"/membership/explore-membership/benefits\"]",
+    "expected": "[\"Member Benefits\",\"/membership/explore-membership/benefits\"]"
+  },
+  {
+    "id": "TC-06",
+    "name": "Variation: \"Explore AFP Membership\" keeps href /membership/explore-membership/join",
+    "pass": true,
+    "actual": "[\"Explore AFP Membership\",\"/membership/explore-membership/join\"]",
+    "expected": "[\"Explore AFP Membership\",\"/membership/explore-membership/join\"]"
+  },
+  {
+    "id": "TC-07",
+    "name": "Variation: moved \"Member Benefits\" styled + left-aligned like its sibling links",
+    "pass": true,
+    "actual": "{\"mb\":[\"15px\",\"400\",\"GothamNarrow\",\"rgb(0, 0, 0)\"],\"mbX\":580,\"renew\":[\"15px\",\"400\",\"GothamNarrow\",\"rgb(0, 0, 0)\"],\"renewX\":580}",
+    "expected": "same font/colour, same left x"
+  },
+  {
+    "id": "TC-08",
+    "name": "Variation: brochure removed with no empty gap (even row pitch in both columns)",
+    "pass": true,
+    "actual": "{\"exploreToCorp\":42,\"corpToVol\":43,\"benefitsToRenew\":42}",
+    "expected": "equal pitch (±2px)"
+  },
+  {
+    "id": "TC-09",
+    "name": "Variation: brochure link is display:none (not focusable / not clickable)",
+    "pass": true,
+    "actual": "{\"a\":\"none\",\"li\":\"list-item\"}",
+    "expected": "display:none"
+  },
+  {
+    "id": "TC-10",
+    "name": "Control: Member Resources + Explore Membership columns unchanged",
+    "pass": true,
+    "actual": "{\"resources\":[\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Join AFP\",\"All AFP Member Benefits\",\"AFP Membership Brochure\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}",
+    "expected": "{\"resources\":[\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Join AFP\",\"All AFP Member Benefits\",\"AFP Membership Brochure\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}"
+  },
+  {
+    "id": "TC-11",
+    "name": "variation: no page errors beyond site baseline (\"Invalid or unexpected token\", \"License expired\")",
+    "pass": true,
+    "actual": "[\"Invalid or unexpected token\",\"License expired\"]",
+    "expected": "only site baseline errors"
+  },
+  {
+    "id": "TC-12",
+    "name": "control: no page errors beyond site baseline (\"Invalid or unexpected token\", \"License expired\")",
+    "pass": true,
+    "actual": "[\"Invalid or unexpected token\",\"License expired\"]",
+    "expected": "only site baseline errors"
+  },
+  {
+    "id": "TC-13",
+    "name": "Variation: benefits headline = \"Explore Your AFP Member Benefits\"",
+    "pass": true,
+    "actual": "Explore Your AFP Member Benefits",
+    "expected": "Explore Your AFP Member Benefits"
+  },
+  {
+    "id": "TC-14",
+    "name": "Variation: benefits intro copy = wireframe",
+    "pass": true,
+    "actual": "Make the most of your membership with access to professional learning, research, practical tools and a community of treasury and finance professionals.",
+    "expected": "Make the most of your membership with access to professional learning, research, practical tools and a community of treasury and finance professionals."
+  },
+  {
+    "id": "TC-15",
+    "name": "Variation: breadcrumb unchanged (\"All AFP Member Benefits\", as wireframe)",
+    "pass": true,
+    "actual": "AFP – The Association for Financial Professionals All AFP Member Benefits",
+    "expected": "... / All AFP Member Benefits"
+  },
+  {
+    "id": "TC-16",
+    "name": "Variation: headline + intro keep control typography and left edge",
+    "pass": true,
+    "actual": "{\"h1\":[\"47.952px\",\"400\",\"GothamNarrowBold\",\"rgb(0, 0, 0)\",\"53.946px\",52],\"ctlH1\":[\"47.952px\",\"400\",\"GothamNarrowBold\",\"rgb(0, 0, 0)\",\"53.946px\",52],\"intro\":[\"16px\",\"400\",\"GothamNarrow\",\"rgb(0, 0, 0)\",\"28px\",52],\"ctlIntro\":[\"16px\",\"400\",\"GothamNarrow\",\"rgb(0, 0, 0)\",\"28px\",52]}",
+    "expected": "identical"
+  },
+  {
+    "id": "TC-17",
+    "name": "Variation: old headline not visibly shown before swap (flicker ≤ 100 ms when unhidden)",
+    "pass": true,
+    "actual": "156 ms between old/new text; old text visible to user: false (log [[1594,\"All AFP Member Benefits\",true,\"1\",\"1\",\"visible\"],[1750,\"Explore Your AFP Member Benefits\",true,\"1\",\"1\",\"visible\"]])",
+    "expected": "hidden by VWO anti-flicker, or ≤ 100 ms"
+  },
+  {
+    "id": "TC-18",
+    "name": "Control: benefits headline + intro unchanged",
+    "pass": true,
+    "actual": "[\"All AFP Member Benefits\",\"Learn, connect, and grow with AFP member benefits like courses, research, events, and tools.\"]",
+    "expected": "[\"All AFP Member Benefits\",\"Learn, connect, and grow with AFP member benefits like courses, research, events, and tools.\"]"
+  },
+  {
+    "id": "TC-19",
+    "name": "Variation: nav changes also apply on an inner page (Corporate Membership)",
+    "pass": true,
+    "actual": "{\"resources\":[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}",
+    "expected": "{\"resources\":[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}"
+  },
+  {
+    "id": "TC-20",
+    "name": "Variation: benefits copy applies on mixed-case URL (site serves it 200, no redirect)",
+    "pass": false,
+    "actual": "{\"path\":\"/Membership/Explore-Membership/Benefits\",\"h1\":\"All AFP Member Benefits\"}",
+    "expected": "Explore Your AFP Member Benefits"
+  },
+  {
+    "id": "TC-21",
+    "name": "Variation @1199px (hamburger nav): both columns match wireframe",
+    "pass": true,
+    "actual": "{\"resources\":[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}",
+    "expected": "{\"resources\":[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}"
+  },
+  {
+    "id": "TC-22",
+    "name": "Variation @1024px (hamburger nav): both columns match wireframe",
+    "pass": true,
+    "actual": "{\"resources\":[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}",
+    "expected": "{\"resources\":[\"Member Benefits\",\"Renew Your Membership\",\"Member-Only Tools\",\"Member-Only Training\",\"Certified Member Perks\",\"AFP Collaborate\",\"AFP Connection Hub\"],\"explore\":[\"Explore AFP Membership\",\"AFP Corporate Membership\",\"Volunteer Opportunities\"]}"
+  },
+  {
+    "id": "TC-23",
+    "name": "variation: nav click \"benefits\" fires click goal 13",
+    "pass": true,
+    "actual": "goals fired: [13,6]",
+    "expected": "includes 13"
+  },
+  {
+    "id": "TC-24",
+    "name": "control: nav click \"benefits\" fires click goal 13",
+    "pass": true,
+    "actual": "goals fired: [13,6]",
+    "expected": "includes 13"
+  },
+  {
+    "id": "TC-25",
+    "name": "variation: nav click \"join\" fires click goal 7",
+    "pass": true,
+    "actual": "goals fired: [7]",
+    "expected": "includes 7"
+  },
+  {
+    "id": "TC-26",
+    "name": "control: nav click \"join\" fires click goal 7",
+    "pass": true,
+    "actual": "goals fired: [7,3]",
+    "expected": "includes 7"
+  },
+  {
+    "id": "TC-27",
+    "name": "variation: nav click \"afp-corporate-membership\" fires click goal 9",
+    "pass": true,
+    "actual": "goals fired: [9,5]",
+    "expected": "includes 9"
+  },
+  {
+    "id": "TC-28",
+    "name": "control: nav click \"afp-membership-brochure\" fires click goal 8",
+    "pass": true,
+    "actual": "goals fired: [8,4]",
+    "expected": "includes 8"
+  },
+  {
+    "id": "TC-29",
+    "name": "variation: visiting Corporate Membership fires pageview goal 5 (and only 5)",
+    "pass": true,
+    "actual": "goals: [5]",
+    "expected": "[5]"
+  },
+  {
+    "id": "TC-30",
+    "name": "control: visiting Corporate Membership fires pageview goal 5 (and only 5)",
+    "pass": true,
+    "actual": "goals: [5]",
+    "expected": "[5]"
+  },
+  {
+    "id": "TC-31",
+    "name": "variation: goal 11 (Talk to Sales) + goal 12 (Register Your Team) selectors match the buttons",
+    "pass": true,
+    "actual": "{\"talk\":1,\"team\":1}",
+    "expected": "talk 1, team ≥1"
+  },
+  {
+    "id": "TC-32",
+    "name": "control: goal 11 (Talk to Sales) + goal 12 (Register Your Team) selectors match the buttons",
+    "pass": true,
+    "actual": "{\"talk\":1,\"team\":1}",
+    "expected": "talk 1, team ≥1"
+  },
+  {
+    "id": "TC-33",
+    "name": "variation: goal 10 (Download Brochure) fires on the HubSpot \"Download\" button click",
+    "pass": false,
+    "actual": "{\"selectorMatchesInPage\":0,\"selectorMatchesInsideHubSpotIframe\":1,\"goalsFired\":[]}",
+    "expected": "goal 10 fires"
+  },
+  {
+    "id": "TC-34",
+    "name": "control: goal 10 (Download Brochure) fires on the HubSpot \"Download\" button click",
+    "pass": false,
+    "actual": "{\"selectorMatchesInPage\":0,\"selectorMatchesInsideHubSpotIframe\":1,\"goalsFired\":[]}",
+    "expected": "goal 10 fires"
+  },
+  {
+    "id": "TC-35",
+    "name": "Variation: pageview goals 3/4/6 fire only on their own page; homepage fires none (after warm-up page)",
+    "pass": true,
+    "actual": "{\"/membership/explore-membership/join\":{\"goal\":3,\"fired\":[3]},\"/membership/explore-membership/afp-membership-brochure\":{\"goal\":4,\"fired\":[4]},\"/membership/explore-membership/benefits\":{\"goal\":6,\"fired\":[6]},\"/\":{\"goal\":null,\"fired\":[]}}",
+    "expected": "each page fires only its own goal"
+  }
+]

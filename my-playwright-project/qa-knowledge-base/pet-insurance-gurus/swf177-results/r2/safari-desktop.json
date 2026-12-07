@@ -1,0 +1,1587 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\playwright.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Chrome Desktop",
+        "name": "Chrome Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Firefox Desktop",
+        "name": "Firefox Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Edge Desktop",
+        "name": "Edge Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Safari Desktop",
+        "name": "Safari Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome (Pixel 5)",
+        "name": "Mobile Chrome (Pixel 5)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari (iPhone 12)",
+        "name": "Mobile Safari (iPhone 12)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Tablet (iPad Gen 7)",
+        "name": "Tablet (iPad Gen 7)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "swf177-remove-pricing.spec.js",
+      "file": "swf177-remove-pricing.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "SWF177 control",
+          "file": "swf177-remove-pricing.spec.js",
+          "line": 106,
+          "column": 8,
+          "specs": [
+            {
+              "title": "control / — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 66969,
+                      "error": {
+                        "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n",
+                        "stack": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:109:24",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 14,
+                          "line": 51
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 49 |\u001b[39m   page\u001b[33m.\u001b[39mon(\u001b[32m'pageerror'\u001b[39m\u001b[33m,\u001b[39m e \u001b[33m=>\u001b[39m errors\u001b[33m.\u001b[39mpush(e\u001b[33m.\u001b[39mmessage))\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`\u001b[39m\u001b[33m,\u001b[39m { waitUntil\u001b[33m:\u001b[39m \u001b[32m'domcontentloaded'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 51 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForSelector(\u001b[32m'.plan-box'\u001b[39m\u001b[33m,\u001b[39m { state\u001b[33m:\u001b[39m \u001b[32m'attached'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 52 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m18000\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// variation init interval caps at 15s, then collapses Show More\u001b[39m\n \u001b[90m 53 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mquerySelectorAll(\u001b[32m'.cre-t-133-overlay'\u001b[39m)\u001b[33m.\u001b[39mforEach(e \u001b[33m=>\u001b[39m e\u001b[33m.\u001b[39mremove()))\u001b[33m;\u001b[39m\n \u001b[90m 54 |\u001b[39m   \u001b[36mreturn\u001b[39m errors\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 14,
+                            "line": 51
+                          },
+                          "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n\n  49 |   page.on('pageerror', e => errors.push(e.message));\n  50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });\n> 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });\n     |              ^\n  52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More\n  53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));\n  54 |   return errors;\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:109:24"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:17:43.801Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-985d3-isting-Best-Overall-pricing-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 14,
+                        "line": 51
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-0256c5217df872f7fb1f",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "control /home/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "/home/ 1280px: 1:Lemonade 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Embrace 8.4 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | Best: Lemonade"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 37620,
+                      "error": {
+                        "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m",
+                        "stack": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 75,
+                          "line": 101
+                        },
+                        "snippet": "\u001b[0m \u001b[90m  99 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(short(s\u001b[33m.\u001b[39mdu)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} partner`\u001b[39m)\u001b[33m.\u001b[39mtoBe(name)\u001b[33m;\u001b[39m\n \u001b[90m 100 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mnum\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} plan number`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 101 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mscore\u001b[33m.\u001b[39mreplace(\u001b[35m/\\s+/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m' '\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} ${name} rating`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m`${total} ${cls}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 102 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 103 |\u001b[39m }\n \u001b[90m 104 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #4 Embrace rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #7 Trupanion rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"6.\u001b[7m9\u001b[27m Good\"\u001b[39m\nReceived: \u001b[31m\"6.\u001b[7m8\u001b[27m Good\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:18:51.776Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "/home/ 1280px: 1:Lemonade 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Embrace 8.4 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | Best: Lemonade"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "control-home-card1",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-home-card1-a5966b55badb987d7d1f1072053a3d980254c46c.png"
+                        },
+                        {
+                          "name": "control-home-best",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-home-best-59096464dd9d77770a0341edc5813f37ec63f2c0.png"
+                        },
+                        {
+                          "name": "control-home-list",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-home-list-666b1de10a9cee3e5cfd2a162135b6eb88d6f69c.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cd978-isting-Best-Overall-pricing-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 75,
+                        "line": 101
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-702094a345f75a1dfd7d",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "control /comparison/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "/comparison/ 1280px: 1:Spot 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Pumpkin 8.4 Excellent | 5:Embrace 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | 8:Liberty-Mutual  | 9:Odie  | 10:AKC  | Best: Spot"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 25401,
+                      "error": {
+                        "message": "Error: #1 partner\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Lemonade\"\u001b[39m\nReceived: \u001b[31m\"Spot\"\u001b[39m",
+                        "stack": "Error: #1 partner\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Lemonade\"\u001b[39m\nReceived: \u001b[31m\"Spot\"\u001b[39m\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:99:51)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 51,
+                          "line": 99
+                        },
+                        "snippet": "\u001b[0m \u001b[90m  97 |\u001b[39m   slots\u001b[33m.\u001b[39mforEach((s\u001b[33m,\u001b[39m i) \u001b[33m=>\u001b[39m {\n \u001b[90m  98 |\u001b[39m     \u001b[36mconst\u001b[39m [name\u001b[33m,\u001b[39m total\u001b[33m,\u001b[39m cls] \u001b[33m=\u001b[39m expected[i]\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  99 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(short(s\u001b[33m.\u001b[39mdu)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} partner`\u001b[39m)\u001b[33m.\u001b[39mtoBe(name)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 100 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mnum\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} plan number`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 101 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mscore\u001b[33m.\u001b[39mreplace(\u001b[35m/\\s+/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m' '\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} ${name} rating`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m`${total} ${cls}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 102 |\u001b[39m   })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 51,
+                            "line": 99
+                          },
+                          "message": "Error: #1 partner\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Lemonade\"\u001b[39m\nReceived: \u001b[31m\"Spot\"\u001b[39m\n\n   97 |   slots.forEach((s, i) => {\n   98 |     const [name, total, cls] = expected[i];\n>  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n      |                                                   ^\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n  101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n  102 |   });\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:99:51)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 51,
+                            "line": 99
+                          },
+                          "message": "Error: #4 partner\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Embrace\"\u001b[39m\nReceived: \u001b[31m\"Pumpkin\"\u001b[39m\n\n   97 |   slots.forEach((s, i) => {\n   98 |     const [name, total, cls] = expected[i];\n>  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n      |                                                   ^\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n  101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n  102 |   });\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:99:51)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #4 Embrace rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 51,
+                            "line": 99
+                          },
+                          "message": "Error: #5 partner\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Pumpkin\"\u001b[39m\nReceived: \u001b[31m\"Embrace\"\u001b[39m\n\n   97 |   slots.forEach((s, i) => {\n   98 |     const [name, total, cls] = expected[i];\n>  99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n      |                                                   ^\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n  101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n  102 |   });\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:99:51)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #7 Trupanion rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"6.\u001b[7m9\u001b[27m Good\"\u001b[39m\nReceived: \u001b[31m\"6.\u001b[7m8\u001b[27m Good\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #8 Liberty-Mutual rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"5.1 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #9 Odie rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"4.8 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #10 AKC rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"4.3 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 55,
+                            "line": 123
+                          },
+                          "message": "Error: #1 VIEW PLANS href\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/go\\.petinsurancegurus\\.com\\/9W598\\/GTSC3\\//\u001b[39m\nReceived string:  \u001b[31m\"https://go.petinsurancegurus.com/9W598/548B3D/\"\u001b[39m\n\n  121 |         const want = PARTNER[FIRST[arm]];\n  122 |         const c1 = L.slots[0];\n> 123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);\n      |                                                       ^\n  124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);\n  125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);\n  126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:123:55"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 50,
+                            "line": 124
+                          },
+                          "message": "Error: #1 logo href\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/go\\.petinsurancegurus\\.com\\/9W598\\/GTSC3\\//\u001b[39m\nReceived string:  \u001b[31m\"https://go.petinsurancegurus.com/9W598/548B3D/\"\u001b[39m\n\n  122 |         const c1 = L.slots[0];\n  123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);\n> 124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);\n      |                                                  ^\n  125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);\n  126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);\n  127 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:124:50"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 41,
+                            "line": 125
+                          },
+                          "message": "Error: #1 logo\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/lemonade-logo/\u001b[39m\nReceived string:  \u001b[31m\"https://petinsurancegurus.com/wp-content/uploads/2026/11/spot-logo.png\"\u001b[39m\n\n  123 |         expect.soft(c1.ctaHref, '#1 VIEW PLANS href').toMatch(want.href);\n  124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);\n> 125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);\n      |                                         ^\n  126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);\n  127 |\n  128 |         // pricing removed (V2/V3) or kept and correct for the partner (control/V1)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:125:41"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 46,
+                            "line": 126
+                          },
+                          "message": "Error: #1 yellow bar\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/84,492 people ranked Lemonade as 4\\.9 on/\u001b[39m\nReceived string:  \u001b[31m\"Bonus! You're Eligible for a $25 Visa Gift Card*\"\u001b[39m\n\n  124 |         expect.soft(c1.logoHref, '#1 logo href').toMatch(want.href);\n  125 |         expect.soft(c1.logo, '#1 logo').toMatch(want.logo);\n> 126 |         expect.soft(c1.bar, '#1 yellow bar').toMatch(want.bar);\n      |                                              ^\n  127 |\n  128 |         // pricing removed (V2/V3) or kept and correct for the partner (control/V1)\n  129 |         for (const s of L.slots) {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:126:46"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 61,
+                            "line": 134
+                          },
+                          "message": "Error: #1 shows its own plan cost\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/\\$20\\.28\\/mo|\\$23\\.44\\/mo/\u001b[39m\nReceived string:  \u001b[31m\"AVERAGE PLAN COST $24.90/mo | $24.90/mo | REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000\"\u001b[39m\n\n  132 |         if (!NO_PRICE[arm]) {\n  133 |           const joined = c1.priceTexts.join(' | ');\n> 134 |           expect.soft(joined, '#1 shows its own plan cost').toMatch(want.price);\n      |                                                             ^\n  135 |           expect.soft(joined, '#1 shows its own annual benefit').toContain(want.benefit);\n  136 |         }\n  137 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:134:61"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 66,
+                            "line": 135
+                          },
+                          "message": "Error: #1 shows its own annual benefit\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected substring: \u001b[32m\"$20,000\"\u001b[39m\nReceived string:    \u001b[31m\"AVERAGE PLAN COST $24.90/mo | $24.90/mo | REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000\"\u001b[39m\n\n  133 |           const joined = c1.priceTexts.join(' | ');\n  134 |           expect.soft(joined, '#1 shows its own plan cost').toMatch(want.price);\n> 135 |           expect.soft(joined, '#1 shows its own annual benefit').toContain(want.benefit);\n      |                                                                  ^\n  136 |         }\n  137 |\n  138 |         // V2/V3 layout from the wireframe\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:135:66"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 65,
+                            "line": 150
+                          },
+                          "message": "Error: Best Overall partner\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"Lemonade\"\u001b[39m\nReceived: \u001b[31m\"Spot\"\u001b[39m\n\n  148 |         // Best Overall = #1 listing\n  149 |         if (L.best) {\n> 150 |           expect.soft(short(L.best.du), 'Best Overall partner').toBe(FIRST[arm]);\n      |                                                                 ^\n  151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);\n  152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);\n  153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:150:65"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 60,
+                            "line": 151
+                          },
+                          "message": "Error: Best Overall href\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/go\\.petinsurancegurus\\.com\\/9W598\\/GTSC3\\//\u001b[39m\nReceived string:  \u001b[31m\"https://go.petinsurancegurus.com/9W598/548B3D/\"\u001b[39m\n\n  149 |         if (L.best) {\n  150 |           expect.soft(short(L.best.du), 'Best Overall partner').toBe(FIRST[arm]);\n> 151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);\n      |                                                            ^\n  152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);\n  153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);\n  154 |           const bestLoc = page.locator('[data-unique=\"best-overall\"], .plan-repeater[data-unique=\"comparison-table\"] > :has(.best-overall-bubble)').first();\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:151:60"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 85,
+                            "line": 153
+                          },
+                          "message": "Error: Best Overall plan cost\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/\\$20\\.28\\/mo|\\$23\\.44\\/mo/\u001b[39m\nReceived string:  \u001b[31m\"AVERAGE PLAN COST $28.79/mo | $28.79/mo | REIMBURSEMENT AMOUNT 90% | 90% | ANNUAL BENEFIT $10,000 | $10,000\"\u001b[39m\n\n  151 |           expect.soft(L.best.ctaHref, 'Best Overall href').toMatch(want.href);\n  152 |           if (NO_PRICE[arm]) expect.soft(L.best.anyPriceVisible, 'Best Overall has no cost info').toBe(false);\n> 153 |           else expect.soft(L.best.priceTexts.join(' | '), 'Best Overall plan cost').toMatch(want.price);\n      |                                                                                     ^\n  154 |           const bestLoc = page.locator('[data-unique=\"best-overall\"], .plan-repeater[data-unique=\"comparison-table\"] > :has(.best-overall-bubble)').first();\n  155 |           await bestLoc.scrollIntoViewIfNeeded().catch(() => {});\n  156 |           await shot(bestLoc, info, `${arm}${slug(p) ? '-' + slug(p) : '-home'}-best`);\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:153:85"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:19:30.025Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "/comparison/ 1280px: 1:Spot 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Pumpkin 8.4 Excellent | 5:Embrace 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | 8:Liberty-Mutual  | 9:Odie  | 10:AKC  | Best: Spot"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "control-comparison-card1",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-comparison-card1-3592a7fd86b1dfff576a13f4ed2f5b181f505ca4.png"
+                        },
+                        {
+                          "name": "control-comparison-best",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-comparison-best-0a7562d4528405bb9788095d87b754f9566d92d8.png"
+                        },
+                        {
+                          "name": "control-comparison-list",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-comparison-list-1e9c5ec748fb7b592a11a440b0140ee73af85fc8.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-28ce5-isting-Best-Overall-pricing-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 51,
+                        "line": 99
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-786b66841a5a374d3a27",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "control /compare/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "/compare/ 1280px: 1:Lemonade 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Embrace 8.4 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | Best: Lemonade"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 25634,
+                      "error": {
+                        "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m",
+                        "stack": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 75,
+                          "line": 101
+                        },
+                        "snippet": "\u001b[0m \u001b[90m  99 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(short(s\u001b[33m.\u001b[39mdu)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} partner`\u001b[39m)\u001b[33m.\u001b[39mtoBe(name)\u001b[33m;\u001b[39m\n \u001b[90m 100 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mnum\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} plan number`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 101 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mscore\u001b[33m.\u001b[39mreplace(\u001b[35m/\\s+/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m' '\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} ${name} rating`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m`${total} ${cls}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 102 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 103 |\u001b[39m }\n \u001b[90m 104 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #4 Embrace rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #7 Trupanion rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"6.\u001b[7m9\u001b[27m Good\"\u001b[39m\nReceived: \u001b[31m\"6.\u001b[7m8\u001b[27m Good\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:19:56.070Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "/compare/ 1280px: 1:Lemonade 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Embrace 8.4 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | Best: Lemonade"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "control-compare-card1",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-compare-card1-bb1cf744aa1f40bb53e2517b2deddb8b69bce35c.png"
+                        },
+                        {
+                          "name": "control-compare-best",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-compare-best-9c178262e84df79d8e390da520ed223dea482ee4.png"
+                        },
+                        {
+                          "name": "control-compare-list",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\control-compare-list-45d43c891db3350f1e56064a381e6d874289c978.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-7f9c1-isting-Best-Overall-pricing-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 75,
+                        "line": 101
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-a4a5182719c65a073425",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "control / — Show More reveals #8–#10 with correct ratings, Show Less collapses",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "1:Lemonade 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Embrace 8.4 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | 8:Liberty-Mutual 6.4 Good | 9:Odie 5.9 Average | 10:AKC 4.3 Average"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 34730,
+                      "error": {
+                        "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m",
+                        "stack": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:176:9",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 75,
+                          "line": 101
+                        },
+                        "snippet": "\u001b[0m \u001b[90m  99 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(short(s\u001b[33m.\u001b[39mdu)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} partner`\u001b[39m)\u001b[33m.\u001b[39mtoBe(name)\u001b[33m;\u001b[39m\n \u001b[90m 100 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mnum\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} plan number`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 101 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mscore\u001b[33m.\u001b[39mreplace(\u001b[35m/\\s+/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m' '\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} ${name} rating`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m`${total} ${cls}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 102 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 103 |\u001b[39m }\n \u001b[90m 104 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:176:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #4 Embrace rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:176:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #7 Trupanion rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"6.\u001b[7m9\u001b[27m Good\"\u001b[39m\nReceived: \u001b[31m\"6.\u001b[7m8\u001b[27m Good\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:176:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #8 Liberty-Mutual rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"5.1 Average\"\u001b[39m\nReceived: \u001b[31m\"6.4 Good\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:176:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #9 Odie rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7m4.8\u001b[27m Average\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7m5.9\u001b[27m Average\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:176:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #3 Fetch rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:183:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #4 Embrace rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"8.\u001b[7m5\u001b[27m Excellent\"\u001b[39m\nReceived: \u001b[31m\"8.\u001b[7m4\u001b[27m Excellent\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:183:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #7 Trupanion rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"6.\u001b[7m9\u001b[27m Good\"\u001b[39m\nReceived: \u001b[31m\"6.\u001b[7m8\u001b[27m Good\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:183:9"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:20:22.429Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "1:Lemonade 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.5 Excellent | 4:Embrace 8.4 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.8 Good | 8:Liberty-Mutual 6.4 Good | 9:Odie 5.9 Average | 10:AKC 4.3 Average"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "control-showmore",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Safari-Desktop\\attachments\\control-showmore-9d72bdd3506d84d67fd5a62567e3352d8a211562.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-cdd8a-ratings-Show-Less-collapses-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 75,
+                        "line": 101
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-d07cda6f89cc69e4ac9b",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 165,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "SWF177 v1",
+          "file": "swf177-remove-pricing.spec.js",
+          "line": 106,
+          "column": 8,
+          "specs": [
+            {
+              "title": "v1 / — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 68259,
+                      "error": {
+                        "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n",
+                        "stack": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:109:24",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 14,
+                          "line": 51
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 49 |\u001b[39m   page\u001b[33m.\u001b[39mon(\u001b[32m'pageerror'\u001b[39m\u001b[33m,\u001b[39m e \u001b[33m=>\u001b[39m errors\u001b[33m.\u001b[39mpush(e\u001b[33m.\u001b[39mmessage))\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`\u001b[39m\u001b[33m,\u001b[39m { waitUntil\u001b[33m:\u001b[39m \u001b[32m'domcontentloaded'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 51 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForSelector(\u001b[32m'.plan-box'\u001b[39m\u001b[33m,\u001b[39m { state\u001b[33m:\u001b[39m \u001b[32m'attached'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 52 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m18000\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// variation init interval caps at 15s, then collapses Show More\u001b[39m\n \u001b[90m 53 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mquerySelectorAll(\u001b[32m'.cre-t-133-overlay'\u001b[39m)\u001b[33m.\u001b[39mforEach(e \u001b[33m=>\u001b[39m e\u001b[33m.\u001b[39mremove()))\u001b[33m;\u001b[39m\n \u001b[90m 54 |\u001b[39m   \u001b[36mreturn\u001b[39m errors\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 14,
+                            "line": 51
+                          },
+                          "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n\n  49 |   page.on('pageerror', e => errors.push(e.message));\n  50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });\n> 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });\n     |              ^\n  52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More\n  53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));\n  54 |   return errors;\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:109:24"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:20:57.783Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-6e823-isting-Best-Overall-pricing-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-6e823-isting-Best-Overall-pricing-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 14,
+                        "line": 51
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-fdf272d81f200b5c33d9",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v1 /home/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "/home/ 1280px: 1:Spot 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.4 Excellent | 4:Embrace 8.5 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.9 Good | Best: Spot"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 28890,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:22:06.614Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "/home/ 1280px: 1:Spot 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.4 Excellent | 4:Embrace 8.5 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.9 Good | Best: Spot"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "v1-home-card1",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-112ae-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\v1-home-card1-393a8b3e4f5e8fe0ad655ca93da0d9b6a549fcba.png"
+                        },
+                        {
+                          "name": "v1-home-best",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-112ae-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\v1-home-best-ccb7f457111a200556f44a396036a96867870723.png"
+                        },
+                        {
+                          "name": "v1-home-list",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-112ae-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\v1-home-list-912b326a78f07f7eb9a31ac0fc54ee8d71264c5f.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-9b498d868fa336b08ff5",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v1 /comparison/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "/comparison/ 1280px: 1:Spot 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.4 Excellent | 4:Embrace 8.5 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.9 Good | 8:Liberty-Mutual  | 9:Odie  | 10:AKC  | Best: Spot"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 25514,
+                      "error": {
+                        "message": "Error: #8 Liberty-Mutual rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"5.1 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m",
+                        "stack": "Error: #8 Liberty-Mutual rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"5.1 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 75,
+                          "line": 101
+                        },
+                        "snippet": "\u001b[0m \u001b[90m  99 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(short(s\u001b[33m.\u001b[39mdu)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} partner`\u001b[39m)\u001b[33m.\u001b[39mtoBe(name)\u001b[33m;\u001b[39m\n \u001b[90m 100 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mnum\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} plan number`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[33mString\u001b[39m(i \u001b[33m+\u001b[39m \u001b[35m1\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 101 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mscore\u001b[33m.\u001b[39mreplace(\u001b[35m/\\s+/g\u001b[39m\u001b[33m,\u001b[39m \u001b[32m' '\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m`#${i + 1} ${name} rating`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[32m`${total} ${cls}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 102 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 103 |\u001b[39m }\n \u001b[90m 104 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #8 Liberty-Mutual rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"5.1 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #9 Odie rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"4.8 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 75,
+                            "line": 101
+                          },
+                          "message": "Error: #10 AKC rating\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"4.3 Average\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\n\n   99 |     expect.soft(short(s.du), `#${i + 1} partner`).toBe(name);\n  100 |     expect.soft(s.num, `#${i + 1} plan number`).toBe(String(i + 1));\n> 101 |     expect.soft(s.score.replace(/\\s+/g, ' '), `#${i + 1} ${name} rating`).toBe(`${total} ${cls}`);\n      |                                                                           ^\n  102 |   });\n  103 | }\n  104 |\n    at forEach (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:101:75)\n    at checkOrderAndRatings (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:97:9)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:118:9"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:22:35.570Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "/comparison/ 1280px: 1:Spot 9.6 Exceptional | 2:ASPCA 8.7 Excellent | 3:Fetch 8.4 Excellent | 4:Embrace 8.5 Excellent | 5:Pumpkin 8.1 Very Good | 6:Figo 7.4 Very Good | 7:Trupanion 6.9 Good | 8:Liberty-Mutual  | 9:Odie  | 10:AKC  | Best: Spot"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "v1-comparison-card1",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\v1-comparison-card1-51536a6e6e6fe09869a66772b231a8fedf185c4a.png"
+                        },
+                        {
+                          "name": "v1-comparison-best",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\v1-comparison-best-1c39412110bd53ffff1b75f586e91ac72333e44d.png"
+                        },
+                        {
+                          "name": "v1-comparison-list",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Safari-Desktop\\attachments\\v1-comparison-list-588ea2669cb6d0a02e3333ec44c1f0ffd100964f.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-6d99b-isting-Best-Overall-pricing-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 75,
+                        "line": 101
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-766e115dabf8f0e3f674",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v1 /compare/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 65994,
+                      "error": {
+                        "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n",
+                        "stack": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:109:24",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 14,
+                          "line": 51
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 49 |\u001b[39m   page\u001b[33m.\u001b[39mon(\u001b[32m'pageerror'\u001b[39m\u001b[33m,\u001b[39m e \u001b[33m=>\u001b[39m errors\u001b[33m.\u001b[39mpush(e\u001b[33m.\u001b[39mmessage))\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`\u001b[39m\u001b[33m,\u001b[39m { waitUntil\u001b[33m:\u001b[39m \u001b[32m'domcontentloaded'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 51 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForSelector(\u001b[32m'.plan-box'\u001b[39m\u001b[33m,\u001b[39m { state\u001b[33m:\u001b[39m \u001b[32m'attached'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 52 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m18000\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// variation init interval caps at 15s, then collapses Show More\u001b[39m\n \u001b[90m 53 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mquerySelectorAll(\u001b[32m'.cre-t-133-overlay'\u001b[39m)\u001b[33m.\u001b[39mforEach(e \u001b[33m=>\u001b[39m e\u001b[33m.\u001b[39mremove()))\u001b[33m;\u001b[39m\n \u001b[90m 54 |\u001b[39m   \u001b[36mreturn\u001b[39m errors\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 14,
+                            "line": 51
+                          },
+                          "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n\n  49 |   page.on('pageerror', e => errors.push(e.message));\n  50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });\n> 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });\n     |              ^\n  52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More\n  53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));\n  54 |   return errors;\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:109:24"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:23:01.684Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-eca1b-isting-Best-Overall-pricing-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-eca1b-isting-Best-Overall-pricing-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 14,
+                        "line": 51
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-6df57ec86b8a9a2c6c60",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v1 / — Show More reveals #8–#10 with correct ratings, Show Less collapses",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 70235,
+                      "error": {
+                        "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n",
+                        "stack": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:166:7",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                          "column": 14,
+                          "line": 51
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 49 |\u001b[39m   page\u001b[33m.\u001b[39mon(\u001b[32m'pageerror'\u001b[39m\u001b[33m,\u001b[39m e \u001b[33m=>\u001b[39m errors\u001b[33m.\u001b[39mpush(e\u001b[33m.\u001b[39mmessage))\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`\u001b[39m\u001b[33m,\u001b[39m { waitUntil\u001b[33m:\u001b[39m \u001b[32m'domcontentloaded'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 51 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForSelector(\u001b[32m'.plan-box'\u001b[39m\u001b[33m,\u001b[39m { state\u001b[33m:\u001b[39m \u001b[32m'attached'\u001b[39m\u001b[33m,\u001b[39m timeout\u001b[33m:\u001b[39m \u001b[35m60000\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 52 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m18000\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// variation init interval caps at 15s, then collapses Show More\u001b[39m\n \u001b[90m 53 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m document\u001b[33m.\u001b[39mquerySelectorAll(\u001b[32m'.cre-t-133-overlay'\u001b[39m)\u001b[33m.\u001b[39mforEach(e \u001b[33m=>\u001b[39m e\u001b[33m.\u001b[39mremove()))\u001b[33m;\u001b[39m\n \u001b[90m 54 |\u001b[39m   \u001b[36mreturn\u001b[39m errors\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                            "column": 14,
+                            "line": 51
+                          },
+                          "message": "TimeoutError: page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.plan-box')\u001b[22m\n\n\n  49 |   page.on('pageerror', e => errors.push(e.message));\n  50 |   await page.goto(`${BASE}${p}?cro_mode=qa&_conv_eforce=${EXP}.${ARMS[arm]}`, { waitUntil: 'domcontentloaded', timeout: 60000 });\n> 51 |   await page.waitForSelector('.plan-box', { state: 'attached', timeout: 60000 });\n     |              ^\n  52 |   await page.waitForTimeout(18000); // variation init interval caps at 15s, then collapses Show More\n  53 |   await page.evaluate(() => document.querySelectorAll('.cre-t-133-overlay').forEach(e => e.remove()));\n  54 |   return errors;\n    at open (D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:51:14)\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js:166:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:24:08.315Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-b808d-ratings-Show-Less-collapses-Safari-Desktop\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf177-remove-pricing-SWF1-b808d-ratings-Show-Less-collapses-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf177-remove-pricing.spec.js",
+                        "column": 14,
+                        "line": 51
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-705c83b409184e38c88c",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 165,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "SWF177 v2",
+          "file": "swf177-remove-pricing.spec.js",
+          "line": 106,
+          "column": 8,
+          "specs": [
+            {
+              "title": "v2 / — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "failed",
+                      "duration": 0,
+                      "error": {
+                        "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-6834a0902d2d73f4a8af",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v2 /home/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-dd83583d984895dd816b",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v2 /comparison/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-4a817fc78e698999cc03",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v2 /compare/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-52626c3871af273aebd7",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v2 / — Show More reveals #8–#10 with correct ratings, Show Less collapses",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-db05b068a93269efa457",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 165,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "SWF177 v3",
+          "file": "swf177-remove-pricing.spec.js",
+          "line": 106,
+          "column": 8,
+          "specs": [
+            {
+              "title": "v3 / — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-dfd6d9b91f89bdbc8bdd",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v3 /home/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-d60454104643ea585bcb",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v3 /comparison/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-2796e4e8bef2f1734151",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v3 /compare/ — order, ratings, #1 listing, Best Overall, pricing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-afd2f61823a05f9ed7d3",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "v3 / — Show More reveals #8–#10 with correct ratings, Show Less collapses",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-30T14:25:18.691Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "42ca4001ba0706c79020-e6318b9c79dfd08b1421",
+              "file": "swf177-remove-pricing.spec.js",
+              "line": 165,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-30T14:17:43.161Z",
+    "duration": 455535.00800000003,
+    "expected": 1,
+    "skipped": 9,
+    "unexpected": 10,
+    "flaky": 0
+  }
+}

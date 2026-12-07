@@ -41,3 +41,4 @@ Copy is frequently carried over from earlier AFP tests (AFP05 → AFP10 stale bu
 | AFP43 — FP&A Forum navigation (exp 88) | [afp43-fpa-forum-navigation.md](afp43-fpa-forum-navigation.md) |
 | AFP38 — eWeb cart page redesign (exp 87) | [afp38-cart-page.md](afp38-cart-page.md) |
 | AFP44 — FP&A Forum pricing page (exp 90) | [afp44-fpa-forum-pricing.md](afp44-fpa-forum-pricing.md) |
+| AFP52 — Member Benefits reposition (exp 93) | [afp52-member-benefits-reposition.md](afp52-member-benefits-reposition.md) |

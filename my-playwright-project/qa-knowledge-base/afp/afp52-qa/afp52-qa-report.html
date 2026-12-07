@@ -1,0 +1,260 @@
+<title>AFP52 Member Benefits QA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column, verdict first, then bugs, open questions, goal map, matrix, evidence gallery. Same system as the AFP37 report. */
+:root {
+  --bg: #f6f8fa; --surface: #ffffff; --fg: #14202b; --muted: #5a6876; --line: #dbe3ea;
+  --navy: #0b2f4e; --accent: #027db6;
+  --pass: #1f7a4d; --pass-bg: #e3f3ea; --fail: #b3261e; --fail-bg: #fbe7e5; --warn: #8a5a00; --warn-bg: #fdf1d8;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f151b; --surface: #17202a; --fg: #e4ebf1; --muted: #9aa8b5; --line: #2a3643;
+  --navy: #9cc7ea; --accent: #4fb3e6;
+  --pass: #6fd3a0; --pass-bg: #163326; --fail: #ff8a80; --fail-bg: #3a1a18; --warn: #f2c46b; --warn-bg: #352a12; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f151b; --surface: #17202a; --fg: #e4ebf1; --muted: #9aa8b5; --line: #2a3643;
+  --navy: #9cc7ea; --accent: #4fb3e6;
+  --pass: #6fd3a0; --pass-bg: #163326; --fail: #ff8a80; --fail-bg: #3a1a18; --warn: #f2c46b; --warn-bg: #352a12; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.6 var(--sans); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 32px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 40px; }
+h1, h2, h3 { color: var(--navy); line-height: 1.25; text-wrap: balance; margin: 0; }
+h1 { font-size: 30px; font-weight: 700; }
+h2 { font-size: 21px; font-weight: 600; }
+h3 { font-size: 16px; font-weight: 600; }
+p { margin: 0; max-width: 72ch; }
+.eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+header { display: grid; gap: 12px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 20px; color: var(--muted); font-size: 13px; }
+.meta b { color: var(--fg); font-weight: 500; }
+section { display: grid; gap: 16px; min-width: 0; }
+.verdict { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: grid; gap: 14px; }
+.tally { display: flex; flex-wrap: wrap; gap: 10px; }
+.tally div { border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; min-width: 140px; flex: 1; }
+.tally strong { display: block; font: 600 22px/1.2 var(--mono); font-variant-numeric: tabular-nums; }
+.tally span { font-size: 12px; color: var(--muted); }
+.bug { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--warn); border-radius: 8px; padding: 18px 20px; display: grid; gap: 10px; min-width: 0; }
+.bug.q { border-left-color: var(--accent); }
+.bug-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+.pill { font: 600 11px/1 var(--mono); letter-spacing: .05em; text-transform: uppercase; padding: 5px 8px; border-radius: 99px; }
+.pill.med { background: var(--warn-bg); color: var(--warn); }
+.pill.low { background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; font-size: 14px; }
+dt { color: var(--muted); }
+dd { margin: 0; min-width: 0; }
+@media (max-width: 520px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 6px; } }
+code { font: 13px var(--mono); background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; overflow-wrap: anywhere; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+figure { margin: 0; display: grid; gap: 6px; min-width: 0; align-content: start; }
+figure a { display: block; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--bg); }
+figure img { display: block; width: 100%; height: 220px; object-fit: cover; object-position: top left; }
+figure.full img { height: auto; }
+figcaption { font-size: 12px; color: var(--muted); }
+.table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 13px; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 12px; background: var(--surface); }
+td.id, td.num { font: 500 12px var(--mono); white-space: nowrap; font-variant-numeric: tabular-nums; }
+td.st { text-align: center; white-space: nowrap; }
+.s { font: 600 11px/1 var(--mono); padding: 4px 7px; border-radius: 4px; cursor: help; }
+.s.pass { background: var(--pass-bg); color: var(--pass); }
+.s.fail { background: var(--fail-bg); color: var(--fail); }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.detail-list { display: grid; gap: 6px; margin-top: 10px; font: 12px/1.5 var(--mono); color: var(--muted); overflow-wrap: anywhere; }
+a { color: var(--accent); }
+.pill.high { background: var(--fail-bg); color: var(--fail); }
+.bug.high { border-left-color: var(--fail); }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">AFP · VWO exp 93 · QA round 1 · 2 Dec 2026</span>
+    <h1>AFP52: Member Benefits Reposition</h1>
+    <div class="meta">
+      <span>Variation <b>AFP_52</b> (vB.js / vB.css)</span>
+      <span>Targeting <b>all pages, all users</b></span>
+      <span>Browsers <b>Chrome</b> (not yet run: Edge, Firefox, Safari, Pixel 5, iPhone 12)</span>
+      <span>Method <b>Playwright on VWO preview links</b></span>
+    </div>
+  </header>
+
+  <section class="verdict">
+    <h2>Verdict: not ready yet. The wireframe build is correct; one goal can't fire and the browser runs aren't finished</h2>
+    <p>Every wireframe change is live and correct in Chrome. In the Membership menu, <b>"Member Benefits"</b> is first under Member Resources, <b>"Join AFP"</b> reads <b>"Explore AFP Membership"</b>, and <b>"AFP Membership Brochure"</b> is removed without leaving a gap. All links keep their original URLs. On the benefits page, the new headline <b>"Explore Your AFP Member Benefits"</b> and the new intro use the control's font and position, and the breadcrumb is unchanged, as the wireframe shows. The control arm is unchanged.</p>
+    <p>Before launch: <b>goal 10 (Download Brochure) can't convert in either arm</b> (BUG-01). The benefits copy is also missed on a mixed-case URL (BUG-02, low). This run covers Chrome only. The Edge, Firefox, Safari, Pixel 5, iPhone 12 runs were stopped for low memory and are still to do.</p>
+    <div class="tally">
+      <div><strong>32 / 35</strong><span>checks passed (32/35 Chrome)</span></div>
+      <div><strong>10 / 11</strong><span>AFP52 goals verified firing or matching (goal 10 fails)</span></div>
+      <div><strong>2</strong><span>bugs: 1 high (goal 10), 1 low (mixed-case URL)</span></div>
+      <div><strong>1 / 6</strong><span>browser projects run</span></div>
+    </div>
+    <div class="figs">
+      <figure><a href="chrome-desktop/variation-menu.png" target="_blank"><img src="chrome-desktop/variation-menu.png" alt="Variation Membership menu at 1440px"></a><figcaption>Variation menu, Chrome 1440px</figcaption></figure>
+      <figure><a href="chrome-desktop/control-menu.png" target="_blank"><img src="chrome-desktop/control-menu.png" alt="Control Membership menu at 1440px"></a><figcaption>Control menu (unchanged)</figcaption></figure>
+      <figure><a href="chrome-desktop/benefits-variation.png" target="_blank"><img src="chrome-desktop/benefits-variation.png" alt="Variation benefits page with new headline and intro"></a><figcaption>Benefits page: new headline + intro, breadcrumb unchanged</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Wireframe vs live</h2>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Wireframe callout</th><th>Live variation (Chrome)</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>Move "All AFP Member Benefits" to the top of Member Resources and rename it "Member Benefits"</td><td>First item in Member Resources, same /membership/explore-membership/benefits link, same font, colour and left edge as the links below it (TC-03, 05, 07)</td><td class="st"><span class="s pass">MATCH</span></td></tr>
+        <tr><td>Rename "Join AFP" to "Explore AFP Membership"</td><td>Renamed, link still /membership/explore-membership/join (TC-04, 06)</td><td class="st"><span class="s pass">MATCH</span></td></tr>
+        <tr><td>Remove "All AFP Member Benefits" + "AFP Membership Brochure" from Explore Membership</td><td>Column shows Explore AFP Membership / AFP Corporate Membership / Volunteer Opportunities. Brochure is <code>display:none</code> with even row spacing, so no gap (TC-08, 09)</td><td class="st"><span class="s pass">MATCH</span></td></tr>
+        <tr><td>Headline → "Explore Your AFP Member Benefits"</td><td>Exact text, control typography (TC-13, 16)</td><td class="st"><span class="s pass">MATCH</span></td></tr>
+        <tr><td>Intro → "Make the most of your membership with access to professional learning, research, practical tools and a community of treasury and finance professionals."</td><td>Exact text, same span styling as control (TC-14, 16)</td><td class="st"><span class="s pass">MATCH</span></td></tr>
+        <tr><td>Breadcrumb (not annotated, still "All AFP Member Benefits")</td><td>Unchanged (TC-15)</td><td class="st"><span class="s pass">MATCH</span></td></tr>
+        <tr><td>Hamburger nav (≤1199px)</td><td>Both columns correct at 1199px and 1024px (TC-21, 22)</td><td class="st"><span class="s pass">MATCH</span></td></tr>
+      </tbody>
+    </table></div>
+    <div class="figs"><figure><a href="wireframe.png" target="_blank"><img src="wireframe.png" alt="AFP52 wireframe"></a><figcaption>Wireframe (Group 2.png)</figcaption></figure><figure><a href="chrome-desktop/variation-1024-menu.png" target="_blank"><img src="chrome-desktop/variation-1024-menu.png" alt="Hamburger menu at 1024px"></a><figcaption>1024px hamburger: Explore Membership column</figcaption></figure></div>
+  </section>
+
+  <section>
+    <h2>Goals</h2>
+    <p>Checked through VWO's preview goal pings (<code>debug_vis_opt_exp_93_goal_N</code>), each arm in a new browser context. Click goals were clicked from the Membership menu. Visit goals were checked after a warm-up page, because preview doesn't ping goals on a visitor's first page.</p>
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Goal</th><th>Type</th><th>Selector / page</th><th>Status</th><th>Evidence</th></tr></thead>
+      <tbody>
+        <tr><td class="id">7</td><td>Clicks on ‘Join AFP/Explore AFP Membership’ Link</td><td>click</td><td><code>.afp-nav__item a[href=&quot;/membership/explore-membership/join&quot;]</code></td><td class="st"><span class="s pass">PASS</span></td><td>Fires in both arms (TC-25, 26)</td></tr>
+        <tr><td class="id">3</td><td>Visit Join Us Page</td><td>pageview</td><td><code>/membership/explore-membership/join</code></td><td class="st"><span class="s pass">PASS</span></td><td>Fires only on its page (TC-35)</td></tr>
+        <tr><td class="id">8</td><td>Clicks on ‘AFP Membership Brochure’ Link</td><td>click</td><td><code>.afp-nav__item a[href=&quot;/membership/explore-membership/afp-membership-brochure&quot;]</code></td><td class="st"><span class="s pass">PASS*</span></td><td>Fires in control (TC-28). *Can't fire in the variation by design, because the link is removed</td></tr>
+        <tr><td class="id">4</td><td>Visit Membership Brochure Page</td><td>pageview</td><td><code>/membership/explore-membership/afp-membership-brochure</code></td><td class="st"><span class="s pass">PASS</span></td><td>TC-35</td></tr>
+        <tr><td class="id">9</td><td>Clicks on ’AFP Corporate Membership” Link</td><td>click</td><td><code>.afp-nav__item a[href=&quot;/membership/explore-membership/afp-corporate-membership&quot;]</code></td><td class="st"><span class="s pass">PASS</span></td><td>Fires (TC-27). Goal name has mismatched quotes (cosmetic)</td></tr>
+        <tr><td class="id">5</td><td>Visit Corporate Membership Page</td><td>pageview</td><td><code>/membership/explore-membership/afp-corporate-membership</code></td><td class="st"><span class="s pass">PASS</span></td><td>Fires in both arms, and only goal 5 (TC-29, 30)</td></tr>
+        <tr><td class="id">10</td><td>Clicks on Corporate Membership ‘Download Brochure' Button</td><td>click</td><td><code>.hs-submit [type=&quot;submit&quot;][value=&quot;Download&quot;]</code></td><td class="st"><span class="s fail">FAIL</span></td><td>0 matches on the page, 1 inside the HubSpot iframe. Never fires (TC-33, 34): BUG-01</td></tr>
+        <tr><td class="id">11</td><td>Clicks on Corporate Membership ‘Talk to Sales' Button</td><td>click</td><td><code>.afp-button-primary[href=&quot;mailto:corporatemembership@…&quot;]</code></td><td class="st"><span class="s pass">PASS</span></td><td>Selector matches "Talk to Corporate Sales" in both arms (TC-31, 32). Not clicked, because it opens mailto:</td></tr>
+        <tr><td class="id">12</td><td>Clicks on Corporate Membership ‘Register Your Team' Button</td><td>click</td><td><code>.afp-button-primary-alt[href*=&quot;na2.docusign.net/…PowerFormSigning.aspx&quot;]</code></td><td class="st"><span class="s pass">PASS</span></td><td>Selector matches in both arms (TC-31, 32)</td></tr>
+        <tr><td class="id">13</td><td>Clicks on ‘All AFP Member Benefits/Member Benefits’ Link</td><td>click</td><td><code>.afp-nav__item [href=&quot;/membership/explore-membership/benefits&quot;]</code></td><td class="st"><span class="s pass">PASS</span></td><td>Fires in both arms, including from the moved position (TC-23, 24)</td></tr>
+        <tr><td class="id">6</td><td>Visit Member Benefits Page</td><td>pageview</td><td><code>/membership/explore-membership/benefits</code></td><td class="st"><span class="s pass">PASS</span></td><td>TC-35</td></tr>
+      </tbody>
+    </table></div>
+    <p>Goals 1 "Member Brochure Downloads" and 2 "New Membership Registrations" are older site-wide custom goals also attached to the campaign. They weren't in scope.</p>
+  </section>
+
+  <section>
+    <h2>Bugs</h2>
+    <article class="bug high">
+      <div class="bug-head"><span class="pill high">High</span><h3>BUG-01 · Goal 10 "Download Brochure" can never fire, in either arm</h3></div>
+      <p>The goal is a <code>vwo_dom_click</code> on <code>.hs-submit [type="submit"][value="Download"]</code>. On the Corporate Membership page that button exists only inside the HubSpot form iframe (<code>iframe.hs-form-iframe</code>). The page itself has 0 matches. VWO click goals only listen on the main page, so clicking the button records nothing. Playwright clicked the button inside the iframe in both arms and no goal-10 ping was sent.</p>
+      <dl>
+        <dt>Seen in</dt><dd>Chrome, control and variation (TC-33, TC-34).</dd>
+        <dt>Suggested fix</dt><dd>If the goal means the form submission, track HubSpot's form-submit callback (the <code>hsFormCallback</code> / <code>onFormSubmitted</code> message) and trigger a VWO custom-event conversion from it. If it means the visible <b>"Download the Brochure to Learn More"</b> button, change the selector to <code>a.afp-button-primary[href$="#download"]</code>. Please confirm which one the client wants.</dd>
+      </dl>
+      <div class="figs"><figure><a href="chrome-desktop/corp-download-variation.png" target="_blank"><img src="chrome-desktop/corp-download-variation.png" alt="Corporate Membership download form"></a><figcaption>Corporate Membership page after the Download click</figcaption></figure></div>
+    </article>
+    <article class="bug">
+      <div class="bug-head"><span class="pill low">Low</span><h3>BUG-02 · Benefits headline and intro aren't changed on a mixed-case URL</h3></div>
+      <p><code>vB.js</code> applies the page copy only when <code>location.pathname == '/membership/explore-membership/benefits'</code>. The site serves <code>/Membership/Explore-Membership/Benefits</code> with a 200 and no redirect. On that URL the visitor is bucketed and the nav changes, but the old headline and intro stay. A trailing slash is fine (the site redirects it) and so are query strings.</p>
+      <dl>
+        <dt>Seen in</dt><dd>Chrome (TC-20).</dd>
+        <dt>Suggested fix</dt><dd><code>location.pathname.toLowerCase().replace(/\/$/, '') === '/membership/explore-membership/benefits'</code></dd>
+      </dl>
+    </article>
+  </section>
+
+  <section>
+    <h2>Notes</h2>
+    <article class="bug q">
+      <div class="bug-head"><span class="pill low">Note</span><h3>N-01 · No visible headline flicker in preview</h3></div>
+      <p>The headline text changes 156–188 ms after it first renders. During that time VWO's anti-flicker style (<code>#_vis_opt_path_hides</code>) is still on the page, so the old headline isn't visible (TC-17). Worth a quick look on the live campaign after launch.</p>
+    </article>
+    <article class="bug q">
+      <div class="bug-head"><span class="pill low">Note</span><h3>N-02 · Out of scope / unchanged by design</h3></div>
+      <p>The header "JOIN" button (/membership/benefits/join-now), the homepage hero "JOIN AFP" button and the footer "Member Resources" / "Explore Membership" headings aren't covered by the wireframe and are untouched. The page errors "Invalid or unexpected token" and LiveChat "License expired" come from the site and also appear in control (TC-11, 12).</p>
+    </article>
+  </section>
+
+  <section>
+    <h2>Test matrix</h2>
+    <p>Hover a status for the measured value. Expected values come from the wireframe, not the code.</p>
+    <div class="table-scroll"><table>
+      <thead><tr><th>ID</th><th>Check</th><th>Chrome</th></tr></thead>
+      <tbody><tr><td class="id">TC-01</td><td>variation: bucketing (body.AFP_52 present, combo 2)</td><td class="st"><span class="s pass" title="{&quot;body&quot;:true,&quot;combo&quot;:&quot;2&quot;}">PASS</span></td></tr>
+<tr><td class="id">TC-02</td><td>control: bucketing (body.AFP_52 absent, combo 1)</td><td class="st"><span class="s pass" title="{&quot;body&quot;:false,&quot;combo&quot;:&quot;1&quot;}">PASS</span></td></tr>
+<tr><td class="id">TC-03</td><td>Variation: Member Resources column = wireframe (&quot;Member Benefits&quot; first)</td><td class="st"><span class="s pass" title="[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;]">PASS</span></td></tr>
+<tr><td class="id">TC-04</td><td>Variation: Explore Membership column = Explore AFP Membership / AFP Corporate Membership / Volunteer Opportunities</td><td class="st"><span class="s pass" title="[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]">PASS</span></td></tr>
+<tr><td class="id">TC-05</td><td>Variation: &quot;Member Benefits&quot; keeps href /membership/explore-membership/benefits</td><td class="st"><span class="s pass" title="[&quot;Member Benefits&quot;,&quot;/membership/explore-membership/benefits&quot;]">PASS</span></td></tr>
+<tr><td class="id">TC-06</td><td>Variation: &quot;Explore AFP Membership&quot; keeps href /membership/explore-membership/join</td><td class="st"><span class="s pass" title="[&quot;Explore AFP Membership&quot;,&quot;/membership/explore-membership/join&quot;]">PASS</span></td></tr>
+<tr><td class="id">TC-07</td><td>Variation: moved &quot;Member Benefits&quot; styled + left-aligned like its sibling links</td><td class="st"><span class="s pass" title="{&quot;mb&quot;:[&quot;15px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;],&quot;mbX&quot;:580,&quot;renew&quot;:[&quot;15px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;],&quot;renewX&quot;:580}">PASS</span></td></tr>
+<tr><td class="id">TC-08</td><td>Variation: brochure removed with no empty gap (even row pitch in both columns)</td><td class="st"><span class="s pass" title="{&quot;exploreToCorp&quot;:42,&quot;corpToVol&quot;:43,&quot;benefitsToRenew&quot;:42}">PASS</span></td></tr>
+<tr><td class="id">TC-09</td><td>Variation: brochure link is display:none (not focusable / not clickable)</td><td class="st"><span class="s pass" title="{&quot;a&quot;:&quot;none&quot;,&quot;li&quot;:&quot;list-item&quot;}">PASS</span></td></tr>
+<tr><td class="id">TC-10</td><td>Control: Member Resources + Explore Membership columns unchanged</td><td class="st"><span class="s pass" title="{&quot;resources&quot;:[&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Join AFP&quot;,&quot;All AFP Member Benefits&quot;,&quot;AFP Membership Brochure&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]}">PASS</span></td></tr>
+<tr><td class="id">TC-11</td><td>variation: no page errors beyond site baseline (&quot;Invalid or unexpected token&quot;, &quot;License expired&quot;)</td><td class="st"><span class="s pass" title="[&quot;Invalid or unexpected token&quot;,&quot;License expired&quot;]">PASS</span></td></tr>
+<tr><td class="id">TC-12</td><td>control: no page errors beyond site baseline (&quot;Invalid or unexpected token&quot;, &quot;License expired&quot;)</td><td class="st"><span class="s pass" title="[&quot;Invalid or unexpected token&quot;,&quot;License expired&quot;]">PASS</span></td></tr>
+<tr><td class="id">TC-13</td><td>Variation: benefits headline = &quot;Explore Your AFP Member Benefits&quot;</td><td class="st"><span class="s pass" title="Explore Your AFP Member Benefits">PASS</span></td></tr>
+<tr><td class="id">TC-14</td><td>Variation: benefits intro copy = wireframe</td><td class="st"><span class="s pass" title="Make the most of your membership with access to professional learning, research, practical tools and a community of treasury and finance professionals.">PASS</span></td></tr>
+<tr><td class="id">TC-15</td><td>Variation: breadcrumb unchanged (&quot;All AFP Member Benefits&quot;, as wireframe)</td><td class="st"><span class="s pass" title="AFP – The Association for Financial Professionals All AFP Member Benefits">PASS</span></td></tr>
+<tr><td class="id">TC-16</td><td>Variation: headline + intro keep control typography and left edge</td><td class="st"><span class="s pass" title="{&quot;h1&quot;:[&quot;47.952px&quot;,&quot;400&quot;,&quot;GothamNarrowBold&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;53.946px&quot;,52],&quot;ctlH1&quot;:[&quot;47.952px&quot;,&quot;400&quot;,&quot;GothamNarrowBold&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;53.946px&quot;,52],&quot;intro&quot;:[&quot;16px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;28px&quot;,52],&quot;ctlIntro&quot;:[&quot;16px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;28px&quot;,52]}">PASS</span></td></tr>
+<tr><td class="id">TC-17</td><td>Variation: old headline not visibly shown before swap (flicker ≤ 100 ms when unhidden)</td><td class="st"><span class="s pass" title="156 ms between old/new text; old text visible to user: false (log [[1594,&quot;All AFP Member Benefits&quot;,true,&quot;1&quot;,&quot;1&quot;,&quot;visible&quot;],[1750,&quot;Explore Your AFP Member Benefits&quot;,true,&quot;1&quot;,&quot;1&quot;,&quot;visible&quot;]])">PASS</span></td></tr>
+<tr><td class="id">TC-18</td><td>Control: benefits headline + intro unchanged</td><td class="st"><span class="s pass" title="[&quot;All AFP Member Benefits&quot;,&quot;Learn, connect, and grow with AFP member benefits like courses, research, events, and tools.&quot;]">PASS</span></td></tr>
+<tr><td class="id">TC-19</td><td>Variation: nav changes also apply on an inner page (Corporate Membership)</td><td class="st"><span class="s pass" title="{&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]}">PASS</span></td></tr>
+<tr><td class="id">TC-20</td><td>Variation: benefits copy applies on mixed-case URL (site serves it 200, no redirect)</td><td class="st"><span class="s fail" title="{&quot;path&quot;:&quot;/Membership/Explore-Membership/Benefits&quot;,&quot;h1&quot;:&quot;All AFP Member Benefits&quot;}">FAIL</span></td></tr>
+<tr><td class="id">TC-21</td><td>Variation @1199px (hamburger nav): both columns match wireframe</td><td class="st"><span class="s pass" title="{&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]}">PASS</span></td></tr>
+<tr><td class="id">TC-22</td><td>Variation @1024px (hamburger nav): both columns match wireframe</td><td class="st"><span class="s pass" title="{&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]}">PASS</span></td></tr>
+<tr><td class="id">TC-23</td><td>variation: nav click &quot;benefits&quot; fires click goal 13</td><td class="st"><span class="s pass" title="goals fired: [13,6]">PASS</span></td></tr>
+<tr><td class="id">TC-24</td><td>control: nav click &quot;benefits&quot; fires click goal 13</td><td class="st"><span class="s pass" title="goals fired: [13,6]">PASS</span></td></tr>
+<tr><td class="id">TC-25</td><td>variation: nav click &quot;join&quot; fires click goal 7</td><td class="st"><span class="s pass" title="goals fired: [7]">PASS</span></td></tr>
+<tr><td class="id">TC-26</td><td>control: nav click &quot;join&quot; fires click goal 7</td><td class="st"><span class="s pass" title="goals fired: [7,3]">PASS</span></td></tr>
+<tr><td class="id">TC-27</td><td>variation: nav click &quot;afp-corporate-membership&quot; fires click goal 9</td><td class="st"><span class="s pass" title="goals fired: [9,5]">PASS</span></td></tr>
+<tr><td class="id">TC-28</td><td>control: nav click &quot;afp-membership-brochure&quot; fires click goal 8</td><td class="st"><span class="s pass" title="goals fired: [8,4]">PASS</span></td></tr>
+<tr><td class="id">TC-29</td><td>variation: visiting Corporate Membership fires pageview goal 5 (and only 5)</td><td class="st"><span class="s pass" title="goals: [5]">PASS</span></td></tr>
+<tr><td class="id">TC-30</td><td>control: visiting Corporate Membership fires pageview goal 5 (and only 5)</td><td class="st"><span class="s pass" title="goals: [5]">PASS</span></td></tr>
+<tr><td class="id">TC-31</td><td>variation: goal 11 (Talk to Sales) + goal 12 (Register Your Team) selectors match the buttons</td><td class="st"><span class="s pass" title="{&quot;talk&quot;:1,&quot;team&quot;:1}">PASS</span></td></tr>
+<tr><td class="id">TC-32</td><td>control: goal 11 (Talk to Sales) + goal 12 (Register Your Team) selectors match the buttons</td><td class="st"><span class="s pass" title="{&quot;talk&quot;:1,&quot;team&quot;:1}">PASS</span></td></tr>
+<tr><td class="id">TC-33</td><td>variation: goal 10 (Download Brochure) fires on the HubSpot &quot;Download&quot; button click</td><td class="st"><span class="s fail" title="{&quot;selectorMatchesInPage&quot;:0,&quot;selectorMatchesInsideHubSpotIframe&quot;:1,&quot;goalsFired&quot;:[]}">FAIL</span></td></tr>
+<tr><td class="id">TC-34</td><td>control: goal 10 (Download Brochure) fires on the HubSpot &quot;Download&quot; button click</td><td class="st"><span class="s fail" title="{&quot;selectorMatchesInPage&quot;:0,&quot;selectorMatchesInsideHubSpotIframe&quot;:1,&quot;goalsFired&quot;:[]}">FAIL</span></td></tr>
+<tr><td class="id">TC-35</td><td>Variation: pageview goals 3/4/6 fire only on their own page; homepage fires none (after warm-up page)</td><td class="st"><span class="s pass" title="{&quot;/membership/explore-membership/join&quot;:{&quot;goal&quot;:3,&quot;fired&quot;:[3]},&quot;/membership/explore-membership/afp-membership-brochure&quot;:{&quot;goal&quot;:4,&quot;fired&quot;:[4]},&quot;/membership/explore-membership/benefits&quot;:{&quot;goal&quot;:6,&quot;fired&quot;:[6]},&quot;/&quot;:{&quot;goal&quot;:null,&quot;fired&quot;:[]}}">PASS</span></td></tr></tbody>
+    </table></div>
+    <details><summary>Measured values per check</summary><div class="detail-list"><div><b>TC-01</b> Chrome: {&quot;body&quot;:true,&quot;combo&quot;:&quot;2&quot;} <i>(expected {&quot;body&quot;:true,&quot;combo&quot;:&quot;2&quot;})</i></div>
+<div><b>TC-02</b> Chrome: {&quot;body&quot;:false,&quot;combo&quot;:&quot;1&quot;} <i>(expected {&quot;body&quot;:false,&quot;combo&quot;:&quot;1&quot;})</i></div>
+<div><b>TC-03</b> Chrome: [&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;] <i>(expected [&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;])</i></div>
+<div><b>TC-04</b> Chrome: [&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;] <i>(expected [&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;])</i></div>
+<div><b>TC-05</b> Chrome: [&quot;Member Benefits&quot;,&quot;/membership/explore-membership/benefits&quot;] <i>(expected [&quot;Member Benefits&quot;,&quot;/membership/explore-membership/benefits&quot;])</i></div>
+<div><b>TC-06</b> Chrome: [&quot;Explore AFP Membership&quot;,&quot;/membership/explore-membership/join&quot;] <i>(expected [&quot;Explore AFP Membership&quot;,&quot;/membership/explore-membership/join&quot;])</i></div>
+<div><b>TC-07</b> Chrome: {&quot;mb&quot;:[&quot;15px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;],&quot;mbX&quot;:580,&quot;renew&quot;:[&quot;15px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;],&quot;renewX&quot;:580} <i>(expected same font/colour, same left x)</i></div>
+<div><b>TC-08</b> Chrome: {&quot;exploreToCorp&quot;:42,&quot;corpToVol&quot;:43,&quot;benefitsToRenew&quot;:42} <i>(expected equal pitch (±2px))</i></div>
+<div><b>TC-09</b> Chrome: {&quot;a&quot;:&quot;none&quot;,&quot;li&quot;:&quot;list-item&quot;} <i>(expected display:none)</i></div>
+<div><b>TC-10</b> Chrome: {&quot;resources&quot;:[&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Join AFP&quot;,&quot;All AFP Member Benefits&quot;,&quot;AFP Membership Brochure&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]} <i>(expected {&quot;resources&quot;:[&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Join AFP&quot;,&quot;All AFP Member Benefits&quot;,&quot;AFP Membership Brochure&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]})</i></div>
+<div><b>TC-11</b> Chrome: [&quot;Invalid or unexpected token&quot;,&quot;License expired&quot;] <i>(expected only site baseline errors)</i></div>
+<div><b>TC-12</b> Chrome: [&quot;Invalid or unexpected token&quot;,&quot;License expired&quot;] <i>(expected only site baseline errors)</i></div>
+<div><b>TC-13</b> Chrome: Explore Your AFP Member Benefits <i>(expected Explore Your AFP Member Benefits)</i></div>
+<div><b>TC-14</b> Chrome: Make the most of your membership with access to professional learning, research, practical tools and a community of treasury and finance professionals. <i>(expected Make the most of your membership with access to professional learning, research, practical tools and a community of treasury and finance professionals.)</i></div>
+<div><b>TC-15</b> Chrome: AFP – The Association for Financial Professionals All AFP Member Benefits <i>(expected ... / All AFP Member Benefits)</i></div>
+<div><b>TC-16</b> Chrome: {&quot;h1&quot;:[&quot;47.952px&quot;,&quot;400&quot;,&quot;GothamNarrowBold&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;53.946px&quot;,52],&quot;ctlH1&quot;:[&quot;47.952px&quot;,&quot;400&quot;,&quot;GothamNarrowBold&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;53.946px&quot;,52],&quot;intro&quot;:[&quot;16px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;28px&quot;,52],&quot;ctlIntro&quot;:[&quot;16px&quot;,&quot;400&quot;,&quot;GothamNarrow&quot;,&quot;rgb(0, 0, 0)&quot;,&quot;28px&quot;,52]} <i>(expected identical)</i></div>
+<div><b>TC-17</b> Chrome: 156 ms between old/new text; old text visible to user: false (log [[1594,&quot;All AFP Member Benefits&quot;,true,&quot;1&quot;,&quot;1&quot;,&quot;visible&quot;],[1750,&quot;Explore Your AFP Member Benefits&quot;,true,&quot;1&quot;,&quot;1&quot;,&quot;visible&quot;]]) <i>(expected hidden by VWO anti-flicker, or ≤ 100 ms)</i></div>
+<div><b>TC-18</b> Chrome: [&quot;All AFP Member Benefits&quot;,&quot;Learn, connect, and grow with AFP member benefits like courses, research, events, and tools.&quot;] <i>(expected [&quot;All AFP Member Benefits&quot;,&quot;Learn, connect, and grow with AFP member benefits like courses, research, events, and tools.&quot;])</i></div>
+<div><b>TC-19</b> Chrome: {&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]} <i>(expected {&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]})</i></div>
+<div><b>TC-20</b> Chrome: {&quot;path&quot;:&quot;/Membership/Explore-Membership/Benefits&quot;,&quot;h1&quot;:&quot;All AFP Member Benefits&quot;} <i>(expected Explore Your AFP Member Benefits)</i></div>
+<div><b>TC-21</b> Chrome: {&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]} <i>(expected {&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]})</i></div>
+<div><b>TC-22</b> Chrome: {&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]} <i>(expected {&quot;resources&quot;:[&quot;Member Benefits&quot;,&quot;Renew Your Membership&quot;,&quot;Member-Only Tools&quot;,&quot;Member-Only Training&quot;,&quot;Certified Member Perks&quot;,&quot;AFP Collaborate&quot;,&quot;AFP Connection Hub&quot;],&quot;explore&quot;:[&quot;Explore AFP Membership&quot;,&quot;AFP Corporate Membership&quot;,&quot;Volunteer Opportunities&quot;]})</i></div>
+<div><b>TC-23</b> Chrome: goals fired: [13,6] <i>(expected includes 13)</i></div>
+<div><b>TC-24</b> Chrome: goals fired: [13,6] <i>(expected includes 13)</i></div>
+<div><b>TC-25</b> Chrome: goals fired: [7] <i>(expected includes 7)</i></div>
+<div><b>TC-26</b> Chrome: goals fired: [7,3] <i>(expected includes 7)</i></div>
+<div><b>TC-27</b> Chrome: goals fired: [9,5] <i>(expected includes 9)</i></div>
+<div><b>TC-28</b> Chrome: goals fired: [8,4] <i>(expected includes 8)</i></div>
+<div><b>TC-29</b> Chrome: goals: [5] <i>(expected [5])</i></div>
+<div><b>TC-30</b> Chrome: goals: [5] <i>(expected [5])</i></div>
+<div><b>TC-31</b> Chrome: {&quot;talk&quot;:1,&quot;team&quot;:1} <i>(expected talk 1, team ≥1)</i></div>
+<div><b>TC-32</b> Chrome: {&quot;talk&quot;:1,&quot;team&quot;:1} <i>(expected talk 1, team ≥1)</i></div>
+<div><b>TC-33</b> Chrome: {&quot;selectorMatchesInPage&quot;:0,&quot;selectorMatchesInsideHubSpotIframe&quot;:1,&quot;goalsFired&quot;:[]} <i>(expected goal 10 fires)</i></div>
+<div><b>TC-34</b> Chrome: {&quot;selectorMatchesInPage&quot;:0,&quot;selectorMatchesInsideHubSpotIframe&quot;:1,&quot;goalsFired&quot;:[]} <i>(expected goal 10 fires)</i></div>
+<div><b>TC-35</b> Chrome: {&quot;/membership/explore-membership/join&quot;:{&quot;goal&quot;:3,&quot;fired&quot;:[3]},&quot;/membership/explore-membership/afp-membership-brochure&quot;:{&quot;goal&quot;:4,&quot;fired&quot;:[4]},&quot;/membership/explore-membership/benefits&quot;:{&quot;goal&quot;:6,&quot;fired&quot;:[6]},&quot;/&quot;:{&quot;goal&quot;:null,&quot;fired&quot;:[]}} <i>(expected each page fires only its own goal)</i></div></div></details>
+  </section>
+
+  <section>
+    <h2>Evidence</h2>
+    <div class="figs">
+      <figure><a href="chrome-desktop/benefits-control.png" target="_blank"><img src="chrome-desktop/benefits-control.png" alt="Control benefits page"></a><figcaption>Control benefits page</figcaption></figure>
+      <figure><a href="chrome-desktop/benefits-variation.png" target="_blank"><img src="chrome-desktop/benefits-variation.png" alt="Variation benefits page"></a><figcaption>Variation benefits page</figcaption></figure>
+      <figure><a href="chrome-desktop/variation-1199-menu.png" target="_blank"><img src="chrome-desktop/variation-1199-menu.png" alt="Variation 1199px hamburger menu"></a><figcaption>1199px hamburger menu</figcaption></figure>
+      <figure><a href="chrome-desktop/corp-download-control.png" target="_blank"><img src="chrome-desktop/corp-download-control.png" alt="Control corporate page download form"></a><figcaption>Control: Download click, no goal 10</figcaption></figure>
+    </div>
+  </section>
+</div>

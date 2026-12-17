@@ -1,0 +1,388 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\swf179.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Chrome Desktop",
+        "name": "Chrome Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Safari Desktop",
+        "name": "Safari Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome (Pixel 5)",
+        "name": "Mobile Chrome (Pixel 5)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari (iPhone 12)",
+        "name": "Mobile Safari (iPhone 12)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/pet-insurance-gurus/swf179-results/r2-pixel5-360.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "swf179-donation-matching-v2.spec.js",
+      "file": "swf179-donation-matching-v2.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Control",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "Control-08 Small phone 360px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":298,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9319,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T14:30:12.553Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":298,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-dec14d49bf36ea9acf95",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 284,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V1",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V1-08 Small phone 360px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":315,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6402,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T14:30:24.096Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":315,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c6886f13d8495fd2591c",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 284,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V2",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V2-08 Small phone 360px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":315,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5494,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T14:30:30.850Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":315,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c4b5e06b5874a1ba000f",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 284,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V3",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V3-08 Small phone 360px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":315,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4877,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T14:30:36.396Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":315,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-3bf99b6b991a89e17458",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 284,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V4",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V4-08 Small phone 360px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":344,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4500,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T14:30:41.293Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":344,\"vw\":360,\"sw\":360,\"innerW\":360}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-39ccde28249ca305c9b3",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 284,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T14:30:07.854Z",
+    "duration": 38877.675,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

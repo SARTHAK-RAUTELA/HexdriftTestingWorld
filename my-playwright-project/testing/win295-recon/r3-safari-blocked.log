@@ -1,0 +1,133 @@
+
+Running 21 tests using 1 worker
+
+(node:159324) TimeoutNegativeWarning: -3335 is a negative number.
+Timeout duration was set to 1.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   1 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:158:1 › TC-01 V1: eligible mattress, exit through top after add-age -> modal + Modal Fires goal (53.6s)
+  ✘   2 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:176:1 › TC-02 V1: exit before add-age does nothing; later exit fires once (1.8m)
+  ✓   3 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:195:1 › TC-03 V1: no exit = no modal (exit intent is the only new trigger) (46.4s)
+(node:111876) TimeoutNegativeWarning: -3182 is a negative number.
+Timeout duration was set to 1.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘   4 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:207:1 › TC-04 V1: dismiss (X) then exit again / reload + exit -> never re-shown in session (52.7s)
+(node:135308) TimeoutNegativeWarning: -4194 is a negative number.
+Timeout duration was set to 1.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   5 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:230:1 › TC-05 V1: overlay click closes modal, no badge/retrieval left behind (49.1s)
+  ✘   6 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:245:1 › TC-06 V1: once per SESSION (client 2026-12-11) — new session after 1h idle may show it again (1.5m)
+  ✘   7 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:268:1 › TC-07 V1: mattress left in cart from a previous session, no add this session -> no modal (1.5m)
+  ✘   8 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:287:1 › TC-08 V1: checkout clicked this session -> no exit-intent modal (0ms)
+  -   9 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:303:3 › TC-09 V1: mattress already WITH Frost Cooling Cover -> no modal
+  -  10 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:303:3 › TC-10 V1: two WinkBeds (qty 2) — WIN257 eligibility rule -> no modal
+  -  11 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:317:1 › TC-11 V1: non-mattress item only (accessory) -> no modal
+  -  12 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:333:1 › TC-12 V1: mattress removed after add -> no modal
+  -  13 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:345:1 › TC-13 V1: desktop window narrower than 1024px (e.g. 1000px laptop window) -> exit intent off
+  -  14 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:359:1 › TC-14 Control: WIN257 Cohort 1 (checkout click, came back) -> modal + goal
+  -  15 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:374:1 › TC-15 V1: Cohort 1 path still works and matches Control copy
+  -  16 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:391:1 › TC-16 Control: exit intent must not change Control — Cohort 1 must still fire after an earlier exit
+  -  17 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:407:1 › TC-17 Desktop: WIN286 excluded for Cro295mode — no WIN286 modal next to WIN295
+  -  18 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:424:1 › TC-20 Desktop: WIN286 exclusion holds after leaving the utm URL (internal pages, no utm)
+  -  19 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:442:1 › TC-18 V1: CTA -> goal, spinner, cart upgraded to Frost cover, redirect to discount checkout
+  -  20 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:468:3 › TC-19 Mobile control: exit-like mouseout never triggers; Cohort 1 unchanged
+  -  21 [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:468:3 › TC-19 Mobile variation: exit-like mouseout never triggers; Cohort 1 unchanged
+
+
+  1) [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:158:1 › TC-01 V1: eligible mattress, exit through top after add-age -> modal + Modal Fires goal 
+
+    Error: cre295_cart_added_ts stamped on Add to Cart
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      168 |   const cart = await cartSummary(page);
+      169 |   record(tp, 'TC-01', { ...s, stamped: add.stamped, cart, modal: m, file });
+    > 170 |   expect(add.stamped, 'cre295_cart_added_ts stamped on Add to Cart').toBeTruthy();
+          |                                                                      ^
+      171 |   expect(s.modal295, 'modal visible after exit intent').toBeTruthy();
+      172 |   expect(s.cookies.join(' '), 'cohort 2 activation').toContain('cre295_active_cohort=2');
+      173 |   expect(s.goals.filter((g) => g.includes('100335258')).length, 'Modal Fires goal pushed once').toBe(1);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:170:70
+
+    Error Context: test-results\win295-exit-intent-offer-T-13771-ge---modal-Modal-Fires-goal-Safari-Desktop\error-context.md
+
+  2) [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:176:1 › TC-02 V1: exit before add-age does nothing; later exit fires once 
+
+    Error: modal on exit after add-age
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      188 |   record(tp, 'TC-02', { earlyAt, early, late, again });
+      189 |   expect(early.modal295, `no modal on exit at ${earlyAt}s`).toBeFalsy();
+    > 190 |   expect(late.modal295, 'modal on exit after add-age').toBeTruthy();
+          |                                                        ^
+      191 |   expect(again.modal295Count, 'single modal element').toBe(1);
+      192 |   expect(again.goals.filter((g) => g.includes('100335258')).length).toBe(1);
+      193 | });
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:190:56
+
+    Error Context: test-results\win295-exit-intent-offer-T-50968-thing-later-exit-fires-once-Safari-Desktop\error-context.md
+
+  3) [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:207:1 › TC-04 V1: dismiss (X) then exit again / reload + exit -> never re-shown in session 
+
+    Error: page.evaluate: TypeError: null is not an object (evaluating 'document.querySelector('.cre-t-295-modal-close').click')
+
+      212 |   await exitTop(page);
+      213 |   const shown = (await state(page)).modal295;
+    > 214 |   await page.evaluate(() => document.querySelector('.cre-t-295-modal-close').click());
+          |              ^
+      215 |   await page.waitForTimeout(800);
+      216 |   const afterClose = await state(page);
+      217 |   await exitTop(page);
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:214:14
+
+    Error Context: test-results\win295-exit-intent-offer-T-eaf14---never-re-shown-in-session-Safari-Desktop\error-context.md
+
+  4) [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:245:1 › TC-06 V1: once per SESSION (client 2026-12-11) — new session after 1h idle may show it again 
+
+    TimeoutError: page.waitForFunction: Timeout 90000ms exceeded.
+
+      53 | async function go(page, url, tp) {
+      54 |   await page.goto(url, { waitUntil: isWebKit(tp) ? 'commit' : 'domcontentloaded', timeout: 120000 });
+    > 55 |   await page.waitForFunction(() => document.body && document.body.children.length > 3, null, { timeout: 90000 });
+         |              ^
+      56 |   // CRE295 helpers are installed by the deployment; wait for them so timings are comparable across engines.
+      57 |   await page.waitForFunction(() => !!window.CRE295_helpers, null, { timeout: 60000 }).catch(() => {});
+      58 | }
+        at go (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:55:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:247:3
+
+    Error Context: test-results\win295-exit-intent-offer-T-2684b-r-1h-idle-may-show-it-again-Safari-Desktop\error-context.md
+
+  5) [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:268:1 › TC-07 V1: mattress left in cart from a previous session, no add this session -> no modal 
+
+    TimeoutError: page.waitForFunction: Timeout 90000ms exceeded.
+
+      53 | async function go(page, url, tp) {
+      54 |   await page.goto(url, { waitUntil: isWebKit(tp) ? 'commit' : 'domcontentloaded', timeout: 120000 });
+    > 55 |   await page.waitForFunction(() => document.body && document.body.children.length > 3, null, { timeout: 90000 });
+         |              ^
+      56 |   // CRE295 helpers are installed by the deployment; wait for them so timings are comparable across engines.
+      57 |   await page.waitForFunction(() => !!window.CRE295_helpers, null, { timeout: 60000 }).catch(() => {});
+      58 | }
+        at go (D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:55:14)
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:270:3
+
+    Error Context: test-results\win295-exit-intent-offer-T-48f9e-add-this-session---no-modal-Safari-Desktop\error-context.md
+
+  6) [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:287:1 › TC-08 V1: checkout clicked this session -> no exit-intent modal 
+
+    Error: worker process exited unexpectedly (code=3221225794, signal=null)
+
+  6 failed
+    [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:158:1 › TC-01 V1: eligible mattress, exit through top after add-age -> modal + Modal Fires goal 
+    [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:176:1 › TC-02 V1: exit before add-age does nothing; later exit fires once 
+    [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:207:1 › TC-04 V1: dismiss (X) then exit again / reload + exit -> never re-shown in session 
+    [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:245:1 › TC-06 V1: once per SESSION (client 2026-12-11) — new session after 1h idle may show it again 
+    [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:268:1 › TC-07 V1: mattress left in cart from a previous session, no add this session -> no modal 
+    [Safari Desktop] › testing\win295-exit-intent-offer.spec.js:287:1 › TC-08 V1: checkout clicked this session -> no exit-intent modal 
+  13 did not run
+  2 passed (8.7m)

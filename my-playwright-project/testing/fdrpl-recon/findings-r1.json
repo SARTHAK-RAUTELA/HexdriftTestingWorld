@@ -1,0 +1,48 @@
+{
+  "meta": "QA date 2026-12-16 · Optimizely exp <code>5540199902478336</code> “[QA] FD Remove Pro List” · V1 <code>6103149855899648</code> · Original <code>4726686791499776</code><br>Preview <code>?TT_QA=fd_remove</code> · Control = same URL without the param · Page condition: <code>/k/*/near-me</code> OR regex <code>/[a-z]{2}/[a-z-]+/[a-z-]+/?\\S*</code><br>Pages: NP house-cleaning, NP home-organizers, LP Alpharetta resume writers, LP Denver house cleaning · Local <code>vB.js</code>/<code>vB.css</code> = deployed change set (incl. 80px hero-margin rule).",
+  "verdict": "<b style=\"color:#c62828\">NOT READY</b> — the Pro List itself is removed cleanly (heading, filters, sort, Get 4 quotes banner, cards, long list, pull quote; no flash; hero CTA → same Instant Results URL; no overflow/JS errors). Blocking: V1 also hides the page <b>H1, breadcrumbs and intro</b>; the 80px margin <b>distorts the photo hero on LP templates</b>; spacing under the hero is ~10px below 1280px; targeting also matches /service/ pages.",
+  "items": [
+    {"sev": "High", "id": "BUG-01", "title": "V1 hides the page H1, breadcrumbs and intro copy (not part of the Pro List)",
+     "body": "<code>.flex-column [class*='ir-header_mainHeader']</code> hides breadcrumbs, the page’s only H1 (e.g. “House cleaners near you”) and the service description. Confirmed scope: pro cards, filters, long list, pull quote, Get 4 quotes; ticket: “No other module changes content or order”. Fails on every page/browser. SEO risk the ticket already flags.",
+     "fix": "Remove the <code>ir-header_mainHeader</code> rule; keep the <code>+ div</code> (Top pros heading/sort), filters and front-door list rules. If the client wants H1/breadcrumbs gone, confirm in writing with SEO.",
+     "shots": [["fdrpl-screenshots/chrome-desktop-lp-alpharetta-resume-control-fold.png", "Control — breadcrumbs + H1"], ["fdrpl-screenshots/chrome-desktop-lp-alpharetta-resume-v1-fold.png", "V1 — H1/breadcrumbs gone"]]},
+    {"sev": "High", "id": "BUG-02", "title": "80px hero margin distorts the photo hero on LP templates",
+     "body": "On /ga/alpharetta/resume-writers-and-editors the margin on <code>hero-header_heroHeaderHeight</code> moves the hero up 40px under the nav (top 20 vs 60, same 500px height): visible photo is 40px shorter, a 40px grey band appears below it, and the next text is still ~10px under the band.",
+     "fix": "Don’t margin the hero; add top spacing to the module/container after the hero instead.",
+     "shots": [["fdrpl-screenshots/chrome-desktop-lp-alpharetta-resume-control-fold.png", "Control hero"], ["fdrpl-screenshots/chrome-desktop-lp-alpharetta-resume-v1-fold.png", "V1 hero — shorter + grey band"]]},
+    {"sev": "Medium", "id": "BUG-03", "title": "Below 1280px the next module sits ~10px under the hero",
+     "body": "At 320–1279px “Check out some related services” starts ~10px below the grey hero. The 80px rule doesn’t land on the stacked hero at 768–1279 and there is no mWeb rule. Control has ~40px + breadcrumb/H1 there.",
+     "fix": "Top spacing on the following module for all widths (~32px mWeb, 40–48px tablet/desktop).",
+     "shots": [["fdrpl-screenshots/chrome-desktop-sweep-1024.png", "1024px"], ["fdrpl-screenshots/chrome-desktop-sweep-375.png", "375px"]]},
+    {"sev": "Medium", "id": "BUG-04", "title": "Targeting also matches pro service pages",
+     "body": "The LP regex matches <code>/nv/las-vegas/house-cleaning/red-rock-cleaning-las-vegas/service/466810673123229701</code>; the variation runs there (body class added). Nothing visible breaks, but these visitors are bucketed into an NP/LP test.",
+     "fix": "Add NOT substring <code>/service</code> (like TT-166/TT-175) or anchor the regex to exactly 3 segments."},
+    {"sev": "Low", "id": "L-01", "title": "Generic/positional selectors, missing !important",
+     "body": "<code>.flex-column</code> is a utility class and <code>[class*='ir-header_mainHeader'] + div</code> targets an unnamed div by position; 2nd block lacks <code>!important</code>."},
+    {"sev": "Question", "id": "Q-01", "title": "Concurrent NP/LP experiments",
+     "body": "Project has TT-153/157/158/161/164/166 and <b>TT-175 “Breadcrumbs above Hero”</b> on near-me — TT-175 moves the breadcrumbs this test hides. Confirm exclusion at launch."}
+  ],
+  "review": [
+    ["1", "Variation class on body", "✅ <code>FD-Remove-Pro-List</code>, all CSS scoped"],
+    ["2", "Check before injecting", "N/A — nothing injected"],
+    ["3", "Intervals cleared under setTimeout", "✅ success + 15s cap"],
+    ["4", "Listeners/observers via live() + window flag", "N/A"],
+    ["5", "Fallback for hidden elements", "✅ CSS keyed to body class → JS failure = control. ⚠️ 2nd block no !important"],
+    ["6", "Debounce", "N/A"],
+    ["7", "Disconnect observers", "N/A"],
+    ["8", "Remove unnecessary code", "⚠️ <code>waitForElement('body')</code> unneeded; redundant querySelector + querySelectorAll check"],
+    ["9", "Session cache for fetches", "N/A"],
+    ["10", "Clear loops", "N/A"],
+    ["11", "No dynamic selectors", "⚠️ CSS-module prefix matches OK; <code>.flex-column</code> / <code>+ div</code> fragile; <code>ir-header_mainHeader</code> over-scoped"]
+  ],
+  "coverage": [
+    ["Pro List section removed (dWeb + mWeb)", "<span class=pass>PASS</span>"],
+    ["Modules below move up, nothing added", "<span class=pass>PASS</span>"],
+    ["No other module changes", "<span class=fail>FAIL</span> BUG-01"],
+    ["Hero search + placement unchanged", "<span class=fail>FAIL</span> photo-hero LP (BUG-02)"],
+    ["Hero CTA destination same", "<span class=pass>PASS</span> /instant-results/ … ir_referrer=FRONT_DOOR_SEARCH; IR page unaffected"],
+    ["No empty gaps / broken anchors", "<span class=pass>PASS</span>; spacing tight <1280px (BUG-03)"],
+    ["No Pro List flash", "<span class=pass>PASS</span>"],
+    ["Targeting NP + LP only", "<span class=fail>FAIL</span> BUG-04"]
+  ]
+}

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRO AI Web QA</title>
+<meta name="claude:search" content="A QA report on the web version of the CRO AI app, checked screen by screen against the app's own User guide. It lists bugs by severity with screenshots, copyable bug tickets with user stories and steps, a request timeline for page load, a pass or fail table per screen, and suggested improvements. Reads like an engineering test report or bug datasheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an engineering test report, dense and exact
+   IDEA a lab datasheet: cobalt title strip, numbered findings, evidence plates
+   PICTURE tally of findings by severity + the measured load timeline
+   COLOUR white / night #0a0d18, cobalt #1240e0, red for High, amber Medium, grey Low
+   TYPE Space Grotesk 600 headings + Inter text
+   LAYOUT strip with finding and figures; tally beside timeline; findings as rows of text beside screenshot; stack under 760px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e9ecf5);--mute:light-dark(#545b6b,#9aa3b8);--line:light-dark(#dde2ee,#232a3d);--zone:light-dark(#eef2ff,#121831);--co:#1240e0;--coi:light-dark(#1240e0,#7d9bff);--hi:light-dark(#c8102e,#ff6b7d);--md:light-dark(#b25e00,#ffb547);--lo:light-dark(#5b6476,#a4adc2);--ok:light-dark(#137a3a,#5fd98a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.4vw,48px)}
+h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:14px}
+h3{font-size:20px}
+p{margin:0 0 10px;max-width:72ch}
+a{color:var(--coi)}
+code{font:14px/1.4 ui-monospace,Consolas,monospace;background:var(--zone);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--co);color:#fff}
+.strip p{color:#dfe6ff}
+.strip .meta{font-size:14px;color:#c9d4ff;margin-top:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:26px}
+.fg{border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:12px 14px}
+.fg b{display:block;font:600 clamp(28px,3.4vw,40px)/1 "Space Grotesk",sans-serif}
+.fg span{font-size:14px;color:#dfe6ff}
+nav.scroll{display:flex;gap:6px 18px;flex-wrap:nowrap;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);font-size:15px}
+nav.scroll a{flex:none;text-decoration:none;color:var(--ink);padding:6px 0}
+nav.scroll a:hover{color:var(--coi)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px}
+.panel{background:var(--zone);border-radius:10px;padding:18px 20px}
+.tally .row{display:grid;grid-template-columns:5.5em minmax(0,1fr) 2.2em;align-items:center;gap:10px;margin:10px 0;font-size:15px}
+.bar{height:22px;border-radius:4px}
+.tally .n{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.verdict{font-size:17px;margin-top:16px}
+.wf .row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px;margin:4px 0}
+.wf .lane{position:relative;height:16px;background:color-mix(in srgb,var(--line) 45%,transparent);border-radius:3px}
+.wf .seg{position:absolute;top:0;bottom:0;background:var(--coi);border-radius:3px}
+.wf .seg.end{background:var(--hi)}
+.wf .lab{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-left:calc(min(15em,40%) + 10px)}
+.find{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:26px;padding:26px 0;border-top:1px solid var(--line)}
+.find:first-of-type{border-top:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;margin-right:6px;vertical-align:2px;white-space:nowrap}
+.High{background:color-mix(in srgb,var(--hi) 16%,transparent);color:var(--hi)}
+.Medium{background:color-mix(in srgb,var(--md) 18%,transparent);color:var(--md)}
+.Low{background:color-mix(in srgb,var(--lo) 18%,transparent);color:var(--lo)}
+.find h3{margin:8px 0 10px}
+.find dl{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 12px;font-size:15px}
+.find dt{color:var(--mute)}
+.find dd{margin:0}
+.find ul{margin:0;padding-left:18px}
+figure{margin:0}
+figure img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+figure+figure{margin-top:14px}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.msg{border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--zone);font-size:15px}
+.msg .err{color:var(--hi);margin:10px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+.res{font-weight:600;white-space:nowrap}
+.Pass{color:var(--ok)}.Partial{color:var(--md)}.Fail{color:var(--hi)}.Unchecked{color:var(--lo)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:20px}
+.cols ol,.cols ul{margin:0;padding-left:20px}
+.cols li{margin-bottom:8px}
+footer{font-size:14px;color:var(--mute)}
+.tk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,30em),1fr));gap:16px}
+.tc{border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:15px}
+.tc h3{font-size:18px;margin:8px 0 10px}
+.tc dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px 10px}
+.tc dt{color:var(--mute)}
+.tc dd{margin:0}
+.Critical{background:var(--hi);color:#fff}
+.tc button{margin-top:12px;font:inherit;font-size:14px;min-height:36px;padding:6px 14px;border-radius:6px;border:1px solid var(--line);background:var(--zone);color:var(--ink);cursor:pointer}
+.tc button:focus-visible{outline:2px solid var(--coi);outline-offset:2px}
+@media(max-width:760px){.two,.find{grid-template-columns:minmax(0,1fr)}.find dl{grid-template-columns:minmax(0,1fr)}.find dt{margin-top:6px}.wf .row{grid-template-columns:minmax(0,9em) minmax(0,1fr)}.axis{margin-left:calc(9em + 10px)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);flex:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band strip">
+ <div class="wrap">
+  <h1>CRO AI web version mostly follows its guide, but one button breaks sign-in and the numbers disagree between screens</h1>
+  <p style="margin-top:14px">Round 1 QA of <code style="background:rgba(255,255,255,.15);color:#fff">cro-ai-bm.web.app</code>, checked screen by screen against the in-app User guide page "Desktop app and web version". Desktop-only actions correctly show "Open in desktop app". The problems are one broken link, false error messages, issue counts that don't match, and slow loading.</p>
+  <div class="figs" id="figs"></div>
+  <p class="meta">9 Dec 2026 · Chrome desktop, 1536 px wide · signed in as a workspace owner and super-user · websites GrowthHit and Brillmark · read-only: nothing was created, edited or deleted</p>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#summary">Summary</a><a href="#findings">Bugs</a><a href="#tickets">Bug tickets</a><a href="#speed">Speed</a><a href="#screens">Screen by screen</a><a href="#improve">Improvements</a><a href="#scope">Not covered</a>
+</nav>
+
+<section class="band" id="summary">
+ <div class="wrap two">
+  <div class="panel tally">
+   <h2>Findings by severity</h2>
+   <div id="tally"></div>
+   <p class="verdict"><b>Verdict: not ready to share widely.</b> Fix B1–B3 first: each one shows a false or blocking error, or can show data under the wrong website name.</p>
+  </div>
+  <div class="panel">
+   <h2>Cold load takes about 9 seconds of back-to-back requests</h2>
+   <p style="font-size:15px;color:var(--mute)">After the app's code loads, each request waits for the one before it. Measured on a reload of Today, time counted from the first request.</p>
+   <div class="wf" id="wf"></div>
+   <div class="axis"><span>0 s</span><span>3 s</span><span>6 s</span><span>9.2 s</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="findings" style="padding-top:0">
+ <div class="wrap">
+  <h2>Bugs, most serious first</h2>
+  <div id="list"></div>
+ </div>
+</section>
+
+<section class="band" id="tickets" style="padding-top:0">
+ <div class="wrap">
+  <h2>Bug tickets</h2>
+  <p style="color:var(--mute)">One ticket per bug, ready to copy into your tracker. Acceptance criteria are the same for every ticket: the issue is fixed, the expected behavior works, and nothing else is affected.</p>
+  <div class="tk" id="tk"></div>
+ </div>
+</section>
+
+<section class="band" id="speed" style="background:var(--zone)">
+ <div class="wrap">
+  <h2>Speed is the biggest thing to improve</h2>
+  <div class="cols">
+   <div><h3>What was measured</h3><ul id="perf"></ul></div>
+   <div><h3>What to change</h3><ol>
+    <li>Run the requests that don't depend on each other at the same time: workspaces, plan, role table, team usage, notifications and the sync manifest.</li>
+    <li>Cache the workspace, role and manifest answers between screens. The guide promises 30 seconds; I saw a full reload on every screen.</li>
+    <li>Draw the screen first and fill in the numbers, instead of a blank "Loading…" line.</li>
+    <li>Show Issues 20 cards at a time, and load screenshots only as they scroll into view. 54 cards with images froze the tab.</li>
+    <li>Show placeholders, not 0, while the Super-user console loads.</li>
+   </ol></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="screens">
+ <div class="wrap">
+  <h2>Screen by screen against the guide</h2>
+  <p style="color:var(--mute)">Expected behaviour comes from the guide page "Desktop app and web version" (Help → Reference).</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Screen</th><th>Result</th><th>What I saw</th></tr></thead><tbody id="tbl"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="improve" style="background:var(--zone)">
+ <div class="wrap cols">
+  <div><h2>Improvements</h2><ul>
+   <li>Every audit scores 100/100 even when it lists 5–13 gaps. Either fix the scoring or hide the score until it means something.</li>
+   <li>Show one issue count everywhere, worked out the same way: Today, the Audits list, the audit's header and the Issues page.</li>
+   <li>Issues has two "Open in desktop app" buttons at the top. Name them by what they do, such as "Add an idea in desktop app".</li>
+   <li>Long audit titles are cut off ("Pricing for A/B Test Developm…"). Wrap them to two lines.</li>
+   <li>The Settings change log has entries like "neha@… changed access: neha@…: admin", which read like people promoting themselves. If these are invite acceptances, write "joined as Admin".</li>
+   <li>Put Learnings and Reports in the sidebar. Today you only reach them from a link in Knowledge.</li>
+   <li>Clear the previous user's browser settings on sign-out. A settings entry for another user ID is still stored in this browser.</li>
+  </ul></div>
+  <div><h2>What works well</h2><ul>
+   <li>Every desktop-only spot I checked shows a grey line and "Open in desktop app" instead of a dead button.</li>
+   <li>The Issues "Mark as" menu leaves out Check again, as the guide says.</li>
+   <li>GA4 with no saved numbers shows a plain sentence, not an error.</li>
+   <li>Prompts, Goals, Knowledge, Funnels and Reports match the guide.</li>
+   <li>Settings → Roles has no "Try as this role", as the guide says.</li>
+   <li>No console errors while browsing normally.</li>
+  </ul></div>
+ </div>
+</section>
+
+<section class="band" id="scope">
+ <div class="wrap">
+  <h2>Not covered in this round</h2>
+  <div class="cols">
+   <ul>
+    <li>Phone and tablet widths: the browser window couldn't be resized during the session.</li>
+    <li>Safari, Firefox and Edge.</li>
+    <li>Viewer and Reviewer roles, including the guide's browser-console write test.</li>
+   </ul>
+   <ul>
+    <li>The "Open in desktop app" handoff and the <code>cro-ai://</code> link checks: there's no desktop app on this machine.</li>
+    <li>Anything that writes: experiments, ideas, goals, CSV uploads, Sync-to-desktop round trips.</li>
+    <li>The guide's Full QA checklist (about 150,000 characters); this round used the web-version page only.</li>
+   </ul>
+  </div>
+  <footer style="margin-top:26px">Screenshots were taken during the session; some show the signed-in owner's email because they're from the app's own sidebar. B1 and B2 have no screenshot: B1 froze the tab when I went back to capture it, and B2 cleared after a reload.</footer>
+ </div>
+</section>
+
+<script>
+{
+const F=[
+{id:"B1",sev:"High",t:"“Connect with Google” sends you to a broken address that shows a false sign-in error",
+ where:"Data Sources → Google Analytics 4 card → Connect with Google",
+ exp:"The guide says the button opens the source's page inside the app (#/data-sources/ga4), which shows what the desktop saved and an Open in desktop app button.",
+ got:["The browser goes to /data-sources/ga4#/, a real path instead of an in-app route.","The app then loads cloud-config.json with a relative path, so it requests /data-sources/cloud-config.json and gets a 404.","It shows “Sign-in is not set up on this computer yet… CRO-ACCESS-NOT-CONFIGURED”, which tells the user to contact the owner for a problem that isn't theirs.","On a second try the tab froze: the page took 52 s to finish loading and couldn't be screenshotted."],
+ fix:"Route the button to #/data-sources/ga4. Load the settings file as /cloud-config.json so any deep link still works. Check Add API token and Add API details too; they probably use the same code.",
+ msg:true},
+{id:"B2",sev:"High",t:"The website name in the header can be wrong",
+ where:"Sidebar Website menu, in the middle of a session",
+ exp:"The header and the Website menu name the website whose data is on screen.",
+ got:["Experiments went from 1 (GrowthHit) to 5 (Brillmark pages), and Agents showed “Choose agents for Brillmark”.","The header and Website menu still said GrowthHit, marked “Open”.","The saved choice in the browser (cro-web:<workspace>:project) was already brillmark; the header only caught up after a reload.","I never chose Brillmark. A second tab, or another tab open on the same account, may have switched it."],
+ fix:"Listen for changes to the saved website choice (the browser's storage event) and update the header, or keep the website choice per tab. Someone could otherwise edit the wrong client's experiments."},
+{id:"B3",sev:"High",t:"False “manifest damaged” error and a server warning that won't go away",
+ where:"Data Sources, after coming back from the B1 page",
+ exp:"An error appears only when something really failed, and clears once the data loads.",
+ got:["Data Sources said “The cloud copy of sync/manifest.json is damaged. Press Sync to cloud…”.","The sidebar showed “Could not reach the server” the whole time.","Pressing Try again sent 5 requests to the cloud; all came back 200 OK, but the message stayed.","Today and Experiments loaded from the same files at the same moment."],
+ fix:"Only call the manifest damaged when it really fails to parse, and say which part failed. Clear the server warning after the next successful request. Telling users to re-sync a healthy file risks the known-gap problem where an old computer sends deleted files back.",
+ img:[["10-damaged.jpg","Data Sources: “damaged” message and server warning while other screens load"]]},
+{id:"B4",sev:"Medium",t:"Issue counts disagree between screens",
+ where:"Today, Audits list, open audit, Issues",
+ exp:"The same page shows the same number of issues on every screen.",
+ got:["Brillmark /pricing/: the Audits list says “0 issues”; the audit says “5 issues” and “Review issues (5)”.","Brillmark: Today says 47 issues found; the Issues page says “Issues shown: 54” with all filters off.","GrowthHit home page: Audits list 0, audit header 13, Today and Issues 7.","Every audit scores 100 of 100, and one lists “Score: 100 of 100” twice under Observations."],
+ fix:"Work out the count in one shared function and use it on all four screens. Write a test with one audit that checks every screen shows the same count.",
+ img:[["03-audits-list.jpg","Audits list: every audit scores 100 with 0 issues"],["04-audit-detail.jpg","The same /pricing/ audit opened: 5 issues"],["08-today.jpg","Today: 47 issues found (the Issues page shows 54)"]]},
+{id:"B5",sev:"Medium",t:"“Get test ideas with Claude” buttons work on the web, though the guide says desktop only",
+ where:"Audits → GrowthHit home page audit → each issue",
+ exp:"The guide lists “Claude's test idea buttons” as desktop-only, replaced by Open in desktop app.",
+ got:["Six “Get test ideas with Claude” buttons are clickable; clicking one opens the Ask Claude side panel.","Each sits right under “No test idea: this page already has 7 test ideas, the most a page can hold.”","The tab froze for about 5 s after the click."],
+ fix:"Hide the button when the page already has 7 test ideas. On the web, replace it with the usual grey line and Open in desktop app."},
+{id:"B6",sev:"Medium",t:"The theme setting is ignored",
+ where:"Settings → Appearance → Theme",
+ exp:"Light makes the app light.",
+ got:["Light is selected (the page records the light theme), but the background is dark: rgb(27, 28, 30).","The stylesheet switches to dark whenever the computer is in dark mode, whatever the setting says."],
+ fix:"Base the dark colours on the saved setting, and use the computer's dark mode only when the setting is System.",
+ img:[["07-theme.jpg","Light selected, dark app"]]},
+{id:"B7",sev:"Medium",t:"Data Sources contradicts the data on other screens",
+ where:"Data Sources, Clarity Dashboard, Today",
+ exp:"Data Sources reflects what the desktop saved, or says plainly that it can't see it on the web.",
+ got:["Clarity Dashboard shows 44 sessions “fetched 4 days ago”, while Data Sources says Clarity “Needs connection · Last sync Never”.","Today's Data sources tile shows “–” and says connections are kept on your computer, yet Data Sources shows the website as Connected.","The guide expects Open in desktop app on the GA4, Clarity and Convert cards; the web shows Connect with Google, Add API token and Add API details (B1)."],
+ fix:"Fill in Last sync from the saved Clarity and GA4 data. Use the same wording on Today and Data Sources.",
+ img:[["06-clarity.jpg","Clarity: saved numbers, fetched 4 days ago"],["09-data-sources.jpg","Data Sources: Clarity “Last sync Never”"]]},
+{id:"B8",sev:"Low",t:"Places where the app and the guide disagree",
+ where:"Settings, Today, Clarity, Reports",
+ exp:"The guide says that a page that doesn't match the app is a bug in one or the other.",
+ got:["Workspace theme: the guide says it works on the web; the web says “change it in the desktop app for now”, with no button.","GrowthHit Today says “No agents are set up yet”; Agents lists 7.","Clarity with no saved data is subtitled “Live from Microsoft Clarity”.","Reports is labelled “Analytics” on its page but filed under “Optimize” in the guide."],
+ fix:"Fix either the app or the guide for each one, then re-check that guide page."},
+{id:"B9",sev:"Low",t:"Duplicate buttons, cut-off titles and other small UI issues",
+ where:"Issues, Audits, Super-user console",
+ exp:"Clear labels and stable loading states.",
+ got:["Issues has two identical “Open in desktop app” buttons, one in the header and one under the grey line.","Audit titles are cut off at about 30 characters.","The Super-user console shows 0 people, 0 workspaces and 0 waiting while it loads.","GA4 Dashboard once didn't appear for 7 s and the previous screen stayed up; it worked on retry."],
+ fix:"Give the buttons distinct labels, wrap the titles, and show placeholders while loading.",
+ img:[["05-issues.jpg","Issues: two identical Open in desktop app buttons"]]},
+{id:"B10",sev:"Medium",t:"“Run an audit” is the main button on Today, but audits can't run on the web",
+ where:"Today → top-right buttons (reported by Sarthak)",
+ exp:"The guide says starting an audit is desktop only (“Start an audit in the desktop app.”). Desktop-only actions on the web are hidden, disabled, or shown as “Open in desktop app”.",
+ got:["“Run an audit” is the highlighted main button on Today, so it looks like the main thing to do on the web.","Audits can't be started on the web: the Audits page only offers “Open in desktop app”.","Every other desktop-only action on the web shows a grey line with “Open in desktop app” instead."],
+ fix:"On the web, hide the button or change it to “Run an audit in desktop app” using the same Open in desktop app pattern. Make “New experiment”, which works on the web, the main button.",
+ img:[["11-run-audit.png","Today on the web: “Run an audit” highlighted (screenshot by Sarthak)"]]},
+{id:"B11",sev:"Medium",t:"No loading indicator when switching between websites",
+ where:"Sidebar Website menu → pick another website (reported by Sarthak)",
+ exp:"As soon as a website is picked, the right-hand content area shows a loader or skeleton until that website's data has loaded, then shows its experiments and CRO data.",
+ got:["Nothing on screen shows that the switch is happening; the previous website's content stays up while the new data loads.","With screens taking 5–11 s to load (see Speed), users may think the app is stuck or the click didn't register.","This is linked to B2: while the old content is on screen, the name, the data and the user's expectations can disagree."],
+ fix:"On a website switch, clear the content area right away and show a skeleton for the current screen. Keep it until every request for the new website has finished, then render. Ignore late answers for the previous website so they can't overwrite the new one.",
+ img:[["12-website-switch.png","Website menu open on Today: picking another website gives no loading feedback (screenshot by Sarthak)"]]}
+];
+const P=[["Today rendered at 28.1 s after a reload; the page load event alone finished at 18.7 s.","02-today-loading.jpg"],
+["Today still showed “Loading Today…” 10 s after opening it.",""],
+["Each screen shows “Loading …” for 5–11 s, including a repeat visit to Data Sources within a minute.",""],
+["Issues (54 cards with screenshots) blocked the tab for over 5 s three times; the browser tool couldn't take a screenshot.",""],
+["Sign-in check alone showed for 6 s on a fresh load.","01-signin-check.jpg"]];
+const W=[["cloud-config.json",0,790],["accounts:lookup",843,1213],["workspacesMine",1219,2102],["platformMyPlan",1219,2407],["platformMyRoleTable",1220,2257],["runQuery ×2",1217,2927],["teams document",2944,3290],["platformEnsureUser",3376,4344],["teamUsage",3394,4335],["platformListNotifications",3395,4403],["sync/manifest.json",3477,4685],["sync/manifest-0001.json",4691,5309],["documents:batchGet",5322,7397],["runQuery",7440,7786],["onboarding.json",7449,9114],["Today drawn",9200,9223]];
+const T=[["Sign-in","Pass","Google sign-in in a popup; the sidebar reads “Claude runs in the desktop app”."],
+["Today","Partial","Quick asks replaced correctly. “Run an audit” shown though audits are desktop only (B10). Counts disagree with Issues (B4); agents and data sources lines are wrong (B7, B8)."],
+["GA4 Dashboard","Pass","With no saved numbers, a plain sentence. No Refresh and no Ask Claude. Didn't appear once (B9)."],
+["Clarity Dashboard","Partial","Saved numbers with their age. Empty state says “Live” (B8)."],
+["Funnels","Pass","“Claude finds your funnel… in the desktop app” and Open in desktop app."],
+["Audits","Partial","Start form replaced; no Retry or Re-run. Test idea buttons live (B5); counts (B4)."],
+["Issues","Partial","No Check again in Mark as. Duplicate buttons (B9); slow with 54 cards."],
+["Experiments","Pass","List, search and status filter. I didn't find the board view the guide mentions."],
+["Learnings","Pass","Loads; only reachable from a link in Knowledge."],
+["Reports","Pass","Reports listed, with “Claude makes page reports and PDFs in the desktop app”."],
+["Data Sources","Fail","Connect with Google breaks the app (B1); false damaged message (B3); Last sync wrong (B7)."],
+["Knowledge","Pass","Explorer and business profile; Answer Claude's questions shown."],
+["Agents","Pass","7 agents; Skills and Tools tabs. I didn't open the Playground."],
+["Prompts & Instructions","Pass","Whole screen replaced by the desktop line, as the guide says."],
+["Goals","Pass","Conversions and guardrails listed."],
+["Settings","Partial","Local agent and Data cards replaced correctly. Theme ignored (B6); Workspace theme mismatch (B8)."],
+["Ask Claude panel","Pass","“Claude answers in the desktop app.” No box to type in."],
+["Website menu","Pass","“Adding a website happens in the desktop app.” Header can show the wrong website (B2); no loader on a switch (B11)."],
+["Super-user console","Pass","Loads after about 10 s; shows zeros first (B9)."]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cnt=s=>F.filter(f=>f.sev===s).length;
+document.getElementById('figs').innerHTML=[[cnt("High"),"High bugs"],[cnt("Medium"),"Medium bugs"],[cnt("Low"),"Low bugs"],[T.filter(r=>r[1]==="Pass").length+" / "+T.length,"screens pass"],["9.2 s","request chain on load"]].map(([n,l])=>`<div class="fg"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('');
+const mx=Math.max(cnt("High"),cnt("Medium"),cnt("Low"));
+document.getElementById('tally').innerHTML=["High","Medium","Low"].map(s=>`<div class="row"><span>${s}</span><div class="bar" style="width:${cnt(s)/mx*100}%;background:var(--${s==="High"?"hi":s==="Medium"?"md":"lo"})"></div><span class="n">${cnt(s)}</span></div>`).join('')+'<p style="font-size:15px;margin-top:14px">IDs: '+F.map(f=>`<a href="#${f.id}">${f.id}</a>`).join(' · ')+'</p>';
+const tot=9223;
+document.getElementById('wf').innerHTML=W.map(([n,a,b])=>`<div class="row"><span class="lab">${esc(n)}</span><div class="lane"><div class="seg${n==="Today drawn"?" end":""}" style="left:${a/tot*100}%;width:${Math.max((b-a)/tot*100,0.8)}%"></div></div></div>`).join('');
+document.getElementById('list').innerHTML=F.map(f=>`<article class="find" id="${f.id}">
+ <div><span class="tag ${f.sev}">${f.sev}</span><b>${f.id}</b><h3>${esc(f.t)}</h3>
+ <dl><dt>Where</dt><dd>${esc(f.where)}</dd><dt>Expected</dt><dd>${esc(f.exp)}</dd><dt>Actual</dt><dd><ul>${f.got.map(g=>`<li>${esc(g)}</li>`).join('')}</ul></dd><dt>Fix</dt><dd>${esc(f.fix)}</dd></dl></div>
+ <div>${f.msg?`<div class="msg"><b>Screen shown after Connect with Google</b> (text copied from the page)<p style="margin-top:10px">Welcome to CRO AI</p><p class="err">Sign-in is not set up on this computer yet: The sign-in settings are missing. Ask whoever set up CRO AI for you to add them.</p><p>Send this code to your team owner if you need help: <code>CRO-ACCESS-NOT-CONFIGURED</code></p><p style="color:var(--mute);margin:0">Address: /data-sources/ga4#/ · request /data-sources/cloud-config.json → 404</p></div>`:''}${(f.img||[]).map(([s,c])=>`<figure><img src="img/${s}" alt="${esc(c)}" loading="lazy" width="1536" height="695"><figcaption>${esc(c)}</figcaption></figure>`).join('')}${!f.msg&&!f.img?'<div class="msg" style="color:var(--mute)">No screenshot: the state cleared after a reload. Evidence is described on the left.</div>':''}</div>
+</article>`).join('');
+document.getElementById('perf').innerHTML=P.map(([t,s])=>`<li>${esc(t)}${s?`<figure style="margin:8px 0 4px"><img src="img/${s}" alt="${esc(t)}" loading="lazy" width="1536" height="695"></figure>`:''}</li>`).join('');
+const K=[
+["Critical","“Connect with Google” breaks the app and shows a false sign-in error","an owner","Connect with Google to open the GA4 source page","I can see what's connected","Goes to /data-sources/ga4#/; cloud-config.json 404s; shows “Sign-in is not set up… CRO-ACCESS-NOT-CONFIGURED”. The tab froze on a second try.","Opens #/data-sources/ga4 inside the app, with Open in desktop app.","Data Sources → GA4 card → Connect with Google","#B1 (error text, no screenshot)"],
+["High","The header shows the wrong website","a team member","the header to always name the website whose data I see","I don't edit the wrong client","Header said GrowthHit while Experiments and Agents showed Brillmark data, until reload.","Header and data always match; the header updates when the website changes, including from another tab.","Open GrowthHit → switch to Brillmark in a second tab → back in the first tab, open Experiments","#B2 (no screenshot)"],
+["High","False “manifest damaged” error on Data Sources","a user","errors only when something has really failed","I don't re-sync healthy data","“sync/manifest.json is damaged” stays after Try again; every request returns 200 and other screens load.","Data Sources loads, or shows the real error.","Data Sources → Connect with Google → back to #/data-sources → Try again","10-damaged.jpg"],
+["Medium","“Could not reach the server” warning never clears","a user","connection warnings to clear once the app is back online","I trust the status","The sidebar warning stays while Today and Experiments load normally.","The warning goes away after the next successful request.","Same as the manifest bug → open Today","10-damaged.jpg"],
+["High","Issue counts differ between screens","a CRO lead","one issue count everywhere","I can trust the numbers","Brillmark /pricing/: Audits list 0, audit 5. Brillmark: Today 47, Issues 54. GrowthHit home page: 0, 13 and 7.","The same count on Today, the Audits list, the audit header and Issues.","Compare Today → Audits → open an audit → Issues","03-audits-list.jpg, 04-audit-detail.jpg, 08-today.jpg"],
+["Medium","Every audit scores 100/100","a user","the audit score to reflect the problems found","I can rank pages","Every audit scores 100 even with 5–13 issues; “Score: 100 of 100” is listed twice.","The score goes down when issues are found, and shows only once.","Audits → open any audit","03-audits-list.jpg, 04-audit-detail.jpg"],
+["Medium","“Get test ideas with Claude” is clickable on the web","a web user","desktop-only actions to show Open in desktop app","I'm not misled","The button works on the web and opens Ask Claude, even under “page already has 7 test ideas”.","On the web, the grey line with Open in desktop app; hidden when a page has 7 ideas.","Audits → GrowthHit home page audit → any issue","#B5 (no screenshot)"],
+["Medium","The theme setting is ignored","a user","my theme choice applied","the app looks the way I set it","Light is selected but the app stays dark when the computer is in dark mode.","Light and Dark override the computer; only System follows it.","Computer in dark mode → Settings → Appearance → Light","07-theme.jpg"],
+["Medium","Data Sources says Clarity never synced, but Clarity has data","an owner","Data Sources to show the real sync status","I know what's connected","Clarity shows 44 sessions fetched 4 days ago; Data Sources says “Needs connection · Last sync Never”.","Last sync matches the saved data.","Brillmark → Clarity Dashboard → Data Sources","06-clarity.jpg, 09-data-sources.jpg"],
+["Low","Today's Data sources tile contradicts the Data Sources page","a user","the Today tiles to match the detail pages","the summary is reliable","Tile shows “–” and says connections are on your computer; Data Sources shows the website Connected.","The tile shows the same connected count as Data Sources.","Today → Data Sources","08-today.jpg, 09-data-sources.jpg"],
+["Low","Today says no agents exist when there are 7","a user","Today to reflect my real setup","I'm not told to redo it","GrowthHit Today: “No agents are set up yet”; Agents lists 7.","Today shows the agents.","GrowthHit → Today → Agents","#B8 (no screenshot)"],
+["Low","Workspace theme doesn't work on the web, though the guide says it does","an owner","the web to match the User guide","I know what's possible there","Says “change it in the desktop app for now”, with no button.","Works on the web as the guide says, or the guide is updated and an Open in desktop app button added.","Settings → Workspace","#B8 (no screenshot)"],
+["Low","Clarity's empty state says “Live from Microsoft Clarity”","a web user","accurate labels","I know the numbers are saved, not live","With no saved data the subtitle reads “Live from Microsoft Clarity”.","Wording about saved numbers, as when data exists.","GrowthHit → Clarity Dashboard","#B8 (no screenshot)"],
+["Low","Duplicate “Open in desktop app” buttons on Issues","a user","each button to say what it does","I click the right one","Two identical “Open in desktop app” buttons at the top.","Distinct labels, for example “Add an idea in desktop app”.","Open Issues","05-issues.jpg"],
+["Low","Super-user console shows zeros while loading","a super-user","loading states rather than fake numbers","I don't misread the data","Shows 0 people, 0 workspaces, 0 waiting for several seconds, then real numbers.","Placeholders until the data arrives.","Open #/super-user","#B9 (no screenshot)"],
+["Medium","“Run an audit” is shown on the web, where audits can't run","a web user","to see only actions I can use on the web","I'm not sent to a dead end","“Run an audit” is the highlighted main button on Today, though audits run only in the desktop app.","On the web, hide or disable the button, or show it as “Run an audit in desktop app” with the Open in desktop app pattern.","Open Today on the web → look at the top-right buttons","11-run-audit.png (#B10)"],
+["Medium","No loading indicator when switching between websites","a user switching websites","to see that the new website's data is loading","I don't think the app is stuck or my click was missed","Nothing shows that anything is happening; the old website's content stays on screen while the new data loads.","Show a loader or skeleton in the content area right away, keep it until the new website's data has loaded, then show its experiments and CRO data.","Open the Website menu → pick another website → watch the content area","12-website-switch.png (#B11)"]];
+const plain=(k,i)=>`Bug: ${k[1]}\nUser story: As ${k[2]}, I want ${k[3]}, so that ${k[4]}.\nCurrent: ${k[5]}\nExpected: ${k[6]}\nSteps: ${k[7]}\nPriority: ${k[0]}\nRef: ${k[8]}`;
+document.getElementById('tk').innerHTML=K.map((k,i)=>`<article class="tc"><span class="tag ${k[0]}">${k[0]}</span><b>#${i+1}</b><h3>${esc(k[1])}</h3><dl><dt>Story</dt><dd>As ${esc(k[2])}, I want ${esc(k[3])}, so that ${esc(k[4])}.</dd><dt>Current</dt><dd>${esc(k[5])}</dd><dt>Expected</dt><dd>${esc(k[6])}</dd><dt>Steps</dt><dd>${esc(k[7])}</dd><dt>Ref</dt><dd>${k[8].startsWith('#')?`<a href="${esc(k[8].split(' ')[0])}">${esc(k[8])}</a>`:esc(k[8])}</dd></dl><button type="button" data-i="${i}">Copy ticket</button></article>`).join('');
+document.getElementById('tk').addEventListener('click',async e=>{const b=e.target.closest('button[data-i]');if(!b)return;try{await navigator.clipboard.writeText(plain(K[+b.dataset.i]));b.textContent='Copied'}catch(x){b.textContent='Copy blocked: select the text'}setTimeout(()=>{b.textContent='Copy ticket'},1800)});
+document.getElementById('tbl').innerHTML=T.map(([s,r,n])=>`<tr><td><b>${esc(s)}</b></td><td class="res ${r}">${r}</td><td>${esc(n)}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

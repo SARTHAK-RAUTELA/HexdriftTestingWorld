@@ -1,249 +1,291 @@
-(function () {
+(function() {
   try {
-    /* main variables */
-    var debug = 0;
-    var variation_name = "cre-t-269-d";
-    var scrollOffset = 160;
+    var variation_name="cre-t-179";
 
-    /* all Pure helper functions */
+    // Rendered in this order, above the existing FAQs
+    let NewFAQs=[
+      {
+        Key: "donations",
+        Question: "We donate to animal welfare charities and match your gifts",
+        Answer:
+          'We donate for every policy purchased through us, helping animals in need. Want to join us? Donate to the <a href="https://www.americanhumane.org/" target="_blank" rel="noopener noreferrer">American Humane Society</a> and forward your receipt to info@petinsurancegurus.com. We’ll match your donation up to $100, doubling your impact.',
+      },
+    ];
 
-    function waitForElement(selector, trigger, delayInterval = 50, delayTimeout = 15000) {
-      var interval = setInterval(function () {
-        if (document && document.querySelector(selector) && document.querySelectorAll(selector).length > 0) {
+    function scrollToEl(selector) {
+      var el=document.querySelector(selector);
+      if(!el) return;
+      var top=el.getBoundingClientRect().top+window.pageYOffset-100;
+      window.scrollTo({top: top,behavior: "smooth"});
+    }
+
+    function waitForjQuery(trigger,delayInterval,delayTimeout) {
+      var interval=setInterval(function() {
+        if(window.jQuery!==undefined) {
           clearInterval(interval);
-          trigger();
+          trigger(window.jQuery);
         }
-      }, delayInterval);
-
-      setTimeout(function () {
+      },delayInterval);
+      setTimeout(function() {
         clearInterval(interval);
-      }, delayTimeout);
+      },delayTimeout);
     }
 
-    function addClass(selector, className) {
-      var elements = document.querySelectorAll(selector);
-      elements.forEach(function (element) {
-        element.classList.add(className);
-      });
-    }
+    function generateAccordianItem(faq) {
+      let Question=faq.Question;
+      let Answer=faq.Answer;
 
-    /* Variation functions */
-
-    /* build the 6 benefit links from one list of data */
-    function getBenefitHtml(benefit, index) {
-      return `<div role="listitem" class="cre-t-269-item cre-t-269-item-${index + 1}">
-        <div class="cre-t-269-link-container">
-          <a href="${benefit.href}" class="cre-t-269-link" data-cre-target="${benefit.target}">
-            <span class="cre-t-269-icon-container"><img class="cre-t-269-icon" src="${benefit.icon}" alt="${benefit.alt}" height="24" /></span>
-            <span class="cre-t-269-text">${benefit.text}</span>
-          </a>
+      return `<div class="cre-t-179-accordion_item oxy-pro-accordion_item" data-faq="${faq.Key}">
+    <button class="cre-t-179-accordion_header" aria-expanded="false">
+        <span class="cre-t-179-accordion_title-area oxy-pro-accordion_title-area">
+            <h4 class="cre-t-179-accordion_title oxy-pro-accordion_title">${Question}</h4>
+            <span class="cre-t-179-accordion_subtitle"></span>
+        </span>
+        <span class="cre-t-179-accordion_icon cre-t-179-accordion_icon-animate oxy-pro-accordion_icon oxy-pro-accordion_icon-animate">
+            <svg class="cre-t-179-accordion_toggle-icon oxy-pro-accordion_toggle-icon">
+                <use xlink:href="#Bootstrapbootstrap-icon-plus"></use>
+            </svg>
+        </span>
+    </button>
+    <div class="cre-t-179-accordion_body oxy-pro-accordion_body">
+        <div class="cre-t-179-accordion_content">
+            <p>${Answer}</p>
         </div>
-      </div>`;
+    </div>
+</div>`;
     }
 
-    function addBenefits() {
-      if (document.querySelector(".cre-t-269-container")) return;
-
-      var benefits = [
-        {
-          target: "trial",
-          href: "#shopify-section-shop-the-winkbed-warranty",
-          text: "365-Night Home Trial",
-          alt: "365 night home trial icon",
-          icon: "https://v2.crocdn.com/Winkbed/Win262/moon-new.svg",
-        },
-        {
-          target: "shipping",
-          href: "#shopify-section-faq-content",
-          text: "Free Shipping &amp; Returns",
-          alt: "Free shipping and returns icon",
-          icon: "https://v2.crocdn.com/Winkbed/Win262/truck-right-new.svg",
-        },
-        { target: "showrooms", href: "#shopify-section-shop-frames", text: "150+ Showrooms", alt: "150+ showrooms icon", icon: "https://v2.crocdn.com/Winkbed/Win262/location.svg" },
-        { target: "warranty", href: "#shopify-section-shop-promise", text: "Lifetime Warranty", alt: "Lifetime warranty icon", icon: "https://v2.crocdn.com/Winkbed/Win262/shield-new.svg" },
-        { target: "usa", href: "#shopify-section-shop-hi-touch", text: "Handmade in the U.S.A.", alt: "Handmade in the U.S.A. icon", icon: "https://v2.crocdn.com/Winkbed/test269/homeFinal.svg" },
-        { target: "rating", href: "#shopify-section-testimonials", text: "Rated 4.8 stars", alt: "Rated 4.8 stars icon", icon: "https://v2.crocdn.com/Winkbed/Win262/start.svg" },
-      ];
-
-      var benefitsHtml = "";
-      benefits.forEach(function (benefit, index) {
-        benefitsHtml += getBenefitHtml(benefit, index);
-      });
-
-      var html = `<div class="cre-t-269-container">
-        <div class="cre-t-269-wrapper">
-          <div role="list" class="cre-t-269-main">${benefitsHtml}</div>
-        </div>
-      </div>`;
-
-      var benefitsSection = document.querySelector(".order__benefits");
-      if (!benefitsSection) return;
-      benefitsSection.insertAdjacentHTML("afterbegin", html);
-    }
-
-    /* scroll destinations, same as the live mobile test (WIN282) */
-    function firstVisible(selectors) {
-      for (var i = 0; i < selectors.length; i++) {
-        var element = document.querySelector(selectors[i]);
-        if (element && element.getBoundingClientRect().height > 0) return element;
-      }
-      return null;
-    }
-
-    /* smooth scroll, then re-measure: content above the target (box section, WIN248 section) changes height while scrolling */
-    var scrollTimers = [];
-    function scrollToPosition(getTop) {
-      scrollTimers.forEach(clearTimeout);
-      scrollTimers = [];
-
-      var userScrolled = false;
-      var stop = function () {
-        userScrolled = true;
-      };
-      ["wheel", "touchstart", "keydown"].forEach(function (evt) {
-        window.addEventListener(evt, stop, { once: true, passive: true });
-      });
-
-      window.scrollTo({ top: getTop(), behavior: "smooth" });
-
-      [600, 1200, 2000].forEach(function (delay) {
-        scrollTimers.push(
-          setTimeout(function () {
-            if (userScrolled) return;
-            if (Math.abs(window.pageYOffset - getTop()) > 5) {
-              window.scrollTo({ top: getTop(), behavior: "smooth" });
-            }
-          }, delay),
-        );
-      });
-    }
-
-    function scrollToElement(element) {
-      if (!element) return;
-      scrollToPosition(function () {
-        return Math.max(0, Math.round(element.getBoundingClientRect().top + window.pageYOffset - scrollOffset));
-      });
-    }
-
-    function findFaqQuestion(text) {
-      var titles = document.querySelectorAll("#faq-content .concertina__title");
-      for (var i = 0; i < titles.length; i++) {
-        if (titles[i].textContent.trim().toLowerCase().indexOf(text) === 0) return titles[i];
-      }
-      return null;
-    }
-
-    function openFaqCategory(panel) {
-      if (panel.classList.contains("current")) return;
-
-      var categories = document.querySelectorAll("#faq-content .faq__cat");
-      for (var i = 0; i < categories.length; i++) {
-        if (categories[i].textContent === panel.getAttribute("data-cat")) {
-          categories[i].click();
-          break;
+    function waitForElement(selector,trigger,delayInterval=50,delayTimeout=15000) {
+      var interval=setInterval(function() {
+        if(document&&document.querySelector(selector)&&document.querySelectorAll(selector).length>0) {
+          clearInterval(interval);
+          trigger(document.querySelector(selector));
         }
-      }
+      },delayInterval);
+      setTimeout(function() {
+        clearInterval(interval);
+      },delayTimeout);
     }
 
-    function scrollToFaqQuestion(text) {
-      var title = findFaqQuestion(text);
-      if (!title) {
-        scrollToElement(document.querySelector("#shopify-section-faq-content"));
+    // Delegated listener. Pass capture = true to run before the theme's own handlers.
+    function live(selector,event,callback,context=document,capture=false) {
+      const liveHandler=(e) => {
+        const el=e.target&&e.target.closest? e.target.closest(selector):null;
+        if(el&&el!==context) {
+          callback.call(el,e);
+        }
+      };
+      context.addEventListener(event,liveHandler,capture);
+    }
+
+    // Open first, then scroll once the slide animation has finished
+    function openFAQ(key) {
+      window._conv_q=window._conv_q||[];
+      _conv_q.push(["triggerConversion","100038616"]);
+
+      let itemSelector=`.cre-t-179-accordion_item[data-faq="${key}"]`;
+      let item=document.querySelector(itemSelector);
+      if(!item) {
         return;
       }
 
-      var panel = title.closest(".faq__panel");
-      if (panel) openFaqCategory(panel);
+      if(!item.classList.contains("active")) {
+        item.querySelector(".cre-t-179-accordion_header").click();
+      }
 
-      var item = title.closest(".concertina");
-      if (item) item.classList.add("concertina--open");
-
-      setTimeout(function () {
-        scrollToElement(title);
-      }, 350);
+      // Slide speed is 300ms; wait slightly longer so layout has settled
+      setTimeout(function() {
+        scrollToEl(`${itemSelector} .cre-t-179-accordion_header`);
+      },350);
     }
 
-    function scrollToSectionBottom(selector) {
-      var section = document.querySelector(selector);
-      if (!section) return;
+    function eventHandler() {
+      // "Donations" nav link — capture phase so the theme's nav handler can't swallow it.
+      // Matches by class OR by href, so it still works if the nav re-renders and drops the class.
+      live(
+        ".cre-t-179-vetApprovedLink",
+        "click",
+        function(e) {
+          window._conv_q=window._conv_q||[];
+          _conv_q.push(["triggerConversion","100038615"]);
+          e.preventDefault();
+          e.stopPropagation();
+          openFAQ("donations");
+        },
+        document,
+        true,
+      );
 
-      scrollToPosition(function () {
-        return Math.max(0, Math.round(section.getBoundingClientRect().bottom + window.pageYOffset - 100));
+      // Clicking an ORIGINAL (or 144) FAQ that is about to open -> close our 179 item.
+      // Capture phase + direct DOM close, so it doesn't depend on the theme's own handler.
+      live(
+        ".oxy-pro-accordion_item:not(.cre-t-179-accordion_item) button",
+        "click",
+        function() {
+          var item=this.closest(".oxy-pro-accordion_item");
+          if(item&&!item.classList.contains("active")) {
+            closeItem(jQuery(".cre-t-179-accordion_item.active"),300);
+          }
+        },
+        document,
+        true,
+      );
+
+      // Accordion toggle for the new (179) FAQ items
+      live(".cre-t-179-accordion_item button","click",function(e) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        var $button=jQuery(this);
+        var $item=$button.closest(".cre-t-179-accordion_item");
+        var $body=$item.children(".oxy-pro-accordion_body");
+        var speed=300;
+
+        // Opening this item -> close every other open item (original, 144 and 179)
+        if(!$item.hasClass("active")) {
+          closeItem(jQuery(".oxy-pro-accordion_item.active").not($item[0]),speed);
+        }
+
+        // Toggle current item open/closed
+        $item.toggleClass("active");
+        $body.stop(true,true).slideToggle(speed);
+        $button.attr("aria-expanded",function(i,val) {
+          return val==="true"? "false":"true";
+        });
+      });
+
+      live(".cre-t-179-accordion_item button","mousedown",function() {
+        window._conv_q=window._conv_q||[];
+        _conv_q.push(["triggerConversion","100038616"]);
       });
     }
 
-    function scrollToBenefit(target) {
-      if (target === "shipping") {
-        scrollToFaqQuestion("can i return or exchange");
-      } else if (target === "showrooms") {
-        scrollToSectionBottom("#shopify-section-shop-frames");
-      } else if (target === "rating") {
-        scrollToElement(firstVisible(["#shopify-section-testimonials", "#shopify-section-winkbed-featured-review", "#yotpo-reviews"]));
-      } else if (target === "usa") {
-        scrollToElement(document.querySelector("#shopify-section-shop-hi-touch"));
-      } else if (target === "trial") {
-        scrollToElement(document.querySelector("#shopify-section-shop-the-winkbed-warranty"));
-      } else if (target === "warranty") {
-        scrollToElement(document.querySelector("#shopify-section-shop-promise"));
+    // Close accordion item(s) directly: class, body and aria-expanded
+    function closeItem($items,speed) {
+      $items.each(function() {
+        var $it=jQuery(this);
+        $it.removeClass("active");
+        $it.children(".oxy-pro-accordion_body").stop(true,true).slideUp(speed);
+        $it.children("button").attr("aria-expanded","false");
+      });
+    }
+
+    // Same way as test 144: add a new nav button before the first menu item
+    function addDonationLink() {
+      // Contact link is present once the nav has rendered
+      waitForElement('.oxy-site-navigation.header-nav ul li.menu-item a[href*="/contact-us"]',function(link) {
+        let contactItem=link.closest("li.menu-item");
+        if(!contactItem) {
+          return;
+        }
+
+        // Class on Contact so it can be hidden with CSS
+        contactItem.classList.add("cre-t-179-contact");
+
+        // Donations goes last, as a sibling after Contact (not inside it)
+        if(!document.querySelector(".cre-t-179-vetApprovedLink")) {
+          contactItem.insertAdjacentHTML("afterend",`<li class='cre-t-179-vetApprovedLink'> Donate </li>`);
+        }
+      });
+    }
+
+    // If test 144 is running, wait for its FAQ item to be inserted first.
+    // If it never shows up (144 not active), continue after the timeout.
+    function waitFor144(callback,delayInterval=50,delayTimeout=1500) {
+      var done=false;
+      function finish() {
+        if(done) return;
+        done=true;
+        clearInterval(interval);
+        clearTimeout(timer);
+        callback();
       }
+      var interval=setInterval(function() {
+        if(document.querySelector(".cre-t-144-accordion_item")) {
+          finish();
+        }
+      },delayInterval);
+      var timer=setTimeout(function() {
+        finish();
+      },delayTimeout);
     }
 
-    /* Convert goals: one per benefit + one for any benefit */
-    function triggerBenefitGoals(target) {
-      var goalIds = {
-        rating: "100334805",
-        usa: "100334804",
-        trial: "100334790",
-        shipping: "100334791",
-        warranty: "100334793",
-        showrooms: "100334792",
-      };
-      var anyBenefitGoalId = "100334789";
-
-      window._conv_q = window._conv_q || [];
-      window._conv_q.push(["triggerConversion", anyBenefitGoalId]);
-
-      if (goalIds[target]) {
-        window._conv_q.push(["triggerConversion", goalIds[target]]);
-      }
-
-      console.log("[cre-269] benefit clicked:", target, "| any-benefit goal:", anyBenefitGoalId, "| goal:", goalIds[target] || "NOT FOUND", "| _conv_q:", window._conv_q);
-    }
-
-    function bindEvents() {
-      if (window.cre_269_d_events_bound) return;
-      window.cre_269_d_events_bound = true;
-
-      /* capture phase, so the site's own "#" link handler can't change the URL hash */
-      document.addEventListener(
-        "click",
-        function (e) {
-          var link = e.target.closest(".cre-t-269-link");
-          if (!link) return;
-
-          e.preventDefault();
-          e.stopPropagation();
-          var target = link.getAttribute("data-cre-target");
-          triggerBenefitGoals(target);
-          setTimeout(function () {
-            scrollToBenefit(target);
-          }, 250);
-        },
-        true,
-      );
-    }
-
-    /* Variation Init */
     function init() {
-      if (document.body.classList.contains(variation_name)) return;
-      addClass("body", variation_name);
-      addBenefits();
-      bindEvents();
+      document.querySelector("body").classList.add(variation_name);
+
+      // Insert new FAQs at the very top (above test 144's item too, if present)
+      if(!document.querySelector(".cre-t-179-accordion_item")) {
+        let Accordian=NewFAQs.map(generateAccordianItem).join("");
+        document.querySelector(".faq-container .oxy-pro-accordion .oxy-pro-accordion_item:first-child").insertAdjacentHTML("beforebegin",Accordian);
+      }
+
+      // Safety: if another test inserts later, keep 179 first (watch for 10s).
+      // Capped at a few moves: another test with its own "keep on top" observer
+      // (e.g. live 167) would otherwise fight ours in an endless loop and freeze the page.
+      var container=document.querySelector(".faq-container .oxy-pro-accordion_inner")||document.querySelector(".faq-container .oxy-pro-accordion");
+      if(container) {
+        var moveCount=0;
+        var maxMoves=1;
+        var keep179OnTop=function() {
+          var item179=container.querySelector(".cre-t-179-accordion_item");
+          if(item179&&item179!==container.firstElementChild) {
+            if(moveCount>=maxMoves) {
+              observer.disconnect();
+              return;
+            }
+            moveCount++;
+            container.insertBefore(item179,container.firstElementChild);
+          }
+        };
+        var observer=new MutationObserver(keep179OnTop);
+        observer.observe(container,{childList: true});
+        setTimeout(function() {
+          observer.disconnect();
+        },10000);
+      }
+
+      // Whenever any other FAQ becomes active (however the theme opens it), close the 179 FAQ.
+      // This watches the resulting state, so it works even if the theme's click handler is unknown.
+      if(container) {
+        var stateObserver=new MutationObserver(function(mutations) {
+          mutations.forEach(function(m) {
+            var t=m.target;
+            if(!t.classList||!t.classList.contains("oxy-pro-accordion_item")) return;
+            if(t.classList.contains("cre-t-179-accordion_item")) return;
+            if(t.classList.contains("active")) {
+              closeItem(jQuery(".cre-t-179-accordion_item.active"),300);
+            }
+          });
+        });
+        stateObserver.observe(container,{attributes: true,attributeFilter: ["class"],subtree: true});
+      }
+
+      addDonationLink();
+
+      // Bind handlers once
+      if(!window.EventHandlerAddedTest179) {
+        eventHandler();
+        window.EventHandlerAddedTest179=true;
+      }
     }
 
-    /* Initialise variation */
-    waitForElement(".order__benefits", init, 50, 15000);
-  } catch (e) {
-    if (debug) console.log(e, "error in Test" + variation_name);
+    /* Initialize variation */
+    waitForjQuery(
+      function() {
+        waitForElement(".faq-container .oxy-pro-accordion .oxy-pro-accordion_item:first-child",function() {
+          // Wait for 144's FAQ only if test 144 is active on this page
+          if(document.body.classList.contains("cre-t-144")) {
+            waitFor144(init);
+          } else {
+            init();
+          }
+        });
+      },
+      50,
+      15000,
+    );
+
+    addDonationLink();
+  } catch(e) {
+    console.log(e,"error in Test "+variation_name);
   }
 })();

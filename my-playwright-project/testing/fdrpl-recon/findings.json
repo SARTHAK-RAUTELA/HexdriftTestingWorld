@@ -1,0 +1,48 @@
+{
+  "round": "R2",
+  "meta": "R2 recheck 2026-12-17 (R1 2026-12-16) · Optimizely exp <code>5540199902478336</code> “[QA] FD Remove Pro List” · V1 <code>6103149855899648</code> · Original <code>4726686791499776</code><br>Preview <code>?TT_QA=fd_remove</code> · Control = same URL without the param · Page condition: <code>/k/*/near-me</code> OR LP regex<br>Spec pages: NP house-cleaning, NP home-organizers, LP Alpharetta resume writers, LP Denver house cleaning · <b>Extra R2 URL sweep:</b> 5 NP + 6 LP pages + 2 non-target pages × 1440 / 1024 / 390 (Chrome) + 390 (WebKit)<br>Deployed CSS read from the live V1 page (not local files).",
+  "verdict": "<b style=\"color:#2e7d32\">READY with one minor fix recommended.</b> All R1 feedback is fixed on the preview. H1, breadcrumbs and intro are back (BUG-01). The photo hero on LP pages is untouched (BUG-02). Spacing under the hero now equals control at every width (BUG-03). Pro service pages and the homepage are no longer bucketed (BUG-04). On 11 extra NP/LP URLs at 3 widths (Chrome) and mobile WebKit, <b>52/52 checks pass</b>: the Pro List is gone, everything else matches control, and there is no overflow and there are no JS errors. One new low-severity item: the Pro List heading <b>paints for ~80–200ms</b> before the body class lands (6/6 runs, N-01). Q-01 (concurrent TT-175 on near-me) still needs a launch decision.",
+  "items": [
+    {"sev": "Pass", "id": "BUG-01 — FIXED", "title": "H1, breadcrumbs and intro copy stay visible in V1",
+     "body": "The deployed CSS no longer hides <code>[class*='ir-header_mainHeader']</code>. It now hides only <code>ir-header_mainHeader + div</code> (Top pros heading/sort) and <code>cobalt-ir-landing-page_proListWithFilters</code>. On all 4 spec pages and all 11 sweep URLs, the H1 and breadcrumbs are visible in V1 exactly as in control, and the visible heading list equals control minus “Top pros for your project”.",
+     "shots": [["fdrpl-screenshots/chrome-desktop-lp-alpharetta-resume-control-fold.png", "Control"], ["fdrpl-screenshots/chrome-desktop-lp-alpharetta-resume-v1-fold.png", "V1 (R2): H1 + breadcrumbs visible, Pro List gone"]]},
+    {"sev": "Pass", "id": "BUG-02 — FIXED", "title": "Photo hero on LP templates unchanged",
+     "body": "The 80px <code>hero-header_heroHeaderHeight</code> margin rule is removed. On /ga/alpharetta/resume-writers-and-editors the hero sits at the same top and height as control (500px, no grey band). The hero position and height match control (±2px) on every sweep URL and width.",
+     "shots": [["fdrpl-screenshots/r2/r2-chrome-1440-ga_alpharetta_resume_writers_and_editors.png", "V1 1440: full photo hero, breadcrumbs + H1 below"]]},
+    {"sev": "Pass", "id": "BUG-03 — FIXED", "title": "Spacing under the hero equals control at all widths",
+     "body": "With <code>ir-header_mainHeader</code> visible again, its own top margin gives the gap. Gap from hero to first text, V1 vs control: 1440 → 41–103px (identical per page), 1024 → 41/41, 390 → 25/25 on every NP/LP sweep URL, in Chrome and WebKit. Note: the R1 spec’s fixed “≤140px” limit flagged NP pages at 144px only because it measures from the inner hero element, not the grey band. The test now compares V1 with control.",
+     "shots": [["fdrpl-screenshots/r2/r2-chrome-1024-k_plumbers_near_me.png", "V1 1024px"], ["fdrpl-screenshots/r2/r2-webkit-390-ca_los_angeles_plumbers.png", "V1 390px WebKit"]]},
+    {"sev": "Pass", "id": "BUG-04 — FIXED", "title": "Pro service pages and homepage are not bucketed",
+     "body": "<code>/nv/las-vegas/house-cleaning/red-rock-cleaning-las-vegas/service/466810673123229701?TT_QA=fd_remove</code> and <code>/?TT_QA=fd_remove</code>: no <code>FD-Remove-Pro-List</code> body class, at 1440, 1024, 390 (Chrome) and 390 (WebKit). In R1 the service page was bucketed."},
+    {"sev": "Low", "id": "N-01 — NEW", "title": "Pro List heading flashes for ~80–200ms on load",
+     "body": "A frame sampler on /k/house-cleaning/near-me?TT_QA=fd_remove (6 runs, Chrome 1440): the hide CSS is in the page at 2.5–2.9s, but <code>body.FD-Remove-Pro-List</code> is added 84–197ms later, so <code>#pro_list_header</code> paints, then disappears. Seen in 6/6 runs. R1’s single sample happened to miss it. Small, but it is the “no flash” requirement and it shows the Pro List briefly to V1 users.",
+     "fix": "Add the class without waiting. Drop <code>waitForElement('body', …)</code> and set it immediately on <code>document.documentElement</code> (always present), then scope the CSS to <code>html.FD-Remove-Pro-List</code>:<pre>document.documentElement.classList.add('FD-Remove-Pro-List');\n/* CSS */ html.FD-Remove-Pro-List #pro_list_header, … { display:none !important; }</pre>"},
+    {"sev": "Low", "id": "L-01 — PARTLY OPEN", "title": "Generic/positional selectors, missing !important",
+     "body": "The 2nd CSS block (<code>.flex-column [class*='ir-header_mainHeader'] + div</code>, <code>.flex-column [class*='cobalt-ir-landing-page_proListWithFilters']</code>) still has no <code>!important</code>, and still relies on the <code>.flex-column</code> utility class and a positional <code>+ div</code>. It works on every URL tested. This is a robustness note, not a blocker."},
+    {"sev": "Question", "id": "Q-01 — OPEN", "title": "Concurrent NP/LP experiments",
+     "body": "The project still has TT-153/157/158/161/164/166 and <b>TT-175 “Breadcrumbs above Hero”</b> on near-me. TT-175 moves the breadcrumbs this test now keeps. Confirm exclusion or mutual exclusion at launch."}
+  ],
+  "review": [
+    ["1", "Variation class on body", "✅ <code>FD-Remove-Pro-List</code>, all CSS scoped (see N-01 for timing)"],
+    ["2", "Check before injecting", "N/A: nothing injected"],
+    ["3", "Intervals cleared under setTimeout", "✅ success + 15s cap"],
+    ["4", "Listeners/observers via live() + window flag", "N/A"],
+    ["5", "Fallback for hidden elements", "✅ CSS keyed to body class, so a JS failure shows control. ⚠️ 2nd block no !important"],
+    ["6", "Debounce", "N/A"],
+    ["7", "Disconnect observers", "N/A"],
+    ["8", "Remove unnecessary code", "⚠️ <code>waitForElement('body')</code> unneeded and causes N-01"],
+    ["9", "Session cache for fetches", "N/A"],
+    ["10", "Clear loops", "N/A"],
+    ["11", "No dynamic selectors", "⚠️ CSS-module prefix matches OK; <code>.flex-column</code> / <code>+ div</code> fragile; ✅ <code>ir-header_mainHeader</code> itself no longer hidden"]
+  ],
+  "coverage": [
+    ["Pro List section removed (dWeb + mWeb)", "<span class=pass>PASS</span>: 4 spec pages + 11 sweep URLs × 3 widths + WebKit mobile"],
+    ["Modules below move up, nothing added", "<span class=pass>PASS</span>"],
+    ["No other module changes", "<span class=pass>PASS</span>: BUG-01 fixed; heading list = control minus Pro List on every URL"],
+    ["Hero search + placement unchanged", "<span class=pass>PASS</span>: BUG-02 fixed; hero top/height = control ±2px"],
+    ["Hero CTA destination same", "<span class=pass>PASS</span>: /instant-results/ … ir_referrer=FRONT_DOOR_SEARCH"],
+    ["No empty gaps / broken anchors", "<span class=pass>PASS</span>: BUG-03 fixed; gap = control at 1440/1024/390"],
+    ["No Pro List flash", "<span class=fail>MINOR</span>: ~80–200ms heading paint before the class lands (N-01)"],
+    ["Targeting NP + LP only", "<span class=pass>PASS</span>: BUG-04 fixed; /service/ and homepage not bucketed"]
+  ]
+}

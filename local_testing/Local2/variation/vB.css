@@ -1,3 +1,16 @@
-html body.AFP_52 .afp-nav__item ul.afp-nav__sub-nav [href="/membership/explore-membership/afp-membership-brochure"] {
-    display: none;
+/* FD Remove Pro List - V1 (dWeb + mWeb) */
+html body.FD-Remove-Pro-List #pro_list_header,
+html body.FD-Remove-Pro-List [class*="pro-list-results-front-door_root"],
+html body.FD-Remove-Pro-List [class*="pro-list-results-front-door_loadMoreSection"] {
+    display: none !important;
+}
+html body.FD-Remove-Pro-List .flex-column  [class*='ir-header_mainHeader'] ,
+html body.FD-Remove-Pro-List .flex-column  [class*='ir-header_mainHeader'] + div,
+html body.FD-Remove-Pro-List .flex-column  [class*='cobalt-ir-landing-page_proListWithFilters']{
+   display: none;
+}
+@media screen and (min-width: 768px) {
+ html body.FD-Remove-Pro-List [class*="hero-header_heroHeaderHeight"] {
+    margin-bottom: 80px;
+}   
 }

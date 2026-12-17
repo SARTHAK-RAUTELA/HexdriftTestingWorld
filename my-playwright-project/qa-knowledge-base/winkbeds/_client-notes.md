@@ -74,3 +74,6 @@ Page Select Sub-Total V2](win266-shop-subtotal-v2.md)
   test that restores a saved firmness must not override it (WIN270 BUG-03). Restoring by dispatching `change` on
   `#firmness-select` also fires any goal bound to that event (WIN270 BUG-01).
 - **Sticky nav (`.cre37-navigation-link*`) scrolls by matching link text.** A CSS-only rename keeps the old target (WIN270 BUG-02).
+- **Cloudflare challenge blocks Playwright WebKit (2026-12-15, WIN295 R3).** www.winkbeds.com now serves "Just a moment..." (intermittent) and, even when pages load, answers the Shopify cart API (`/cart/update.js`, `/cart.js`) with 429 + `cf-mitigated: challenge`
+  to Playwright WebKit, headless and headed, so the page never loads. Chromium (desktop + Pixel 5) still loads. Safari/iPhone checks
+  need real Safari or a cloud device until the client allowlists the QA traffic. Probe: `testing/win295-recon/probe-webkit.js`.

@@ -1,0 +1,50 @@
+
+Running 21 tests using 1 worker
+
+  ✓   1 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:158:1 › TC-01 V1: eligible mattress, exit through top after add-age -> modal + Modal Fires goal (50.0s)
+  ✓   2 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:176:1 › TC-02 V1: exit before add-age does nothing; later exit fires once (30.9s)
+  ✓   3 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:195:1 › TC-03 V1: no exit = no modal (exit intent is the only new trigger) (31.6s)
+  ✓   4 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:207:1 › TC-04 V1: dismiss (X) then exit again / reload + exit -> never re-shown in session (45.6s)
+  ✓   5 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:230:1 › TC-05 V1: overlay click closes modal, no badge/retrieval left behind (26.3s)
+  ✓   6 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:245:1 › TC-06 V1: once per SESSION (client 2026-12-11) — new session after 1h idle may show it again (51.3s)
+  ✘   7 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:268:1 › TC-07 V1: mattress left in cart from a previous session, no add this session -> no modal (36.7s)
+  ✓   8 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:287:1 › TC-08 V1: checkout clicked this session -> no exit-intent modal (29.5s)
+  ✓   9 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:303:3 › TC-09 V1: mattress already WITH Frost Cooling Cover -> no modal (25.0s)
+  ✓  10 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:303:3 › TC-10 V1: two WinkBeds (qty 2) — WIN257 eligibility rule -> no modal (27.2s)
+  ✓  11 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:317:1 › TC-11 V1: non-mattress item only (accessory) -> no modal (26.7s)
+  ✓  12 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:333:1 › TC-12 V1: mattress removed after add -> no modal (30.7s)
+  ✓  13 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:345:1 › TC-13 V1: desktop window narrower than 1024px (e.g. 1000px laptop window) -> exit intent off (24.9s)
+  ✓  14 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:359:1 › TC-14 Control: WIN257 Cohort 1 (checkout click, came back) -> modal + goal (26.2s)
+  ✓  15 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:374:1 › TC-15 V1: Cohort 1 path still works and matches Control copy (22.9s)
+  ✓  16 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:391:1 › TC-16 Control: exit intent must not change Control — Cohort 1 must still fire after an earlier exit (34.0s)
+  ✓  17 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:407:1 › TC-17 Desktop: WIN286 excluded for Cro295mode — no WIN286 modal next to WIN295 (26.6s)
+  ✓  18 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:424:1 › TC-20 Desktop: WIN286 exclusion holds after leaving the utm URL (internal pages, no utm) (29.5s)
+  ✓  19 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:442:1 › TC-18 V1: CTA -> goal, spinner, cart upgraded to Frost cover, redirect to discount checkout (36.5s)
+  -  20 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:468:3 › TC-19 Mobile control: exit-like mouseout never triggers; Cohort 1 unchanged
+  -  21 [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:468:3 › TC-19 Mobile variation: exit-like mouseout never triggers; Cohort 1 unchanged
+
+
+  1) [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:268:1 › TC-07 V1: mattress left in cart from a previous session, no add this session -> no modal 
+
+    Error: cart_added_ts must not be re-stamped by background /cart/update.js POSTs
+
+    [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m"1797310[7m685964[27m"[39m
+    Received: [31m"1797310[7m990337[27m"[39m
+
+      281 |   const file = await shot(page, tp, 'tc07-stale-cart');
+      282 |   record(tp, 'TC-07', { before, after, restamped: before !== after, ...s, file });
+    > 283 |   expect(after, 'cart_added_ts must not be re-stamped by background /cart/update.js POSTs').toBe(before);
+          |                                                                                             ^
+      284 |   expect(s.modal295, 'spec: mattress must be added during the CURRENT session').toBeFalsy();
+      285 | });
+      286 |
+        at D:\Installed-apps-files\Github\Git_repos\HexdriftTestingWorld\my-playwright-project\testing\win295-exit-intent-offer.spec.js:283:93
+
+    Error Context: test-results\win295-exit-intent-offer-T-48f9e-add-this-session---no-modal-Chrome-Desktop\error-context.md
+
+  1 failed
+    [Chrome Desktop] › testing\win295-exit-intent-offer.spec.js:268:1 › TC-07 V1: mattress left in cart from a previous session, no add this session -> no modal 
+  2 skipped
+  18 passed (10.5m)

@@ -1,0 +1,2952 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\swf179.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Chrome Desktop",
+        "name": "Chrome Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Safari Desktop",
+        "name": "Safari Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome (Pixel 5)",
+        "name": "Mobile Chrome (Pixel 5)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari (iPhone 12)",
+        "name": "Mobile Safari (iPhone 12)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/pet-insurance-gurus/swf179-results/r2-chrome-desktop.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "swf179-donation-matching-v2.spec.js",
+      "file": "swf179-donation-matching-v2.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Control",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "Control-01 Header: Contact hidden, \"Donate\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":null,\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5935,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:03:03.495Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":null,\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-89d8b8fc8557e23a1556",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "Control-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23302,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:03:10.010Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-7aa715a990ede2f8945e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "Control-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23601,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:03:33.407Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d450fd21653e99655bb2",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "Control-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6800,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:03:57.035Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c487d109019f2ada62fd",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "Control-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6798,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:03.866Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-b57fd1645b87697ed89a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "Control-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4913,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:10.700Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2a1356a3fcbf01d2e0d2",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "Control-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 284,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 311,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:15.658Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 284,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a3e96cce082e54eb7826",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "Control-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":901,\"sw\":1080,\"vw\":1080}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5488,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:16.038Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":901,\"sw\":1080,\"vw\":1080}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a0f8a931b68217ebd6fb",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "Control-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13736,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:21.590Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-7cb06e01cdd5901ea597",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "Control-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6106,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:35.386Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-fe26fb5d6be5e031068d",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V1",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V1-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":{\"l\":1054,\"r\":1066,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4675,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:41.520Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":{\"l\":1054,\"r\":1066,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-01e27a8bfcc1c1078ee8",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V1-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"Donate\" (heart l=1054 r=1066, text l=1071 r=1130)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5420,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:46.227Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"Donate\" (heart l=1054 r=1066, text l=1071 r=1130)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-9154c-sits-AFTER-the-label-brief--Chrome-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-21cc9bce3f2e54ac46cc",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V1-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5904,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:04:55.431Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-9a19463f564204b161b7",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V1-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4586,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:02.309Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c1e8005b5ac489b536be",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V1-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19729,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:06.919Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a2865cbbe8b1da6636f7",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V1-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8292,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:26.705Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2df044c3d5d05259fab9",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V1-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7670,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:35.141Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-7300101272c1cdc8b33c",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V1-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6079,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:42.853Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-631842c81765d201bc88",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V1-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 284,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 363,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:48.983Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 284,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-77f1dfe54c9d01dc6db3",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V1-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":918,\"sw\":1080,\"vw\":1080}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6329,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:49.421Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":918,\"sw\":1080,\"vw\":1080}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c07a2164acd2961452ad",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V1-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15269,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:05:55.812Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-6e24b7c0ae516340ff94",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V1-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5647,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:06:11.109Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-81be08637c6e67978b51",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V2",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V2-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":{\"l\":1054,\"r\":1066,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5162,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:06:16.802Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":{\"l\":1054,\"r\":1066,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-1659f9b26d0566ed4de8",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V2-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"Donate\" (heart l=1054 r=1066, text l=1071 r=1130)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4951,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:06:21.986Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"Donate\" (heart l=1054 r=1066, text l=1071 r=1130)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-24895-sits-AFTER-the-label-brief--Chrome-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-ca4c4140c7d5e455af02",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V2-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6120,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:06:28.704Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-75b6fccf6ae03c8a71ec",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V2-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4271,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:06:35.467Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-f4036acb8205a44bb916",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V2-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 40266,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:06:39.763Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-41017b5884c21342f122",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V2-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7073,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:07:20.060Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-273dcb2e9cd2e981b5cf",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V2-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6343,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:07:27.157Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-5a6ccfc67899591281ab",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V2-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4942,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:07:33.540Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c1c2388a3b06d3acb8b7",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V2-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 284,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 185,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:07:38.508Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 284,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-b761b509fd037e97d8b4",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V2-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":918,\"sw\":1080,\"vw\":1080}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5953,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:07:38.732Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":918,\"sw\":1080,\"vw\":1080}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d6a1e1a6282e2e6e09ce",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V2-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13757,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:07:44.730Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2d20852ca07700dd7199",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V2-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6140,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:07:58.515Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-9fd306a9c3a95af47b38",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V3",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V3-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":{\"l\":1054,\"r\":1066,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4683,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:08:04.684Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":61,\"b\":80,\"w\":59,\"h\":19},\"heart\":{\"l\":1054,\"r\":1066,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-67b6a0568d5d07adb1ed",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V3-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"Donate\" (heart l=1054 r=1066, text l=1071 r=1130)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5189,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:08:09.396Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"Donate\" (heart l=1054 r=1066, text l=1071 r=1130)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-54784-sits-AFTER-the-label-brief--Chrome-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-7ab7ded8c9630aff96c2",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V3-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"underline\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"heroHeart\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4663,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:08:16.453Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"underline\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"heroHeart\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-7def5be0634d24765c45",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V3-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":{\"l\":463,\"r\":618,\"t\":322,\"b\":343,\"w\":155,\"h\":21},\"underline\":{\"l\":463,\"r\":618,\"t\":340,\"b\":348,\"w\":155,\"h\":7},\"heroHeart\":{\"l\":618,\"r\":636,\"t\":316,\"b\":331,\"w\":18,\"h\":15},\"matchText\":{\"l\":463,\"r\":618,\"t\":323,\"b\":341,\"w\":155,\"h\":18}}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4620,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:08:21.594Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":{\"l\":463,\"r\":618,\"t\":322,\"b\":343,\"w\":155,\"h\":21},\"underline\":{\"l\":463,\"r\":618,\"t\":340,\"b\":348,\"w\":155,\"h\":7},\"heroHeart\":{\"l\":618,\"r\":636,\"t\":316,\"b\":331,\"w\":18,\"h\":15},\"matchText\":{\"l\":463,\"r\":618,\"t\":323,\"b\":341,\"w\":155,\"h\":18}}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c8a8b79ca05972acde40",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V3-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22076,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:08:26.259Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-cb98ba0ca0505b73a3a8",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V3-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7610,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:08:48.384Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-29f7f8d1071eadbb8578",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V3-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6859,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:08:56.032Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-38fce2c0b0336ee70f61",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V3-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5133,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:02.926Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-70b929564157eee06ff9",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V3-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 284,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 248,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:08.096Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 284,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-516d88129885952bbb0b",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V3-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":918,\"sw\":1080,\"vw\":1080}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5020,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:08.375Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"w\":1024,\"rows\":1,\"navRight\":834,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":918,\"sw\":1080,\"vw\":1080}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-786fd0faa9b02dbee626",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V3-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13597,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:13.417Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-189d6e0615f4490c9fd9",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V3-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6070,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:27.041Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-8dfab7023e254e5c60b5",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V4",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V4-01 Header: Contact hidden, \"We Give Back ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | We Give Back · {\"text\":{\"l\":1020,\"r\":1130,\"t\":61,\"b\":80,\"w\":110,\"h\":19},\"heart\":{\"l\":1003,\"r\":1015,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4870,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:33.141Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | We Give Back · {\"text\":{\"l\":1020,\"r\":1130,\"t\":61,\"b\":80,\"w\":110,\"h\":19},\"heart\":{\"l\":1003,\"r\":1015,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 1px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-506139dfdbbd49980922",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V4-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"We Give Back\" (heart l=1003 r=1015, text l=1020 r=1130)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4913,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:38.050Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"We Give Back\" (heart l=1003 r=1015, text l=1020 r=1130)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-7e011-sits-AFTER-the-label-brief--Chrome-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-724035e029ff9daaa8bb",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V4-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5205,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:45.146Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-49058aa9bfd4b6bdc23a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V4-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4752,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:50.797Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-ee840f4101fa3ca8d775",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V4-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22381,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:09:55.587Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-395aa03ae52db954b619",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V4-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6499,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:10:17.995Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":135,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-7dab172f1880d7fff29a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V4-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6566,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:10:24.544Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":418,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-db72d1dfdfa8ad13a821",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V4-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4651,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:10:31.137Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d3c7f02742af6bd8227e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V4-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 284,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 284,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:10:35.831Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 284,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-44f525fb2d7e1194c11a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V4-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"w\":1024,\"rows\":1,\"navRight\":868,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":968,\"sw\":1118,\"vw\":1080}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5439,
+                      "error": {
+                        "message": "Error: horizontal scroll at 1080px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1080\u001b[39m\nReceived:    \u001b[31m1118\u001b[39m",
+                        "stack": "Error: horizontal scroll at 1080px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1080\u001b[39m\nReceived:    \u001b[31m1118\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:305:74",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 74,
+                          "line": 305
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 303 |\u001b[39m       }\n \u001b[90m 304 |\u001b[39m       note(\u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(out))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 305 |\u001b[39m       \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m o \u001b[36mof\u001b[39m out) expect(o\u001b[33m.\u001b[39msw\u001b[33m,\u001b[39m \u001b[32m`horizontal scroll at ${o.w}px`\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(o\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 306 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 307 |\u001b[39m\n \u001b[90m 308 |\u001b[39m     test(\u001b[32m`${arm}-09 All target URLs render the arm`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 74,
+                            "line": 305
+                          },
+                          "message": "Error: horizontal scroll at 1080px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m1080\u001b[39m\nReceived:    \u001b[31m1118\u001b[39m\n\n  303 |       }\n  304 |       note(JSON.stringify(out));\n> 305 |       for (const o of out) expect(o.sw, `horizontal scroll at ${o.w}px`).toBeLessThanOrEqual(o.vw);\n      |                                                                          ^\n  306 |     });\n  307 |\n  308 |     test(`${arm}-09 All target URLs render the arm`, async ({ page }, info) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:305:74"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:10:36.166Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"w\":1024,\"rows\":1,\"navRight\":868,\"sw\":1024,\"vw\":1024},{\"w\":1080,\"rows\":1,\"navRight\":968,\"sw\":1118,\"vw\":1080}]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-dd00d-ape-1024-1080px-header-fits-Chrome-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 74,
+                        "line": 305
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d2b9c9cc57b0e9fc037b",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V4-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13648,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:10:43.432Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c600c8386a8e7ff1a89b",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V4-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Chrome Desktop",
+                  "projectName": "Chrome Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5806,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:10:57.456Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-bc890f0db21449dd2ccd",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T13:03:01.536Z",
+    "duration": 482028.973,
+    "expected": 48,
+    "skipped": 5,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

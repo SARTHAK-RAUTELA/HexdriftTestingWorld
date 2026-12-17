@@ -1,0 +1,3072 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\swf179.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Chrome Desktop",
+        "name": "Chrome Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Safari Desktop",
+        "name": "Safari Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome (Pixel 5)",
+        "name": "Mobile Chrome (Pixel 5)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari (iPhone 12)",
+        "name": "Mobile Safari (iPhone 12)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/pet-insurance-gurus/swf179-results/r2-pixel5.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "swf179-donation-matching-v2.spec.js",
+      "file": "swf179-donation-matching-v2.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Control",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "Control-01 Header: Contact hidden, \"Donate\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":288,\"r\":340,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":null,\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13755,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:20:47.731Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":288,\"r\":340,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":null,\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-bf5b7e640e77a890061b",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "Control-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9775,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:02.215Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-0617981cac39038bb5ba",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "Control-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11901,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:12.379Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-750b08a05bac3fb3d19e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "Control-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8337,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:24.562Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2082e682da24f84f691a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "Control-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7344,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:33.007Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d3ccd3cb2b8532fdbb98",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "Control-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":340,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3319,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:40.386Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":340,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-cc5c2c8ce266f9df1130",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "Control-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":298,\"vw\":320,\"sw\":320,\"innerW\":320}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5089,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:43.751Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":298,\"vw\":320,\"sw\":320,\"innerW\":320}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-8f471692d292616daa5c",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "Control-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "desktop projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 295,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 106,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:48.883Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "desktop projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 295,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-bbb436ac380242db08e8",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "Control-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14445,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:21:49.045Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-865bd0321f6405fafd2c",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "Control-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7231,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:03.520Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-005d8b7eb1b776809c63",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V1",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V1-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":305,\"r\":357,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":{\"l\":288,\"r\":300,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4542,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:10.790Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":305,\"r\":357,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":{\"l\":288,\"r\":300,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-3d20eef630af77af3d06",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V1-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"Donate\" (heart l=288 r=300, text l=305 r=357)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4799,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:15.365Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"Donate\" (heart l=288 r=300, text l=305 r=357)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-9154c-sits-AFTER-the-label-brief--Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-9137a1e721407881fe3a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V1-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4866,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:23.937Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-9659132e995dc3ac07cd",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V1-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4862,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:29.019Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-84766da3ab5aeba1d92b",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V1-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5363,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:33.902Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-13177af60e90fda2f28c",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V1-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7142,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:39.284Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-757b947547264fb53580",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V1-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7698,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:46.452Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-06557174c95f004ec131",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V1-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":357,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4658,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:54.191Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":357,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-37fb063833aa9c5fc391",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V1-08 Small phone 320px: header fits",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":315,\"vw\":320,\"sw\":325,\"innerW\":325}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4645,
+                      "error": {
+                        "message": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m",
+                        "stack": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:291:50",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 50,
+                          "line": 291
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 289 |\u001b[39m       \u001b[36mawait\u001b[39m shot(page\u001b[33m,\u001b[39m info\u001b[33m,\u001b[39m \u001b[32m`${arm}-08-320`\u001b[39m\u001b[33m,\u001b[39m topClip(page\u001b[33m,\u001b[39m \u001b[35m160\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 290 |\u001b[39m       expect(m\u001b[33m.\u001b[39mnavRight\u001b[33m,\u001b[39m \u001b[32m'nav overflows at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 291 |\u001b[39m       expect(m\u001b[33m.\u001b[39msw\u001b[33m,\u001b[39m \u001b[32m'horizontal scroll at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 292 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 293 |\u001b[39m\n \u001b[90m 294 |\u001b[39m     test(\u001b[32m`${arm}-11 Small laptop / iPad landscape 1024 + 1080px: header fits`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 50,
+                            "line": 291
+                          },
+                          "message": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m\n\n  289 |       await shot(page, info, `${arm}-08-320`, topClip(page, 160));\n  290 |       expect(m.navRight, 'nav overflows at 320px').toBeLessThanOrEqual(m.vw);\n> 291 |       expect(m.sw, 'horizontal scroll at 320px').toBeLessThanOrEqual(m.vw);\n      |                                                  ^\n  292 |     });\n  293 |\n  294 |     test(`${arm}-11 Small laptop / iPad landscape 1024 + 1080px: header fits`, async ({ page }, info) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:291:50"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:22:58.870Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":315,\"vw\":320,\"sw\":325,\"innerW\":325}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-7baba-all-phone-320px-header-fits-Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 50,
+                        "line": 291
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2e7ab99bd2d5982d1777",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V1-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "desktop projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 295,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 157,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:06.973Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "desktop projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 295,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-04c43735d2fea5cab010",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V1-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14478,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:07.336Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-16f1693fd99d7de9ac48",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V1-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6564,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:21.835Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-942c673e571ca3ccbb35",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V2",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V2-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":305,\"r\":357,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":{\"l\":288,\"r\":300,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4426,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:28.424Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":305,\"r\":357,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":{\"l\":288,\"r\":300,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-4595e9cb9fc73780a241",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V2-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"Donate\" (heart l=288 r=300, text l=305 r=357)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4894,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:32.872Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"Donate\" (heart l=288 r=300, text l=305 r=357)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-24895-sits-AFTER-the-label-brief--Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-993ec54e51fb3093a3fb",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V2-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4870,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:41.404Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-44a1d555652b94589a93",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V2-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4817,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:46.458Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-748bddb1a2db9c4d9851",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V2-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4270,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:51.293Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-88f0cead92f93bedf2e8",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V2-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7344,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:23:55.594Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-07409b35b545342a8ca3",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V2-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7341,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:02.965Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":321,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a31d7062d2f80fd980fd",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V2-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":357,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4786,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:10.344Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":357,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2a1b934097222529284d",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V2-08 Small phone 320px: header fits",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":315,\"vw\":320,\"sw\":325,\"innerW\":325}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4561,
+                      "error": {
+                        "message": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m",
+                        "stack": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:291:50",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 50,
+                          "line": 291
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 289 |\u001b[39m       \u001b[36mawait\u001b[39m shot(page\u001b[33m,\u001b[39m info\u001b[33m,\u001b[39m \u001b[32m`${arm}-08-320`\u001b[39m\u001b[33m,\u001b[39m topClip(page\u001b[33m,\u001b[39m \u001b[35m160\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 290 |\u001b[39m       expect(m\u001b[33m.\u001b[39mnavRight\u001b[33m,\u001b[39m \u001b[32m'nav overflows at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 291 |\u001b[39m       expect(m\u001b[33m.\u001b[39msw\u001b[33m,\u001b[39m \u001b[32m'horizontal scroll at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 292 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 293 |\u001b[39m\n \u001b[90m 294 |\u001b[39m     test(\u001b[32m`${arm}-11 Small laptop / iPad landscape 1024 + 1080px: header fits`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 50,
+                            "line": 291
+                          },
+                          "message": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m\n\n  289 |       await shot(page, info, `${arm}-08-320`, topClip(page, 160));\n  290 |       expect(m.navRight, 'nav overflows at 320px').toBeLessThanOrEqual(m.vw);\n> 291 |       expect(m.sw, 'horizontal scroll at 320px').toBeLessThanOrEqual(m.vw);\n      |                                                  ^\n  292 |     });\n  293 |\n  294 |     test(`${arm}-11 Small laptop / iPad landscape 1024 + 1080px: header fits`, async ({ page }, info) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:291:50"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:15.149Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":315,\"vw\":320,\"sw\":325,\"innerW\":325}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-782b3-all-phone-320px-header-fits-Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 50,
+                        "line": 291
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d60607b3e696298fd163",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V2-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "desktop projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 295,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 157,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:22.914Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "desktop projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 295,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-78ec52ecfe787a6f092d",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V2-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15530,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:23.229Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-70106356941bb32da9a0",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V2-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6690,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:38.789Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-73bfa2aab9f853ecd9d0",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V3",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V3-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":305,\"r\":357,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":{\"l\":288,\"r\":300,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5132,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:45.514Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":305,\"r\":357,\"t\":74,\"b\":92,\"w\":52,\"h\":18},\"heart\":{\"l\":288,\"r\":300,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-ec00d39d725714cc3c4a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V3-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"Donate\" (heart l=288 r=300, text l=305 r=357)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4718,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:50.674Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"Donate\" (heart l=288 r=300, text l=305 r=357)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-54784-sits-AFTER-the-label-brief--Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-05f72b727ca2cb00f405",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V3-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"underline\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"heroHeart\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4541,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:24:58.962Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"underline\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"heroHeart\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-feed4f300310c00a758a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V3-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":{\"l\":20,\"r\":175,\"t\":378,\"b\":399,\"w\":155,\"h\":21},\"underline\":{\"l\":20,\"r\":175,\"t\":396,\"b\":404,\"w\":155,\"h\":7},\"heroHeart\":{\"l\":175,\"r\":193,\"t\":372,\"b\":387,\"w\":18,\"h\":15},\"matchText\":{\"l\":20,\"r\":175,\"t\":379,\"b\":397,\"w\":155,\"h\":18}}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4927,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:03.713Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":{\"l\":20,\"r\":175,\"t\":378,\"b\":399,\"w\":155,\"h\":21},\"underline\":{\"l\":20,\"r\":175,\"t\":396,\"b\":404,\"w\":155,\"h\":7},\"heroHeart\":{\"l\":175,\"r\":193,\"t\":372,\"b\":387,\"w\":18,\"h\":15},\"matchText\":{\"l\":20,\"r\":175,\"t\":379,\"b\":397,\"w\":155,\"h\":18}}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a946f7f62750c8b1f811",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V3-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5194,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:08.691Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-eb7a06087f303873a45a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V3-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7498,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:13.918Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c72bb8097b84e3ee17f7",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V3-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":322,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":322,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7119,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:21.442Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":322,\"vh\":727,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":322,\"vh\":727,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2ae88371bb810168e23e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V3-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":357,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4465,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:28.587Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":357,\"vw\":393,\"sw\":393,\"innerW\":393}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-8019be91888710a145b9",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V3-08 Small phone 320px: header fits",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":315,\"vw\":320,\"sw\":325,\"innerW\":325}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4816,
+                      "error": {
+                        "message": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m",
+                        "stack": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:291:50",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 50,
+                          "line": 291
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 289 |\u001b[39m       \u001b[36mawait\u001b[39m shot(page\u001b[33m,\u001b[39m info\u001b[33m,\u001b[39m \u001b[32m`${arm}-08-320`\u001b[39m\u001b[33m,\u001b[39m topClip(page\u001b[33m,\u001b[39m \u001b[35m160\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 290 |\u001b[39m       expect(m\u001b[33m.\u001b[39mnavRight\u001b[33m,\u001b[39m \u001b[32m'nav overflows at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 291 |\u001b[39m       expect(m\u001b[33m.\u001b[39msw\u001b[33m,\u001b[39m \u001b[32m'horizontal scroll at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 292 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 293 |\u001b[39m\n \u001b[90m 294 |\u001b[39m     test(\u001b[32m`${arm}-11 Small laptop / iPad landscape 1024 + 1080px: header fits`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 50,
+                            "line": 291
+                          },
+                          "message": "Error: horizontal scroll at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m325\u001b[39m\n\n  289 |       await shot(page, info, `${arm}-08-320`, topClip(page, 160));\n  290 |       expect(m.navRight, 'nav overflows at 320px').toBeLessThanOrEqual(m.vw);\n> 291 |       expect(m.sw, 'horizontal scroll at 320px').toBeLessThanOrEqual(m.vw);\n      |                                                  ^\n  292 |     });\n  293 |\n  294 |     test(`${arm}-11 Small laptop / iPad landscape 1024 + 1080px: header fits`, async ({ page }, info) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:291:50"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:33.070Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":315,\"vw\":320,\"sw\":325,\"innerW\":325}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-4a375-all-phone-320px-header-fits-Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 50,
+                        "line": 291
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-4940cea9f623be754788",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V3-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "desktop projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 295,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 152,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:40.929Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "desktop projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 295,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-78067b8ef3ac0fabd0f1",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V3-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16359,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:41.277Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-af690f1b1a249b87725a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V3-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6557,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:25:57.660Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-b3bc1ec1dbce30809620",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V4",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V4-01 Header: Contact hidden, \"We Give Back ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | We Give Back · {\"text\":{\"l\":296,\"r\":392,\"t\":74,\"b\":92,\"w\":96,\"h\":18},\"heart\":{\"l\":279,\"r\":291,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5699,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:04.245Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | We Give Back · {\"text\":{\"l\":296,\"r\":392,\"t\":74,\"b\":92,\"w\":96,\"h\":18},\"heart\":{\"l\":279,\"r\":291,\"t\":78,\"b\":89,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"sibStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE text, gap 5px, vertical centre diff 0.5px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-77623db93aad770b04ef",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V4-01b Heart sits AFTER the label (brief)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "heart BEFORE \"We Give Back\" (heart l=279 r=291, text l=296 r=392)"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4811,
+                      "error": {
+                        "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 55,
+                          "line": 163
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 161 |\u001b[39m         \u001b[36mconst\u001b[39m after \u001b[33m=\u001b[39m m\u001b[33m.\u001b[39mheart\u001b[33m.\u001b[39ml \u001b[33m>=\u001b[39m m\u001b[33m.\u001b[39mtext\u001b[33m.\u001b[39mr \u001b[33m-\u001b[39m \u001b[35m1\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 162 |\u001b[39m         note(\u001b[32m`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 163 |\u001b[39m         expect(after\u001b[33m,\u001b[39m \u001b[32m'brief: heart after the label'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 164 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m       test(\u001b[32m`${arm}-02 Decorations are red`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 55,
+                            "line": 163
+                          },
+                          "message": "Error: brief: heart after the label\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  161 |         const after = m.heart.l >= m.text.r - 1;\n  162 |         note(`heart ${after ? 'after' : 'BEFORE'} \"${cfg.label}\" (heart l=${m.heart.l} r=${m.heart.r}, text l=${m.text.l} r=${m.text.r})`);\n> 163 |         expect(after, 'brief: heart after the label').toBe(true);\n      |                                                       ^\n  164 |       });\n  165 |\n  166 |       test(`${arm}-02 Decorations are red`, async ({ page }) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:163:55"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:09.982Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "heart BEFORE \"We Give Back\" (heart l=279 r=291, text l=296 r=392)"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-7e011-sits-AFTER-the-label-brief--Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 55,
+                        "line": 163
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-baf6000d93a77d2a3798",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 158,
+              "column": 7
+            },
+            {
+              "title": "V4-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5077,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:18.145Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2d29f9bed800f9f6afa5",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 166,
+              "column": 7
+            },
+            {
+              "title": "V4-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4457,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:23.410Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-85823fa72436271b9f39",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 178,
+              "column": 5
+            },
+            {
+              "title": "V4-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4994,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:27.892Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-97e040bea5d090215c86",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 217,
+              "column": 5
+            },
+            {
+              "title": "V4-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":739,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7812,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:32.906Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":100,\"vh\":739,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-258d37fa73f696d3d798",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 231,
+              "column": 5
+            },
+            {
+              "title": "V4-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":333,\"vh\":739,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":333,\"vh\":739,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6836,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:40.740Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":333,\"vh\":739,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":333,\"vh\":739,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-b536fd14d64291cdc549",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 253,
+              "column": 5
+            },
+            {
+              "title": "V4-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":392,\"vw\":393,\"sw\":399,\"innerW\":399}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5147,
+                      "error": {
+                        "message": "Error: page scrolls horizontally\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m393\u001b[39m\nReceived:    \u001b[31m399\u001b[39m",
+                        "stack": "Error: page scrolls horizontally\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m393\u001b[39m\nReceived:    \u001b[31m399\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:280:49",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 49,
+                          "line": 280
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 278 |\u001b[39m       expect(m\u001b[33m.\u001b[39moverlap)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 279 |\u001b[39m       expect(m\u001b[33m.\u001b[39mnavRight\u001b[33m,\u001b[39m \u001b[32m'nav runs past the viewport edge'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 280 |\u001b[39m       expect(m\u001b[33m.\u001b[39msw\u001b[33m,\u001b[39m \u001b[32m'page scrolls horizontally'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 281 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 282 |\u001b[39m\n \u001b[90m 283 |\u001b[39m     test(\u001b[32m`${arm}-08 Small phone 320px: header fits`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m info) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 49,
+                            "line": 280
+                          },
+                          "message": "Error: page scrolls horizontally\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m393\u001b[39m\nReceived:    \u001b[31m399\u001b[39m\n\n  278 |       expect(m.overlap).toBe(false);\n  279 |       expect(m.navRight, 'nav runs past the viewport edge').toBeLessThanOrEqual(m.vw);\n> 280 |       expect(m.sw, 'page scrolls horizontally').toBeLessThanOrEqual(m.vw);\n      |                                                 ^\n  281 |     });\n  282 |\n  283 |     test(`${arm}-08 Small phone 320px: header fits`, async ({ page }, info) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:280:49"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:47.603Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":392,\"vw\":393,\"sw\":399,\"innerW\":399}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-45dd0-verlap-no-horizontal-scroll-Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 49,
+                        "line": 280
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-b17473ca9b3d59d9d0a6",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 272,
+              "column": 5
+            },
+            {
+              "title": "V4-08 Small phone 320px: header fits",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"navRight\":344,\"vw\":320,\"sw\":351,\"innerW\":351}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4778,
+                      "error": {
+                        "message": "Error: nav overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m344\u001b[39m",
+                        "stack": "Error: nav overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m344\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:290:52",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 52,
+                          "line": 290
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 288 |\u001b[39m       note(\u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ rows\u001b[33m:\u001b[39m m\u001b[33m.\u001b[39mrows\u001b[33m,\u001b[39m navRight\u001b[33m:\u001b[39m m\u001b[33m.\u001b[39mnavRight\u001b[33m,\u001b[39m vw\u001b[33m:\u001b[39m m\u001b[33m.\u001b[39mvw\u001b[33m,\u001b[39m sw\u001b[33m:\u001b[39m m\u001b[33m.\u001b[39msw\u001b[33m,\u001b[39m innerW\u001b[33m:\u001b[39m m\u001b[33m.\u001b[39minnerW }))\u001b[33m;\u001b[39m\n \u001b[90m 289 |\u001b[39m       \u001b[36mawait\u001b[39m shot(page\u001b[33m,\u001b[39m info\u001b[33m,\u001b[39m \u001b[32m`${arm}-08-320`\u001b[39m\u001b[33m,\u001b[39m topClip(page\u001b[33m,\u001b[39m \u001b[35m160\u001b[39m))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 290 |\u001b[39m       expect(m\u001b[33m.\u001b[39mnavRight\u001b[33m,\u001b[39m \u001b[32m'nav overflows at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 291 |\u001b[39m       expect(m\u001b[33m.\u001b[39msw\u001b[33m,\u001b[39m \u001b[32m'horizontal scroll at 320px'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(m\u001b[33m.\u001b[39mvw)\u001b[33m;\u001b[39m\n \u001b[90m 292 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 293 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 52,
+                            "line": 290
+                          },
+                          "message": "Error: nav overflows at 320px\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m320\u001b[39m\nReceived:    \u001b[31m344\u001b[39m\n\n  288 |       note(JSON.stringify({ rows: m.rows, navRight: m.navRight, vw: m.vw, sw: m.sw, innerW: m.innerW }));\n  289 |       await shot(page, info, `${arm}-08-320`, topClip(page, 160));\n> 290 |       expect(m.navRight, 'nav overflows at 320px').toBeLessThanOrEqual(m.vw);\n      |                                                    ^\n  291 |       expect(m.sw, 'horizontal scroll at 320px').toBeLessThanOrEqual(m.vw);\n  292 |     });\n  293 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:290:52"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:26:55.938Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"navRight\":344,\"vw\":320,\"sw\":351,\"innerW\":351}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-8d417-all-phone-320px-header-fits-Mobile-Chrome-Pixel-5-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 52,
+                        "line": 290
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-41165c2de07585580c6b",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 283,
+              "column": 5
+            },
+            {
+              "title": "V4-11 Small laptop / iPad landscape 1024 + 1080px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "desktop projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 295,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 180,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:27:03.152Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "desktop projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 295,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-686d6a62fea8d046e7e4",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 294,
+              "column": 5
+            },
+            {
+              "title": "V4-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15024,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:27:03.544Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/home/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/comparison/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]},{\"p\":\"/compare/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0,\"errText\":[]}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-8e8e40dfe34e6301a1a5",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 308,
+              "column": 5
+            },
+            {
+              "title": "V4-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Chrome (Pixel 5)",
+                  "projectName": "Mobile Chrome (Pixel 5)",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6168,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T13:27:18.605Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-144e490159b6531b1c81",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 328,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T13:20:44.799Z",
+    "duration": 401864.755,
+    "expected": 44,
+    "skipped": 5,
+    "unexpected": 9,
+    "flaky": 0
+  }
+}

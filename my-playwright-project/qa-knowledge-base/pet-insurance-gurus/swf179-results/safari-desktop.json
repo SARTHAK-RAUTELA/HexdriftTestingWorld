@@ -1,0 +1,2436 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\swf179.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Chrome Desktop",
+        "name": "Chrome Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Safari Desktop",
+        "name": "Safari Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome (Pixel 5)",
+        "name": "Mobile Chrome (Pixel 5)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari (iPhone 12)",
+        "name": "Mobile Safari (iPhone 12)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/pet-insurance-gurus/swf179-results/safari-desktop.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "swf179-donation-matching-v2.spec.js",
+      "file": "swf179-donation-matching-v2.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Control",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "Control-01 Header: Contact hidden, \"Donate\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":null,\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9126,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:14:20.886Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1071,\"r\":1130,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":null,\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-72124d17ceea4887f38d",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "Control-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6760,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:14:33.787Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-bb2c4feaf172483e3e0f",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 169,
+              "column": 5
+            },
+            {
+              "title": "Control-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5937,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:14:40.584Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2b374873436a8c47c26e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 208,
+              "column": 5
+            },
+            {
+              "title": "Control-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10116,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:14:46.564Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-e75eb84ebef31d564d91",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 222,
+              "column": 5
+            },
+            {
+              "title": "Control-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9389,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:14:56.706Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-54abf09774b41a3b4744",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 244,
+              "column": 5
+            },
+            {
+              "title": "Control-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5691,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:15:06.122Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-3456d579c830b8905778",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 263,
+              "column": 5
+            },
+            {
+              "title": "Control-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 275,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 239,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:15:11.835Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 275,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-f4275aae05d49c9cac08",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 274,
+              "column": 5
+            },
+            {
+              "title": "Control-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 24262,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:15:12.116Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":false,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-888179f9ea6ccd5b288f",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 285,
+              "column": 5
+            },
+            {
+              "title": "Control-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7110,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:15:36.415Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c235c01697a7590cc6ec",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 305,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V1",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V1-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1054,\"r\":1113,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5836,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:15:43.552Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1054,\"r\":1113,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-36e5f029027400a5c31c",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V1-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6734,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:15:49.408Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a714a7e7c89e6fb69de3",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 157,
+              "column": 7
+            },
+            {
+              "title": "V1-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6716,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:15:56.168Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-b17f7e68b585804bf561",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 169,
+              "column": 5
+            },
+            {
+              "title": "V1-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7686,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:16:02.911Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c8f11b44a6b6696acf88",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 208,
+              "column": 5
+            },
+            {
+              "title": "V1-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9521,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:16:10.619Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a9b36c981e679f1eb9b1",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 222,
+              "column": 5
+            },
+            {
+              "title": "V1-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9455,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:16:20.162Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a910ff3df7b388a11be2",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 244,
+              "column": 5
+            },
+            {
+              "title": "V1-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7246,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:16:29.641Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-5e1c0a93a96ba82918ce",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 263,
+              "column": 5
+            },
+            {
+              "title": "V1-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 275,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 194,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:16:36.913Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 275,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-f4647beef8564418689e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 274,
+              "column": 5
+            },
+            {
+              "title": "V1-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22673,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:16:37.126Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-5202cb54b273be1673cf",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 285,
+              "column": 5
+            },
+            {
+              "title": "V1-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7867,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:16:59.818Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-b8d94e5e3d7072123829",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 305,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V2",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V2-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1054,\"r\":1113,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7049,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:17:07.730Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1054,\"r\":1113,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-511da0810b2437f96aea",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V2-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5829,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:17:14.818Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d141be2fe4a38c6c6806",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 157,
+              "column": 7
+            },
+            {
+              "title": "V2-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6675,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:17:20.661Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-24db06bd4dbb690aee48",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 169,
+              "column": 5
+            },
+            {
+              "title": "V2-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7188,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:17:27.378Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-9e551b99c052299e37ed",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 208,
+              "column": 5
+            },
+            {
+              "title": "V2-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9368,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:17:34.598Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2fa09b46f168ad162ba1",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 222,
+              "column": 5
+            },
+            {
+              "title": "V2-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":836,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":224,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10159,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:17:43.990Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":836,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":224,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-e896c149fadcc63f9eef",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 244,
+              "column": 5
+            },
+            {
+              "title": "V2-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7470,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:17:54.167Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c8c2ceef23f96166838e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 263,
+              "column": 5
+            },
+            {
+              "title": "V2-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 275,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 230,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:18:01.676Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 275,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-99b93b0180c35b58a0f1",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 274,
+              "column": 5
+            },
+            {
+              "title": "V2-09 All target URLs render the arm",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":1},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 22593,
+                      "error": {
+                        "message": "Error: /\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+                        "stack": "Error: /\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:301:31",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                          "column": 31,
+                          "line": 301
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 299 |\u001b[39m         expect(o\u001b[33m.\u001b[39mhero\u001b[33m,\u001b[39m o\u001b[33m.\u001b[39mp)\u001b[33m.\u001b[39mtoBe(cfg\u001b[33m.\u001b[39mhero \u001b[33m===\u001b[39m \u001b[32m'base'\u001b[39m \u001b[33m?\u001b[39m \u001b[33mHERO_BASE\u001b[39m \u001b[33m:\u001b[39m \u001b[33mHERO_PLUS\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 300 |\u001b[39m         expect(o\u001b[33m.\u001b[39mfirst\u001b[33m,\u001b[39m o\u001b[33m.\u001b[39mp)\u001b[33m.\u001b[39mtoBe(\u001b[33mQUESTION\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 301 |\u001b[39m         expect(o\u001b[33m.\u001b[39merrors\u001b[33m,\u001b[39m o\u001b[33m.\u001b[39mp)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 302 |\u001b[39m       }\n \u001b[90m 303 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 304 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "column": 31,
+                            "line": 301
+                          },
+                          "message": "Error: /\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\n\n  299 |         expect(o.hero, o.p).toBe(cfg.hero === 'base' ? HERO_BASE : HERO_PLUS);\n  300 |         expect(o.first, o.p).toBe(QUESTION);\n> 301 |         expect(o.errors, o.p).toBe(0);\n      |                               ^\n  302 |       }\n  303 |     });\n  304 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js:301:31"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:18:01.924Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":1},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\swf179-donation-matching-v-4b77f--target-URLs-render-the-arm-Safari-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "column": 31,
+                        "line": 301
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-38e15f5e3b8400397343",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 285,
+              "column": 5
+            },
+            {
+              "title": "V2-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10201,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:18:25.639Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-1968270bd4ae49e93e67",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 305,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V3",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V3-01 Header: Contact hidden, \"Donate ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1054,\"r\":1113,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7820,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:18:35.959Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | Donate · {\"text\":{\"l\":1054,\"r\":1113,\"t\":62,\"b\":81,\"w\":59,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-58a9c3643b41ed4469ad",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V3-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"underline\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"heroHeart\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7793,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:18:43.802Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"underline\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}],\"heroHeart\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-6b197bc75e945cfdd5e5",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 157,
+              "column": 7
+            },
+            {
+              "title": "V3-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":{\"l\":463,\"r\":618,\"t\":321,\"b\":342,\"w\":155,\"h\":21},\"underline\":{\"l\":463,\"r\":618,\"t\":340,\"b\":347,\"w\":155,\"h\":7},\"heroHeart\":{\"l\":620,\"r\":638,\"t\":316,\"b\":331,\"w\":18,\"h\":15},\"matchText\":{\"l\":463,\"r\":618,\"t\":323,\"b\":341,\"w\":155,\"h\":18}}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7563,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:18:51.616Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased, plus match your donations\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"match\":{\"l\":463,\"r\":618,\"t\":321,\"b\":342,\"w\":155,\"h\":21},\"underline\":{\"l\":463,\"r\":618,\"t\":340,\"b\":347,\"w\":155,\"h\":7},\"heroHeart\":{\"l\":620,\"r\":638,\"t\":316,\"b\":331,\"w\":18,\"h\":15},\"matchText\":{\"l\":463,\"r\":618,\"t\":323,\"b\":341,\"w\":155,\"h\":18}}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-e3da1b08a9ad77bd3b13",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 169,
+              "column": 5
+            },
+            {
+              "title": "V3-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7230,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:18:59.204Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-d97049a96c1b74f11812",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 208,
+              "column": 5
+            },
+            {
+              "title": "V3-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9913,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:19:06.468Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-2aaac58a387c7dc3d7a0",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 222,
+              "column": 5
+            },
+            {
+              "title": "V3-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10107,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:19:16.414Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":453,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-69aaae115f14e61e33cf",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 244,
+              "column": 5
+            },
+            {
+              "title": "V3-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7503,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:19:26.552Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-155ba517715bcbca3978",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 263,
+              "column": 5
+            },
+            {
+              "title": "V3-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 275,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 266,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:19:34.121Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 275,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-150ed706e4e137c72d46",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 274,
+              "column": 5
+            },
+            {
+              "title": "V3-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 23809,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:19:34.462Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"Donate\",\"heart\":true,\"hero\":\"We donate for every policy purchased, plus match your donations\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-3ba378817d9a027aba5a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 285,
+              "column": 5
+            },
+            {
+              "title": "V3-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8637,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:19:58.308Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-e9c2d7ef51acfafe404d",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 305,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V4",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V4-01 Header: Contact hidden, \"We Give Back ♥\" last nav item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "Nav: Vet Approved | How We Rank | About | We Give Back · {\"text\":{\"l\":1003,\"r\":1113,\"t\":62,\"b\":81,\"w\":110,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                    },
+                    {
+                      "type": "note",
+                      "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6802,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:20:06.987Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "Nav: Vet Approved | How We Rank | About | We Give Back · {\"text\":{\"l\":1003,\"r\":1113,\"t\":62,\"b\":81,\"w\":110,\"h\":19},\"heart\":{\"l\":1118,\"r\":1130,\"t\":66,\"b\":77,\"w\":12,\"h\":11},\"liStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"},\"sibStyle\":{\"fs\":\"16px\",\"fw\":\"400\",\"c\":\"rgb(0, 0, 0)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"24px\"}}"
+                        },
+                        {
+                          "type": "note",
+                          "description": "heart gap after text 5px, vertical centre diff 0px, size 12x11"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c68f370481f35bbb0db5",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 125,
+              "column": 5
+            },
+            {
+              "title": "V4-02 Decorations are red",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6203,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:20:13.839Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"nav\":[{\"hex\":\"#D44352\",\"r\":212,\"g\":67,\"b\":82}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-af7651552e982da822f6",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 157,
+              "column": 7
+            },
+            {
+              "title": "V4-03 Hero donation copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8455,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:20:20.072Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"heroText\":\"We donate for every policy purchased\",\"heroStyle\":{\"fs\":\"14px\",\"fw\":\"400\",\"c\":\"rgba(0, 0, 0, 0.5)\",\"ff\":\"Montserrat, arial, sans-serif\",\"lh\":\"21px\"},\"addStyle\":null,\"match\":null,\"underline\":null,\"heroHeart\":null,\"matchText\":null}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-9adf9fd0d0f6e300c11f",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 169,
+              "column": 5
+            },
+            {
+              "title": "V4-04 Donation FAQ first, exact copy, collapsed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7612,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:20:28.574Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "First 3 FAQs: We donate to animal welfare charities and match your gifts | Vets love pet insurance | Listings are 100% independent"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-879631ce9398e376e09d",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 208,
+              "column": 5
+            },
+            {
+              "title": "V4-05 Nav link scrolls to + opens the FAQ; goals 100038615 + 100038616",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9076,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:20:36.231Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":136,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038615,100038616"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-a4df91f7abd2ed4fd27a",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 222,
+              "column": 5
+            },
+            {
+              "title": "V4-06 Manual FAQ open fires 100038616; native FAQ closes it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":836,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":224,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9973,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:20:45.334Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "open {\"active\":true,\"aria\":\"true\",\"bodyVisible\":true,\"hdrTop\":836,\"vh\":900,\"titleColor\":\"rgb(2, 114, 228)\",\"openTitles\":[\"We donate to animal welfare charities and match your gifts\"]} goals=100038616 · after native {\"active\":false,\"aria\":\"false\",\"bodyVisible\":false,\"hdrTop\":224,\"vh\":900,\"titleColor\":\"rgb(0, 0, 0)\",\"openTitles\":[\"Listings are 100% independent\"]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-14ee489f3615d9657e19",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 244,
+              "column": 5
+            },
+            {
+              "title": "V4-07 Header layout: one row, no overlap, no horizontal scroll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7417,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:20:55.331Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "{\"rows\":1,\"overlap\":false,\"navRight\":1130,\"vw\":1440,\"sw\":1440,\"innerW\":1440}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-ae86d6c89055492af9ed",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 263,
+              "column": 5
+            },
+            {
+              "title": "V4-08 Small phone 320px: header fits",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "mobile projects only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                        "line": 275,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 187,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:21:02.775Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "mobile projects only",
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\swf179-donation-matching-v2.spec.js",
+                            "line": 275,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-c03e1705a1f3bbc89914",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 274,
+              "column": 5
+            },
+            {
+              "title": "V4-09 All target URLs render the arm",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "[{\"p\":\"/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22130,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:21:02.981Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "[{\"p\":\"/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/home/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/comparison/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0},{\"p\":\"/compare/\",\"last\":\"We Give Back\",\"heart\":true,\"hero\":\"We donate for every policy purchased\",\"first\":\"We donate to animal welfare charities and match your gifts\",\"errors\":0}]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-10bdcf8004d2b474869e",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 285,
+              "column": 5
+            },
+            {
+              "title": "V4-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Safari Desktop",
+                  "projectName": "Safari Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8585,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:21:25.133Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-83a2e9b94256a637f0c1",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 305,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T06:14:18.818Z",
+    "duration": 435030.19499999995,
+    "expected": 43,
+    "skipped": 5,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

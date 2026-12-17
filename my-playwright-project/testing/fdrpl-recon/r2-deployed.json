@@ -1,0 +1,7 @@
+{
+ "body": "tt_global FD-Remove-Pro-List",
+ "styles": [
+  "/* FD Remove Pro List - V1 (dWeb + mWeb) */\nhtml body.FD-Remove-Pro-List #pro_list_header,\nhtml body.FD-Remove-Pro-List [class*=\"pro-list-results-front-door_root\"],\nhtml body.FD-Remove-Pro-List [class*=\"pro-list-results-front-door_loadMoreSection\"] {\n    display: none !important;\n}\n\n/* BUG-01: keep H1 / breadcrumbs / intro (ir-header_mainHeader) visible.\n   Only hide the \"Top pros\" heading/sort row and the pro list with filters. */\nhtml body.FD-Remove-Pro-List .flex-column [class*='ir-header_mainHeader'] + div,\nhtml body.FD-Remove-Pro-List .flex-column [class*='cobalt-ir-landing-page_proListWithFilters'] {\n    display: none;\n}\n\n/* BUG-02: no margin on hero-header_heroHeaderHeight (it shrank the photo hero and added a grey band).\n   No extra spacing needed: ir-header_mainHeader is visible again and its own\n   margin-top (40px desktop / 24px mobile) gives the same gap below the hero as control. */"
+ ],
+ "scripts": []
+}

@@ -1,0 +1,2093 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\fdrpl.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Chrome Desktop",
+        "name": "Chrome Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/fdrpl-remove-pro-list\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Edge Desktop",
+        "name": "Edge Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/fdrpl-remove-pro-list\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Firefox Desktop",
+        "name": "Firefox Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/fdrpl-remove-pro-list\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Safari Desktop",
+        "name": "Safari Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/fdrpl-remove-pro-list\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome (Pixel 5)",
+        "name": "Mobile Chrome (Pixel 5)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/fdrpl-remove-pro-list\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari (iPhone 12)",
+        "name": "Mobile Safari (iPhone 12)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/fdrpl-remove-pro-list\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/thumbtack/fdrpl-results/edge.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fdrpl-remove-pro-list.spec.js",
+      "file": "fdrpl-remove-pro-list.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "NP np-house-cleaning",
+          "file": "fdrpl-remove-pro-list.spec.js",
+          "line": 86,
+          "column": 8,
+          "specs": [
+            {
+              "title": "np-house-cleaning | Control: Pro List present, no variation class",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":14}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19495,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:14:47.120Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":14}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "np-house-cleaning-control-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-a4766--present-no-variation-class-Edge-Desktop\\attachments\\np-house-cleaning-control-fold-595beffb8d951e39b0c56c90f3c0cd3e40c6acfe.png"
+                        },
+                        {
+                          "name": "np-house-cleaning-control-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-a4766--present-no-variation-class-Edge-Desktop\\attachments\\np-house-cleaning-control-full-8f8cbf75e1e17ae41ad176120ff7bda241ec7cfd.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-55c1ddba8bde4a784155",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 87,
+              "column": 5
+            },
+            {
+              "title": "np-house-cleaning | V1: whole Pro List section removed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17494,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:15:07.760Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "np-house-cleaning-v1-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-59760-le-Pro-List-section-removed-Edge-Desktop\\attachments\\np-house-cleaning-v1-fold-6ed717d2c1760edae832b0893c2f5f4f564309cd.png"
+                        },
+                        {
+                          "name": "np-house-cleaning-v1-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-59760-le-Pro-List-section-removed-Edge-Desktop\\attachments\\np-house-cleaning-v1-full-154860ff71df1679d9bd73f88c9ca99cc72b0c52.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-dffbc11030744113819e",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 99,
+              "column": 5
+            },
+            {
+              "title": "np-house-cleaning | V1: hero search unchanged vs control",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "hero",
+                      "description": "{\"control\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}],\"v1\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30051,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:15:25.514Z",
+                      "annotations": [
+                        {
+                          "type": "hero",
+                          "description": "{\"control\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}],\"v1\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-2bad5f924f874b478873",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 117,
+              "column": 5
+            },
+            {
+              "title": "np-house-cleaning | V1: next module moves up with normal spacing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "gap",
+                      "description": "hero bottom 478 → \"Check out some related services\" @558 = 80px"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16752,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:15:55.692Z",
+                      "annotations": [
+                        {
+                          "type": "gap",
+                          "description": "hero bottom 478 → \"Check out some related services\" @558 = 80px"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "np-house-cleaning-v1-hero-seam",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-b3eaa-oves-up-with-normal-spacing-Edge-Desktop\\attachments\\np-house-cleaning-v1-hero-seam-70903d0df4ffa45456d329504c5b07550f3729ad.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-56aa543a1235ce42ec6a",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 127,
+              "column": 5
+            },
+            {
+              "title": "np-house-cleaning | V1: rest of page unchanged — same modules, same order",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "headings",
+                      "description": "{\"control\":[\"H2:Check out # house cleaners in your area\",\"H1:House cleaners near you\",\"H2:Top pros for your project\",\"H2:FAQs\",\"H3:How do I ensure I'm hiring a good and legitimate house clean\",\"H3:How much is a professional house cleaning service?\",\"H3:What are the different types of services house cleaners typi\",\"H3:How long should it take a professional to clean my home?\",\"H3:What can I expect when I hire a professional to clean my hom\",\"H3:Why should I hire a professional house cleaner?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for House Cleaning\"],\"v1\":[\"H2:Check out # house cleaners in your area\",\"H2:FAQs\",\"H3:How do I ensure I'm hiring a good and legitimate house clean\",\"H3:How much is a professional house cleaning service?\",\"H3:What are the different types of services house cleaners typi\",\"H3:How long should it take a professional to clean my home?\",\"H3:What can I expect when I hire a professional to clean my hom\",\"H3:Why should I hire a professional house cleaner?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for House Cleaning\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 29952,
+                      "error": {
+                        "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # house cleaners in your area\",\u001b[22m\n\u001b[32m-   \"H1:House cleaners near you\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:How do I ensure I'm hiring a good and legitimate house clean\",\u001b[22m\n\u001b[2m    \"H3:How much is a professional house cleaning service?\",\u001b[22m\n\u001b[2m    \"H3:What are the different types of services house cleaners typi\",\u001b[22m\n\u001b[2m    \"H3:How long should it take a professional to clean my home?\",\u001b[22m",
+                        "stack": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # house cleaners in your area\",\u001b[22m\n\u001b[32m-   \"H1:House cleaners near you\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:How do I ensure I'm hiring a good and legitimate house clean\",\u001b[22m\n\u001b[2m    \"H3:How much is a professional house cleaning service?\",\u001b[22m\n\u001b[2m    \"H3:What are the different types of services house cleaners typi\",\u001b[22m\n\u001b[2m    \"H3:How long should it take a professional to clean my home?\",\u001b[22m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 63,
+                          "line": 145
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 143 |\u001b[39m       \u001b[36mconst\u001b[39m expected \u001b[33m=\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m.\u001b[39mfilter(h \u001b[33m=>\u001b[39m \u001b[33m!\u001b[39m\u001b[35m/Top pros for your project|Get quotes from your top/i\u001b[39m\u001b[33m.\u001b[39mtest(h))\u001b[33m;\u001b[39m\n \u001b[90m 144 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'headings'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ control\u001b[33m:\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m v1\u001b[33m:\u001b[39m v\u001b[33m.\u001b[39mheads }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m \u001b[32m'V1 headings = control minus Pro List'\u001b[39m)\u001b[33m.\u001b[39mtoEqual(expected)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m\n \u001b[90m 148 |\u001b[39m     test(\u001b[32m`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m ti) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 63,
+                            "line": 145
+                          },
+                          "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # house cleaners in your area\",\u001b[22m\n\u001b[32m-   \"H1:House cleaners near you\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:How do I ensure I'm hiring a good and legitimate house clean\",\u001b[22m\n\u001b[2m    \"H3:How much is a professional house cleaning service?\",\u001b[22m\n\u001b[2m    \"H3:What are the different types of services house cleaners typi\",\u001b[22m\n\u001b[2m    \"H3:How long should it take a professional to clean my home?\",\u001b[22m\n\n  143 |       const expected = c.heads.filter(h => !/Top pros for your project|Get quotes from your top/i.test(h));\n  144 |       ti.annotations.push({ type: 'headings', description: JSON.stringify({ control: c.heads, v1: v.heads }) });\n> 145 |       expect(v.heads, 'V1 headings = control minus Pro List').toEqual(expected);\n      |                                                               ^\n  146 |     });\n  147 |\n  148 |     test(`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:16:12.658Z",
+                      "annotations": [
+                        {
+                          "type": "headings",
+                          "description": "{\"control\":[\"H2:Check out # house cleaners in your area\",\"H1:House cleaners near you\",\"H2:Top pros for your project\",\"H2:FAQs\",\"H3:How do I ensure I'm hiring a good and legitimate house clean\",\"H3:How much is a professional house cleaning service?\",\"H3:What are the different types of services house cleaners typi\",\"H3:How long should it take a professional to clean my home?\",\"H3:What can I expect when I hire a professional to clean my hom\",\"H3:Why should I hire a professional house cleaner?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for House Cleaning\"],\"v1\":[\"H2:Check out # house cleaners in your area\",\"H2:FAQs\",\"H3:How do I ensure I'm hiring a good and legitimate house clean\",\"H3:How much is a professional house cleaning service?\",\"H3:What are the different types of services house cleaners typi\",\"H3:How long should it take a professional to clean my home?\",\"H3:What can I expect when I hire a professional to clean my hom\",\"H3:Why should I hire a professional house cleaner?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for House Cleaning\"]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-50bfb-d-—-same-modules-same-order-Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 63,
+                        "line": 145
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-a00d2a905f111787bd3a",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 140,
+              "column": 5
+            },
+            {
+              "title": "np-house-cleaning | V1: H1 + breadcrumbs stay visible (not part of Pro List)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "seo",
+                      "description": "{\"h1Visible\":false,\"h1\":\"House cleaners near you\",\"crumbsVisible\":false,\"crumbCount\":3}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15472,
+                      "error": {
+                        "message": "Error: page H1 \"House cleaners near you\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: page H1 \"House cleaners near you\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 65,
+                          "line": 152
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 150 |\u001b[39m       \u001b[36mconst\u001b[39m s \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'seo'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ h1Visible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m h1\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Text\u001b[33m,\u001b[39m crumbsVisible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m crumbCount\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbCount }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m \u001b[32m`page H1 \"${s.h1Text}\" visible`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m \u001b[32m'breadcrumbs visible'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 65,
+                            "line": 152
+                          },
+                          "message": "Error: page H1 \"House cleaners near you\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  150 |       const s = await state(page);\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n> 152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n      |                                                                 ^\n  153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n  154 |     });\n  155 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 59,
+                            "line": 153
+                          },
+                          "message": "Error: breadcrumbs visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n  152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n> 153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n      |                                                           ^\n  154 |     });\n  155 |\n  156 |     test(`${pg.key} | V1: no overflow, no broken anchors, no JS errors`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:153:59"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:16:52.858Z",
+                      "annotations": [
+                        {
+                          "type": "seo",
+                          "description": "{\"h1Visible\":false,\"h1\":\"House cleaners near you\",\"crumbsVisible\":false,\"crumbCount\":3}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-693a2-sible-not-part-of-Pro-List--Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 65,
+                        "line": 152
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-414072b6341438ce807b",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 148,
+              "column": 5
+            },
+            {
+              "title": "np-house-cleaning | V1: no overflow, no broken anchors, no JS errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "misc",
+                      "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16797,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:17:26.372Z",
+                      "annotations": [
+                        {
+                          "type": "misc",
+                          "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-5f68cb61b2a80d8e32ab",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 156,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "NP np-home-organizers",
+          "file": "fdrpl-remove-pro-list.spec.js",
+          "line": 86,
+          "column": 8,
+          "specs": [
+            {
+              "title": "np-home-organizers | Control: Pro List present, no variation class",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":10}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17158,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:17:44.593Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":10}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "np-home-organizers-control-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-13675--present-no-variation-class-Edge-Desktop\\attachments\\np-home-organizers-control-fold-9e88eefb4be85dc3351e3eeca3ca10625771072c.png"
+                        },
+                        {
+                          "name": "np-home-organizers-control-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-13675--present-no-variation-class-Edge-Desktop\\attachments\\np-home-organizers-control-full-68671276dfaac3d4a66841d98424a8670d031bf6.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-7a98e6a0e0c5fa7266c7",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 87,
+              "column": 5
+            },
+            {
+              "title": "np-home-organizers | V1: whole Pro List section removed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15424,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:18:02.026Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "np-home-organizers-v1-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-1eff5-le-Pro-List-section-removed-Edge-Desktop\\attachments\\np-home-organizers-v1-fold-f2fc28b7895f41f65d85e829f09b9db5530ee28d.png"
+                        },
+                        {
+                          "name": "np-home-organizers-v1-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-1eff5-le-Pro-List-section-removed-Edge-Desktop\\attachments\\np-home-organizers-v1-full-fee5ac90408a2897295f1a806244caaeb01c5fac.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-ef047cc341ef2dbaa16d",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 99,
+              "column": 5
+            },
+            {
+              "title": "np-home-organizers | V1: hero search unchanged vs control",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "hero",
+                      "description": "{\"control\":[\"Check out # home organizers in your area\",{\"top\":121.609375,\"bottom\":498.390625,\"h\":376.78125}],\"v1\":[\"Check out # home organizers in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 33100,
+                      "error": {
+                        "message": "Error: hero top unchanged\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2\u001b[39m\nReceived:    \u001b[31m41.1875\u001b[39m",
+                        "stack": "Error: hero top unchanged\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2\u001b[39m\nReceived:    \u001b[31m41.1875\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:123:71",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 71,
+                          "line": 123
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 121 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheroBtn\u001b[33m,\u001b[39m \u001b[32m'\"Find a pro\" visible'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 122 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheroTitle)\u001b[33m.\u001b[39mtoBe(c\u001b[33m.\u001b[39mheroTitle)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 123 |\u001b[39m       expect(\u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(v\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mtop \u001b[33m-\u001b[39m c\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mtop)\u001b[33m,\u001b[39m \u001b[32m'hero top unchanged'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 124 |\u001b[39m       expect(\u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(v\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mh \u001b[33m-\u001b[39m c\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mh)\u001b[33m,\u001b[39m \u001b[32m'hero height unchanged'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 125 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 126 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 71,
+                            "line": 123
+                          },
+                          "message": "Error: hero top unchanged\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2\u001b[39m\nReceived:    \u001b[31m41.1875\u001b[39m\n\n  121 |       expect(v.heroBtn, '\"Find a pro\" visible').toBe(true);\n  122 |       expect(v.heroTitle).toBe(c.heroTitle);\n> 123 |       expect(Math.abs(v.hero.top - c.hero.top), 'hero top unchanged').toBeLessThanOrEqual(2);\n      |                                                                       ^\n  124 |       expect(Math.abs(v.hero.h - c.hero.h), 'hero height unchanged').toBeLessThanOrEqual(2);\n  125 |     });\n  126 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:123:71"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:18:17.571Z",
+                      "annotations": [
+                        {
+                          "type": "hero",
+                          "description": "{\"control\":[\"Check out # home organizers in your area\",{\"top\":121.609375,\"bottom\":498.390625,\"h\":376.78125}],\"v1\":[\"Check out # home organizers in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-b49f8-search-unchanged-vs-control-Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 71,
+                        "line": 123
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-cee19dce2aa432fde7d1",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 117,
+              "column": 5
+            },
+            {
+              "title": "np-home-organizers | V1: next module moves up with normal spacing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "gap",
+                      "description": "hero bottom 457 → \"Check out some related services\" @558 = 101px"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16314,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:19:45.703Z",
+                      "annotations": [
+                        {
+                          "type": "gap",
+                          "description": "hero bottom 457 → \"Check out some related services\" @558 = 101px"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "np-home-organizers-v1-hero-seam",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-df40e-oves-up-with-normal-spacing-Edge-Desktop\\attachments\\np-home-organizers-v1-hero-seam-423b36fbfe8ed582de4d31f9e1f2dbe389568280.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-6e3de9505f0a80ac55b6",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 127,
+              "column": 5
+            },
+            {
+              "title": "np-home-organizers | V1: rest of page unchanged — same modules, same order",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "headings",
+                      "description": "{\"control\":[\"H2:Check out # home organizers in your area\",\"H1:Home organizers near you\",\"H2:Top pros for your project\",\"H2:FAQs\",\"H3:What is a professional home organizer, and what do they do?\",\"H3:How do I choose the best home organizer?\",\"H3:How much does a professional home organizer cost?\",\"H3:Is hiring a professional organizer worth the cost?\",\"H3:Should I tip a home organizer?\",\"H3:Do professional organizers also clean your home?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for Home Organizers\"],\"v1\":[\"H2:Check out # home organizers in your area\",\"H2:FAQs\",\"H3:What is a professional home organizer, and what do they do?\",\"H3:How do I choose the best home organizer?\",\"H3:How much does a professional home organizer cost?\",\"H3:Is hiring a professional organizer worth the cost?\",\"H3:Should I tip a home organizer?\",\"H3:Do professional organizers also clean your home?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for Home Organizers\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 30906,
+                      "error": {
+                        "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # home organizers in your area\",\u001b[22m\n\u001b[32m-   \"H1:Home organizers near you\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:What is a professional home organizer, and what do they do?\",\u001b[22m\n\u001b[2m    \"H3:How do I choose the best home organizer?\",\u001b[22m\n\u001b[2m    \"H3:How much does a professional home organizer cost?\",\u001b[22m\n\u001b[2m    \"H3:Is hiring a professional organizer worth the cost?\",\u001b[22m",
+                        "stack": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # home organizers in your area\",\u001b[22m\n\u001b[32m-   \"H1:Home organizers near you\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:What is a professional home organizer, and what do they do?\",\u001b[22m\n\u001b[2m    \"H3:How do I choose the best home organizer?\",\u001b[22m\n\u001b[2m    \"H3:How much does a professional home organizer cost?\",\u001b[22m\n\u001b[2m    \"H3:Is hiring a professional organizer worth the cost?\",\u001b[22m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 63,
+                          "line": 145
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 143 |\u001b[39m       \u001b[36mconst\u001b[39m expected \u001b[33m=\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m.\u001b[39mfilter(h \u001b[33m=>\u001b[39m \u001b[33m!\u001b[39m\u001b[35m/Top pros for your project|Get quotes from your top/i\u001b[39m\u001b[33m.\u001b[39mtest(h))\u001b[33m;\u001b[39m\n \u001b[90m 144 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'headings'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ control\u001b[33m:\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m v1\u001b[33m:\u001b[39m v\u001b[33m.\u001b[39mheads }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m \u001b[32m'V1 headings = control minus Pro List'\u001b[39m)\u001b[33m.\u001b[39mtoEqual(expected)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m\n \u001b[90m 148 |\u001b[39m     test(\u001b[32m`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m ti) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 63,
+                            "line": 145
+                          },
+                          "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # home organizers in your area\",\u001b[22m\n\u001b[32m-   \"H1:Home organizers near you\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:What is a professional home organizer, and what do they do?\",\u001b[22m\n\u001b[2m    \"H3:How do I choose the best home organizer?\",\u001b[22m\n\u001b[2m    \"H3:How much does a professional home organizer cost?\",\u001b[22m\n\u001b[2m    \"H3:Is hiring a professional organizer worth the cost?\",\u001b[22m\n\n  143 |       const expected = c.heads.filter(h => !/Top pros for your project|Get quotes from your top/i.test(h));\n  144 |       ti.annotations.push({ type: 'headings', description: JSON.stringify({ control: c.heads, v1: v.heads }) });\n> 145 |       expect(v.heads, 'V1 headings = control minus Pro List').toEqual(expected);\n      |                                                               ^\n  146 |     });\n  147 |\n  148 |     test(`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:20:02.548Z",
+                      "annotations": [
+                        {
+                          "type": "headings",
+                          "description": "{\"control\":[\"H2:Check out # home organizers in your area\",\"H1:Home organizers near you\",\"H2:Top pros for your project\",\"H2:FAQs\",\"H3:What is a professional home organizer, and what do they do?\",\"H3:How do I choose the best home organizer?\",\"H3:How much does a professional home organizer cost?\",\"H3:Is hiring a professional organizer worth the cost?\",\"H3:Should I tip a home organizer?\",\"H3:Do professional organizers also clean your home?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for Home Organizers\"],\"v1\":[\"H2:Check out # home organizers in your area\",\"H2:FAQs\",\"H3:What is a professional home organizer, and what do they do?\",\"H3:How do I choose the best home organizer?\",\"H3:How much does a professional home organizer cost?\",\"H3:Is hiring a professional organizer worth the cost?\",\"H3:Should I tip a home organizer?\",\"H3:Do professional organizers also clean your home?\",\"H3:Related cost information\",\"H3:You might also like\",\"H3:Trending on Thumbtack\",\"H3:Popular cities for Home Organizers\"]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-fa3db-d-—-same-modules-same-order-Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 63,
+                        "line": 145
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-1931aef14730b87fcc94",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 140,
+              "column": 5
+            },
+            {
+              "title": "np-home-organizers | V1: H1 + breadcrumbs stay visible (not part of Pro List)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "seo",
+                      "description": "{\"h1Visible\":false,\"h1\":\"Home organizers near you\",\"crumbsVisible\":false,\"crumbCount\":4}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15838,
+                      "error": {
+                        "message": "Error: page H1 \"Home organizers near you\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: page H1 \"Home organizers near you\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 65,
+                          "line": 152
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 150 |\u001b[39m       \u001b[36mconst\u001b[39m s \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'seo'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ h1Visible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m h1\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Text\u001b[33m,\u001b[39m crumbsVisible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m crumbCount\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbCount }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m \u001b[32m`page H1 \"${s.h1Text}\" visible`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m \u001b[32m'breadcrumbs visible'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 65,
+                            "line": 152
+                          },
+                          "message": "Error: page H1 \"Home organizers near you\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  150 |       const s = await state(page);\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n> 152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n      |                                                                 ^\n  153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n  154 |     });\n  155 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 59,
+                            "line": 153
+                          },
+                          "message": "Error: breadcrumbs visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n  152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n> 153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n      |                                                           ^\n  154 |     });\n  155 |\n  156 |     test(`${pg.key} | V1: no overflow, no broken anchors, no JS errors`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:153:59"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:21:53.338Z",
+                      "annotations": [
+                        {
+                          "type": "seo",
+                          "description": "{\"h1Visible\":false,\"h1\":\"Home organizers near you\",\"crumbsVisible\":false,\"crumbCount\":4}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-NP-n-78835-sible-not-part-of-Pro-List--Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 65,
+                        "line": 152
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-fd271d124a5634bfd850",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 148,
+              "column": 5
+            },
+            {
+              "title": "np-home-organizers | V1: no overflow, no broken anchors, no JS errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "misc",
+                      "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16000,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:22:40.313Z",
+                      "annotations": [
+                        {
+                          "type": "misc",
+                          "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-b0b5537650f7cacceee9",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 156,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "LP lp-alpharetta-resume",
+          "file": "fdrpl-remove-pro-list.spec.js",
+          "line": 86,
+          "column": 8,
+          "specs": [
+            {
+              "title": "lp-alpharetta-resume | Control: Pro List present, no variation class",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":8}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15356,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:22:57.614Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":8}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "lp-alpharetta-resume-control-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-d2947--present-no-variation-class-Edge-Desktop\\attachments\\lp-alpharetta-resume-control-fold-39790b3f2a4508b09f050f5ff214c523b473a835.png"
+                        },
+                        {
+                          "name": "lp-alpharetta-resume-control-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-d2947--present-no-variation-class-Edge-Desktop\\attachments\\lp-alpharetta-resume-control-full-518877c3d90f7e66112a47d7a93bb9a23d190584.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-7653205bc559765c474e",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 87,
+              "column": 5
+            },
+            {
+              "title": "lp-alpharetta-resume | V1: whole Pro List section removed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14881,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:23:13.074Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "lp-alpharetta-resume-v1-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-edf4f-le-Pro-List-section-removed-Edge-Desktop\\attachments\\lp-alpharetta-resume-v1-fold-51b3c59d967829136188a0f27809469d0b7da5c7.png"
+                        },
+                        {
+                          "name": "lp-alpharetta-resume-v1-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-edf4f-le-Pro-List-section-removed-Edge-Desktop\\attachments\\lp-alpharetta-resume-v1-full-a4d81c7e8a16224658d0e085f2013b58b55eccab.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-7505877c7f79ede393c3",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 99,
+              "column": 5
+            },
+            {
+              "title": "lp-alpharetta-resume | V1: hero search unchanged vs control",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "hero",
+                      "description": "{\"control\":[\"Find a resume writer or editor in your area\",{\"top\":60,\"bottom\":560,\"h\":500}],\"v1\":[\"Find a resume writer or editor in your area\",{\"top\":20,\"bottom\":520,\"h\":500}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 28055,
+                      "error": {
+                        "message": "Error: hero top unchanged\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2\u001b[39m\nReceived:    \u001b[31m40\u001b[39m",
+                        "stack": "Error: hero top unchanged\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2\u001b[39m\nReceived:    \u001b[31m40\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:123:71",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 71,
+                          "line": 123
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 121 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheroBtn\u001b[33m,\u001b[39m \u001b[32m'\"Find a pro\" visible'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 122 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheroTitle)\u001b[33m.\u001b[39mtoBe(c\u001b[33m.\u001b[39mheroTitle)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 123 |\u001b[39m       expect(\u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(v\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mtop \u001b[33m-\u001b[39m c\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mtop)\u001b[33m,\u001b[39m \u001b[32m'hero top unchanged'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 124 |\u001b[39m       expect(\u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(v\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mh \u001b[33m-\u001b[39m c\u001b[33m.\u001b[39mhero\u001b[33m.\u001b[39mh)\u001b[33m,\u001b[39m \u001b[32m'hero height unchanged'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 125 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 126 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 71,
+                            "line": 123
+                          },
+                          "message": "Error: hero top unchanged\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2\u001b[39m\nReceived:    \u001b[31m40\u001b[39m\n\n  121 |       expect(v.heroBtn, '\"Find a pro\" visible').toBe(true);\n  122 |       expect(v.heroTitle).toBe(c.heroTitle);\n> 123 |       expect(Math.abs(v.hero.top - c.hero.top), 'hero top unchanged').toBeLessThanOrEqual(2);\n      |                                                                       ^\n  124 |       expect(Math.abs(v.hero.h - c.hero.h), 'hero height unchanged').toBeLessThanOrEqual(2);\n  125 |     });\n  126 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:123:71"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:23:28.019Z",
+                      "annotations": [
+                        {
+                          "type": "hero",
+                          "description": "{\"control\":[\"Find a resume writer or editor in your area\",{\"top\":60,\"bottom\":560,\"h\":500}],\"v1\":[\"Find a resume writer or editor in your area\",{\"top\":20,\"bottom\":520,\"h\":500}]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-d1035-search-unchanged-vs-control-Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 71,
+                        "line": 123
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-d40a8a02a49602413742",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 117,
+              "column": 5
+            },
+            {
+              "title": "lp-alpharetta-resume | V1: next module moves up with normal spacing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "gap",
+                      "description": "hero bottom 520 → \"There are 64 five star Resume Writers And Editors in Alpharetta, GA on\" @561 = 41px"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15068,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:25:17.174Z",
+                      "annotations": [
+                        {
+                          "type": "gap",
+                          "description": "hero bottom 520 → \"There are 64 five star Resume Writers And Editors in Alpharetta, GA on\" @561 = 41px"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "lp-alpharetta-resume-v1-hero-seam",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-87bf0-oves-up-with-normal-spacing-Edge-Desktop\\attachments\\lp-alpharetta-resume-v1-hero-seam-4cc3f8914aaa673e932534ad2dfc54e3fc031c35.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-65a88332e8d8028ee19e",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 127,
+              "column": 5
+            },
+            {
+              "title": "lp-alpharetta-resume | V1: rest of page unchanged — same modules, same order",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "headings",
+                      "description": "{\"control\":[\"H2:Find a resume writer or editor in your area\",\"H1:Resume writers and editors near Alpharetta, GA\",\"H2:Top pros for your project\",\"H3:Related cost information\",\"H3:Popular in Alpharetta\",\"H3:You might also like\",\"H3:In other nearby areas\"],\"v1\":[\"H2:Find a resume writer or editor in your area\",\"H3:Related cost information\",\"H3:Popular in Alpharetta\",\"H3:You might also like\",\"H3:In other nearby areas\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 27108,
+                      "error": {
+                        "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Find a resume writer or editor in your area\",\u001b[22m\n\u001b[32m-   \"H1:Resume writers and editors near Alpharetta, GA\",\u001b[39m\n\u001b[2m    \"H3:Related cost information\",\u001b[22m\n\u001b[2m    \"H3:Popular in Alpharetta\",\u001b[22m\n\u001b[2m    \"H3:You might also like\",\u001b[22m\n\u001b[2m    \"H3:In other nearby areas\",\u001b[22m\n\u001b[2m  ]\u001b[22m",
+                        "stack": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Find a resume writer or editor in your area\",\u001b[22m\n\u001b[32m-   \"H1:Resume writers and editors near Alpharetta, GA\",\u001b[39m\n\u001b[2m    \"H3:Related cost information\",\u001b[22m\n\u001b[2m    \"H3:Popular in Alpharetta\",\u001b[22m\n\u001b[2m    \"H3:You might also like\",\u001b[22m\n\u001b[2m    \"H3:In other nearby areas\",\u001b[22m\n\u001b[2m  ]\u001b[22m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 63,
+                          "line": 145
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 143 |\u001b[39m       \u001b[36mconst\u001b[39m expected \u001b[33m=\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m.\u001b[39mfilter(h \u001b[33m=>\u001b[39m \u001b[33m!\u001b[39m\u001b[35m/Top pros for your project|Get quotes from your top/i\u001b[39m\u001b[33m.\u001b[39mtest(h))\u001b[33m;\u001b[39m\n \u001b[90m 144 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'headings'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ control\u001b[33m:\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m v1\u001b[33m:\u001b[39m v\u001b[33m.\u001b[39mheads }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m \u001b[32m'V1 headings = control minus Pro List'\u001b[39m)\u001b[33m.\u001b[39mtoEqual(expected)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m\n \u001b[90m 148 |\u001b[39m     test(\u001b[32m`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m ti) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 63,
+                            "line": 145
+                          },
+                          "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Find a resume writer or editor in your area\",\u001b[22m\n\u001b[32m-   \"H1:Resume writers and editors near Alpharetta, GA\",\u001b[39m\n\u001b[2m    \"H3:Related cost information\",\u001b[22m\n\u001b[2m    \"H3:Popular in Alpharetta\",\u001b[22m\n\u001b[2m    \"H3:You might also like\",\u001b[22m\n\u001b[2m    \"H3:In other nearby areas\",\u001b[22m\n\u001b[2m  ]\u001b[22m\n\n  143 |       const expected = c.heads.filter(h => !/Top pros for your project|Get quotes from your top/i.test(h));\n  144 |       ti.annotations.push({ type: 'headings', description: JSON.stringify({ control: c.heads, v1: v.heads }) });\n> 145 |       expect(v.heads, 'V1 headings = control minus Pro List').toEqual(expected);\n      |                                                               ^\n  146 |     });\n  147 |\n  148 |     test(`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:25:33.392Z",
+                      "annotations": [
+                        {
+                          "type": "headings",
+                          "description": "{\"control\":[\"H2:Find a resume writer or editor in your area\",\"H1:Resume writers and editors near Alpharetta, GA\",\"H2:Top pros for your project\",\"H3:Related cost information\",\"H3:Popular in Alpharetta\",\"H3:You might also like\",\"H3:In other nearby areas\"],\"v1\":[\"H2:Find a resume writer or editor in your area\",\"H3:Related cost information\",\"H3:Popular in Alpharetta\",\"H3:You might also like\",\"H3:In other nearby areas\"]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-203ee-d-—-same-modules-same-order-Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 63,
+                        "line": 145
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-44d97dfa3044b0340230",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 140,
+              "column": 5
+            },
+            {
+              "title": "lp-alpharetta-resume | V1: H1 + breadcrumbs stay visible (not part of Pro List)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "seo",
+                      "description": "{\"h1Visible\":false,\"h1\":\"Resume writers and editors near Alpharetta, GA\",\"crumbsVisible\":false,\"crumbCount\":4}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15373,
+                      "error": {
+                        "message": "Error: page H1 \"Resume writers and editors near Alpharetta, GA\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: page H1 \"Resume writers and editors near Alpharetta, GA\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 65,
+                          "line": 152
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 150 |\u001b[39m       \u001b[36mconst\u001b[39m s \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'seo'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ h1Visible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m h1\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Text\u001b[33m,\u001b[39m crumbsVisible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m crumbCount\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbCount }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m \u001b[32m`page H1 \"${s.h1Text}\" visible`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m \u001b[32m'breadcrumbs visible'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 65,
+                            "line": 152
+                          },
+                          "message": "Error: page H1 \"Resume writers and editors near Alpharetta, GA\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  150 |       const s = await state(page);\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n> 152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n      |                                                                 ^\n  153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n  154 |     });\n  155 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 59,
+                            "line": 153
+                          },
+                          "message": "Error: breadcrumbs visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n  152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n> 153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n      |                                                           ^\n  154 |     });\n  155 |\n  156 |     test(`${pg.key} | V1: no overflow, no broken anchors, no JS errors`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:153:59"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:28:14.439Z",
+                      "annotations": [
+                        {
+                          "type": "seo",
+                          "description": "{\"h1Visible\":false,\"h1\":\"Resume writers and editors near Alpharetta, GA\",\"crumbsVisible\":false,\"crumbCount\":4}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-ee1c7-sible-not-part-of-Pro-List--Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 65,
+                        "line": 152
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-0ea04521a10260c8fac9",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 148,
+              "column": 5
+            },
+            {
+              "title": "lp-alpharetta-resume | V1: no overflow, no broken anchors, no JS errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "misc",
+                      "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15303,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:31:35.445Z",
+                      "annotations": [
+                        {
+                          "type": "misc",
+                          "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-d7fb8b8a00b17258901e",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 156,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "LP lp-denver-house-cleaning",
+          "file": "fdrpl-remove-pro-list.spec.js",
+          "line": 86,
+          "column": 8,
+          "specs": [
+            {
+              "title": "lp-denver-house-cleaning | Control: Pro List present, no variation class",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":10}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15401,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:31:51.919Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global\",\"header\":true,\"frontDoor\":true,\"get4\":true,\"viewProfile\":10}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "lp-denver-house-cleaning-control-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-3be52--present-no-variation-class-Edge-Desktop\\attachments\\lp-denver-house-cleaning-control-fold-0742ab47902a874217b1472dbea854b24efbc1d7.png"
+                        },
+                        {
+                          "name": "lp-denver-house-cleaning-control-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-3be52--present-no-variation-class-Edge-Desktop\\attachments\\lp-denver-house-cleaning-control-full-86a620364ed5cba4a57d4f724539e9c06ea7e04a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-a7488b3fbb438e7fee53",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 87,
+              "column": 5
+            },
+            {
+              "title": "lp-denver-house-cleaning | V1: whole Pro List section removed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "state",
+                      "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15534,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:32:07.407Z",
+                      "annotations": [
+                        {
+                          "type": "state",
+                          "description": "{\"body\":\"tt_global FD-Remove-Pro-List\",\"header\":false,\"frontDoor\":false,\"filters\":false,\"sort\":false,\"get4\":false,\"top\":false,\"viewProfile\":0,\"svc\":0,\"quote\":false}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "lp-denver-house-cleaning-v1-fold",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-9d57a-le-Pro-List-section-removed-Edge-Desktop\\attachments\\lp-denver-house-cleaning-v1-fold-8590e6232cd99bc9cc818b4a2d8eceb1f543a190.png"
+                        },
+                        {
+                          "name": "lp-denver-house-cleaning-v1-full",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-9d57a-le-Pro-List-section-removed-Edge-Desktop\\attachments\\lp-denver-house-cleaning-v1-full-601d3bc4aed6b2fbd636ee91aba3e46bf000912a.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-cb59e94aca502015cd37",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 99,
+              "column": 5
+            },
+            {
+              "title": "lp-denver-house-cleaning | V1: hero search unchanged vs control",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "hero",
+                      "description": "{\"control\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}],\"v1\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 30993,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:32:23.128Z",
+                      "annotations": [
+                        {
+                          "type": "hero",
+                          "description": "{\"control\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}],\"v1\":[\"Check out # house cleaners in your area\",{\"top\":162.796875,\"bottom\":457.1875,\"h\":294.390625}]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-18dbdf87f919f885fd6e",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 117,
+              "column": 5
+            },
+            {
+              "title": "lp-denver-house-cleaning | V1: next module moves up with normal spacing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "gap",
+                      "description": "hero bottom 457 → \"Check out some related services\" @558 = 101px"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16466,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:32:54.225Z",
+                      "annotations": [
+                        {
+                          "type": "gap",
+                          "description": "hero bottom 457 → \"Check out some related services\" @558 = 101px"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "lp-denver-house-cleaning-v1-hero-seam",
+                          "contentType": "image/png",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-946da-oves-up-with-normal-spacing-Edge-Desktop\\attachments\\lp-denver-house-cleaning-v1-hero-seam-e29d3c3855b00fc86a2fa87723432ea8bc21d112.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-e1c21f68f9be38feb086",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 127,
+              "column": 5
+            },
+            {
+              "title": "lp-denver-house-cleaning | V1: rest of page unchanged — same modules, same order",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "headings",
+                      "description": "{\"control\":[\"H2:Check out # house cleaners in your area\",\"H1:House cleaners near Denver, CO\",\"H2:Top pros for your project\",\"H2:FAQs\",\"H3:How much do house cleaners cost in Denver?\",\"H3:How do I choose the best house cleaning service in Denver?\",\"H3:How much do maids or house cleaners make in Denver?\",\"H3:Should I hire a move-out cleaning service or do it myself?\",\"H3:How long does it take to clean a house professionally?\",\"H3:How much is a house cleaning?\",\"H3:How do I choose the best house cleaning service?\",\"H3:How do I prepare for a house cleaner?\",\"H3:How often should you have your house cleaned?\",\"H3:What is the difference between a housekeeper and a house cle\",\"H3:Related cost information\",\"H3:Popular in Denver\",\"H3:You might also like\",\"H3:In other nearby areas\"],\"v1\":[\"H2:Check out # house cleaners in your area\",\"H2:FAQs\",\"H3:How much do house cleaners cost in Denver?\",\"H3:How do I choose the best house cleaning service in Denver?\",\"H3:How much do maids or house cleaners make in Denver?\",\"H3:Should I hire a move-out cleaning service or do it myself?\",\"H3:How long does it take to clean a house professionally?\",\"H3:How much is a house cleaning?\",\"H3:How do I choose the best house cleaning service?\",\"H3:How do I prepare for a house cleaner?\",\"H3:How often should you have your house cleaned?\",\"H3:What is the difference between a housekeeper and a house cle\",\"H3:Related cost information\",\"H3:Popular in Denver\",\"H3:You might also like\",\"H3:In other nearby areas\"]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 31340,
+                      "error": {
+                        "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # house cleaners in your area\",\u001b[22m\n\u001b[32m-   \"H1:House cleaners near Denver, CO\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:How much do house cleaners cost in Denver?\",\u001b[22m\n\u001b[2m    \"H3:How do I choose the best house cleaning service in Denver?\",\u001b[22m\n\u001b[2m    \"H3:How much do maids or house cleaners make in Denver?\",\u001b[22m\n\u001b[2m    \"H3:Should I hire a move-out cleaning service or do it myself?\",\u001b[22m",
+                        "stack": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # house cleaners in your area\",\u001b[22m\n\u001b[32m-   \"H1:House cleaners near Denver, CO\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:How much do house cleaners cost in Denver?\",\u001b[22m\n\u001b[2m    \"H3:How do I choose the best house cleaning service in Denver?\",\u001b[22m\n\u001b[2m    \"H3:How much do maids or house cleaners make in Denver?\",\u001b[22m\n\u001b[2m    \"H3:Should I hire a move-out cleaning service or do it myself?\",\u001b[22m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 63,
+                          "line": 145
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 143 |\u001b[39m       \u001b[36mconst\u001b[39m expected \u001b[33m=\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m.\u001b[39mfilter(h \u001b[33m=>\u001b[39m \u001b[33m!\u001b[39m\u001b[35m/Top pros for your project|Get quotes from your top/i\u001b[39m\u001b[33m.\u001b[39mtest(h))\u001b[33m;\u001b[39m\n \u001b[90m 144 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'headings'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ control\u001b[33m:\u001b[39m c\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m v1\u001b[33m:\u001b[39m v\u001b[33m.\u001b[39mheads }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m       expect(v\u001b[33m.\u001b[39mheads\u001b[33m,\u001b[39m \u001b[32m'V1 headings = control minus Pro List'\u001b[39m)\u001b[33m.\u001b[39mtoEqual(expected)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m\n \u001b[90m 148 |\u001b[39m     test(\u001b[32m`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }\u001b[33m,\u001b[39m ti) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 63,
+                            "line": 145
+                          },
+                          "message": "Error: V1 headings = control minus Pro List\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 0\u001b[39m\n\n\u001b[33m@@ -1,8 +1,7 @@\u001b[39m\n\u001b[2m  Array [\u001b[22m\n\u001b[2m    \"H2:Check out # house cleaners in your area\",\u001b[22m\n\u001b[32m-   \"H1:House cleaners near Denver, CO\",\u001b[39m\n\u001b[2m    \"H2:FAQs\",\u001b[22m\n\u001b[2m    \"H3:How much do house cleaners cost in Denver?\",\u001b[22m\n\u001b[2m    \"H3:How do I choose the best house cleaning service in Denver?\",\u001b[22m\n\u001b[2m    \"H3:How much do maids or house cleaners make in Denver?\",\u001b[22m\n\u001b[2m    \"H3:Should I hire a move-out cleaning service or do it myself?\",\u001b[22m\n\n  143 |       const expected = c.heads.filter(h => !/Top pros for your project|Get quotes from your top/i.test(h));\n  144 |       ti.annotations.push({ type: 'headings', description: JSON.stringify({ control: c.heads, v1: v.heads }) });\n> 145 |       expect(v.heads, 'V1 headings = control minus Pro List').toEqual(expected);\n      |                                                               ^\n  146 |     });\n  147 |\n  148 |     test(`${pg.key} | V1: H1 + breadcrumbs stay visible (not part of Pro List)`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:145:63"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:33:10.735Z",
+                      "annotations": [
+                        {
+                          "type": "headings",
+                          "description": "{\"control\":[\"H2:Check out # house cleaners in your area\",\"H1:House cleaners near Denver, CO\",\"H2:Top pros for your project\",\"H2:FAQs\",\"H3:How much do house cleaners cost in Denver?\",\"H3:How do I choose the best house cleaning service in Denver?\",\"H3:How much do maids or house cleaners make in Denver?\",\"H3:Should I hire a move-out cleaning service or do it myself?\",\"H3:How long does it take to clean a house professionally?\",\"H3:How much is a house cleaning?\",\"H3:How do I choose the best house cleaning service?\",\"H3:How do I prepare for a house cleaner?\",\"H3:How often should you have your house cleaned?\",\"H3:What is the difference between a housekeeper and a house cle\",\"H3:Related cost information\",\"H3:Popular in Denver\",\"H3:You might also like\",\"H3:In other nearby areas\"],\"v1\":[\"H2:Check out # house cleaners in your area\",\"H2:FAQs\",\"H3:How much do house cleaners cost in Denver?\",\"H3:How do I choose the best house cleaning service in Denver?\",\"H3:How much do maids or house cleaners make in Denver?\",\"H3:Should I hire a move-out cleaning service or do it myself?\",\"H3:How long does it take to clean a house professionally?\",\"H3:How much is a house cleaning?\",\"H3:How do I choose the best house cleaning service?\",\"H3:How do I prepare for a house cleaner?\",\"H3:How often should you have your house cleaned?\",\"H3:What is the difference between a housekeeper and a house cle\",\"H3:Related cost information\",\"H3:Popular in Denver\",\"H3:You might also like\",\"H3:In other nearby areas\"]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-837b7-d-—-same-modules-same-order-Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 63,
+                        "line": 145
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-e36f7718e09defae1d54",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 140,
+              "column": 5
+            },
+            {
+              "title": "lp-denver-house-cleaning | V1: H1 + breadcrumbs stay visible (not part of Pro List)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "seo",
+                      "description": "{\"h1Visible\":false,\"h1\":\"House cleaners near Denver, CO\",\"crumbsVisible\":false,\"crumbCount\":4}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14810,
+                      "error": {
+                        "message": "Error: page H1 \"House cleaners near Denver, CO\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: page H1 \"House cleaners near Denver, CO\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 65,
+                          "line": 152
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 150 |\u001b[39m       \u001b[36mconst\u001b[39m s \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m       ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'seo'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ h1Visible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m h1\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mh1Text\u001b[33m,\u001b[39m crumbsVisible\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m crumbCount\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mcrumbCount }) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mh1Visible\u001b[33m,\u001b[39m \u001b[32m`page H1 \"${s.h1Text}\" visible`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(s\u001b[33m.\u001b[39mcrumbsVisible\u001b[33m,\u001b[39m \u001b[32m'breadcrumbs visible'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 155 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 65,
+                            "line": 152
+                          },
+                          "message": "Error: page H1 \"House cleaners near Denver, CO\" visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  150 |       const s = await state(page);\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n> 152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n      |                                                                 ^\n  153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n  154 |     });\n  155 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:152:65"
+                        },
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 59,
+                            "line": 153
+                          },
+                          "message": "Error: breadcrumbs visible\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  151 |       ti.annotations.push({ type: 'seo', description: JSON.stringify({ h1Visible: s.h1Visible, h1: s.h1Text, crumbsVisible: s.crumbsVisible, crumbCount: s.crumbCount }) });\n  152 |       expect.soft(s.h1Visible, `page H1 \"${s.h1Text}\" visible`).toBe(true);\n> 153 |       expect.soft(s.crumbsVisible, 'breadcrumbs visible').toBe(true);\n      |                                                           ^\n  154 |     });\n  155 |\n  156 |     test(`${pg.key} | V1: no overflow, no broken anchors, no JS errors`, async ({ page }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:153:59"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:36:20.257Z",
+                      "annotations": [
+                        {
+                          "type": "seo",
+                          "description": "{\"h1Visible\":false,\"h1\":\"House cleaners near Denver, CO\",\"crumbsVisible\":false,\"crumbCount\":4}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-LP-l-d54a7-sible-not-part-of-Pro-List--Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 65,
+                        "line": 152
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-e460e7224eeeb3dfc7f0",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 148,
+              "column": 5
+            },
+            {
+              "title": "lp-denver-house-cleaning | V1: no overflow, no broken anchors, no JS errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "misc",
+                      "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13807,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:37:17.575Z",
+                      "annotations": [
+                        {
+                          "type": "misc",
+                          "description": "{\"scrollW\":1440,\"vw\":1440,\"anchorsToHidden\":[],\"errs\":[]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-600bbd412006afaad623",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 156,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "Behaviour",
+          "file": "fdrpl-remove-pro-list.spec.js",
+          "line": 169,
+          "column": 6,
+          "specs": [
+            {
+              "title": "V1: no Pro List flash on load (frame sampler)",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [
+                    {
+                      "type": "flash",
+                      "description": "{\"first\":2464,\"classAt\":2541}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14227,
+                      "error": {
+                        "message": "Error: Pro List heading never painted in V1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31m2464\u001b[39m",
+                        "stack": "Error: Pro List heading never painted in V1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31m2464\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:185:62",
+                        "location": {
+                          "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                          "column": 62,
+                          "line": 185
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 183 |\u001b[39m     ti\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'flash'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(fd) })\u001b[33m;\u001b[39m\n \u001b[90m 184 |\u001b[39m     expect(fd\u001b[33m.\u001b[39mclassAt\u001b[33m,\u001b[39m \u001b[32m'variation class applied'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 185 |\u001b[39m     expect(fd\u001b[33m.\u001b[39mfirst\u001b[33m,\u001b[39m \u001b[32m'Pro List heading never painted in V1'\u001b[39m)\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 186 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 187 |\u001b[39m\n \u001b[90m 188 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m pg \u001b[36mof\u001b[39m [\u001b[33mPAGES\u001b[39m[\u001b[35m0\u001b[39m]\u001b[33m,\u001b[39m \u001b[33mPAGES\u001b[39m[\u001b[35m2\u001b[39m]]) {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                            "column": 62,
+                            "line": 185
+                          },
+                          "message": "Error: Pro List heading never painted in V1\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeNull\u001b[2m()\u001b[22m\n\nReceived: \u001b[31m2464\u001b[39m\n\n  183 |     ti.annotations.push({ type: 'flash', description: JSON.stringify(fd) });\n  184 |     expect(fd.classAt, 'variation class applied').not.toBeNull();\n> 185 |     expect(fd.first, 'Pro List heading never painted in V1').toBeNull();\n      |                                                              ^\n  186 |   });\n  187 |\n  188 |   for (const pg of [PAGES[0], PAGES[2]]) {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js:185:62"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:37:31.835Z",
+                      "annotations": [
+                        {
+                          "type": "flash",
+                          "description": "{\"first\":2464,\"classAt\":2541}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\fdrpl-remove-pro-list-Beha-8a1f3-lash-on-load-frame-sampler--Edge-Desktop\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\fdrpl-remove-pro-list.spec.js",
+                        "column": 62,
+                        "line": 185
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-179fc2f53707f2146c5c",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 170,
+              "column": 3
+            },
+            {
+              "title": "np-house-cleaning | Hero \"Find a pro\": same destination in control and V1, destination intact",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "failed",
+                      "duration": 0,
+                      "error": {
+                        "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: worker process exited unexpectedly (code=3221225794, signal=null)"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:38:50.991Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07408c14296cee7227ae-b794e62cb3c62a354f62",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 189,
+              "column": 5
+            },
+            {
+              "title": "lp-alpharetta-resume | Hero \"Find a pro\": same destination in control and V1, destination intact",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:38:50.991Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "07408c14296cee7227ae-d40c5a7e762c131b7276",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 189,
+              "column": 5
+            },
+            {
+              "title": "Targeting: pro service page not affected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:38:51.013Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "07408c14296cee7227ae-6575fa8434eba7139542",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 221,
+              "column": 3
+            },
+            {
+              "title": "Responsive sweep 320–1920: overflow + hero→next gap",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 240000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "Edge Desktop",
+                  "projectName": "Edge Desktop",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T11:38:51.013Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "07408c14296cee7227ae-2f4113daa32bf3f26bf1",
+              "file": "fdrpl-remove-pro-list.spec.js",
+              "line": 230,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T11:14:35.540Z",
+    "duration": 1455683.693,
+    "expected": 18,
+    "skipped": 3,
+    "unexpected": 12,
+    "flaky": 0
+  }
+}

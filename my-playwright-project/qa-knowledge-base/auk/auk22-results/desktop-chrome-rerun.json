@@ -1,0 +1,526 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\auk22.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Chrome",
+        "name": "Desktop Chrome",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Edge",
+        "name": "Desktop Edge",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Firefox",
+        "name": "Desktop Firefox",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Safari",
+        "name": "Desktop Safari",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Tablet 1024",
+        "name": "Tablet 1024",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Pixel 5",
+        "name": "Pixel 5",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "iPhone 12",
+        "name": "iPhone 12",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/auk/auk22-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auk22-buy-card-higher.spec.js",
+      "file": "auk22-buy-card-higher.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-03 Full scroll down and back up: Buy Box moves top → bottom → top → bottom with no visible jump",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "moves",
+                  "description": "[{\"to\":\"TOP\",\"yBefore\":7500,\"yAfter\":7500,\"visibleJumpPx\":0},{\"to\":\"HOME\",\"yBefore\":12500,\"yAfter\":11660,\"visibleJumpPx\":0},{\"to\":\"TOP\",\"yBefore\":10651,\"yAfter\":11491,\"visibleJumpPx\":0},{\"to\":\"HOME\",\"yBefore\":5241,\"yAfter\":5241,\"visibleJumpPx\":0}]"
+                },
+                {
+                  "type": "jumps",
+                  "description": "[]"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Chrome",
+              "projectName": "Desktop Chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 91078,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:45:11.170Z",
+                  "annotations": [
+                    {
+                      "type": "moves",
+                      "description": "[{\"to\":\"TOP\",\"yBefore\":7500,\"yAfter\":7500,\"visibleJumpPx\":0},{\"to\":\"HOME\",\"yBefore\":12500,\"yAfter\":11660,\"visibleJumpPx\":0},{\"to\":\"TOP\",\"yBefore\":10651,\"yAfter\":11491,\"visibleJumpPx\":0},{\"to\":\"HOME\",\"yBefore\":5241,\"yAfter\":5241,\"visibleJumpPx\":0}]"
+                    },
+                    {
+                      "type": "jumps",
+                      "description": "[]"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-341508f0b6767e35f748",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 195,
+          "column": 1
+        },
+        {
+          "title": "TC-04 Bottom Buy Box: still at the original place and usable at the bottom of the page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"s1\":{\"atTop\":true},\"s2\":{\"atTop\":false,\"afterMarker\":true,\"blockPageTop\":19380,\"docH\":21551},\"goals\":[\"100038580\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true}}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Chrome",
+              "projectName": "Desktop Chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 44362,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:46:47.170Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"s1\":{\"atTop\":true},\"s2\":{\"atTop\":false,\"afterMarker\":true,\"blockPageTop\":19380,\"docH\":21551},\"goals\":[\"100038580\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true}}"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-b040cc8a2d79ad181b09",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 216,
+          "column": 1
+        },
+        {
+          "title": "TC-05 Jump to the end of the page (End key / fast flick): Buy Box is at the bottom place when the user arrives",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"s1\":true,\"s2\":{\"y\":19811,\"atTop\":false,\"docH\":21551},\"s3\":{\"atTop\":false,\"afterMarker\":true},\"moves\":[{\"to\":\"TOP\",\"yBefore\":7600,\"yAfter\":7600,\"visibleJumpPx\":0},{\"to\":\"HOME\",\"yBefore\":20651,\"yAfter\":19811,\"visibleJumpPx\":840}]}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Chrome",
+              "projectName": "Desktop Chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 21803,
+                  "error": {
+                    "message": "Error: user stays at the end of the page they jumped to\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m5\u001b[39m\nReceived:    \u001b[31m840\u001b[39m",
+                    "stack": "Error: user stays at the end of the page they jumped to\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m5\u001b[39m\nReceived:    \u001b[31m840\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:258:75",
+                    "location": {
+                      "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                      "column": 75,
+                      "line": 258
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 256 |\u001b[39m   expect(s3\u001b[33m.\u001b[39mafterMarker)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 257 |\u001b[39m   \u001b[36mconst\u001b[39m maxY \u001b[33m=\u001b[39m s2\u001b[33m.\u001b[39mdocH \u001b[33m-\u001b[39m s2\u001b[33m.\u001b[39mvh\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 258 |\u001b[39m   expect(maxY \u001b[33m-\u001b[39m s2\u001b[33m.\u001b[39my\u001b[33m,\u001b[39m \u001b[32m'user stays at the end of the page they jumped to'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m5\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 259 |\u001b[39m   expect(moves\u001b[33m.\u001b[39mfilter(m \u001b[33m=>\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(m\u001b[33m.\u001b[39mvisibleJumpPx \u001b[33m||\u001b[39m \u001b[35m0\u001b[39m) \u001b[33m>\u001b[39m \u001b[35m4\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'no visible jump when moving home'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 260 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 261 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                        "column": 75,
+                        "line": 258
+                      },
+                      "message": "Error: user stays at the end of the page they jumped to\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m5\u001b[39m\nReceived:    \u001b[31m840\u001b[39m\n\n  256 |   expect(s3.afterMarker).toBe(true);\n  257 |   const maxY = s2.docH - s2.vh;\n> 258 |   expect(maxY - s2.y, 'user stays at the end of the page they jumped to').toBeLessThanOrEqual(5);\n      |                                                                           ^\n  259 |   expect(moves.filter(m => Math.abs(m.visibleJumpPx || 0) > 4), 'no visible jump when moving home').toEqual([]);\n  260 | });\n  261 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:258:75"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:47:31.541Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"s1\":true,\"s2\":{\"y\":19811,\"atTop\":false,\"docH\":21551},\"s3\":{\"atTop\":false,\"afterMarker\":true},\"moves\":[{\"to\":\"TOP\",\"yBefore\":7600,\"yAfter\":7600,\"visibleJumpPx\":0},{\"to\":\"HOME\",\"yBefore\":20651,\"yAfter\":19811,\"visibleJumpPx\":840}]}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-0-3c3b3-place-when-the-user-arrives-Desktop-Chrome\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-0-3c3b3-place-when-the-user-arrives-Desktop-Chrome\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                    "column": 75,
+                    "line": 258
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-dbaea720d9fa68cf116f",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 241,
+          "column": 1
+        },
+        {
+          "title": "TC-07 Top Buy Box: Add to Cart adds the item and fires Top + Either goals (not Bottom)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"atTop\":true,\"goals\":[\"100038581\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true},\"url\":\"https://www.auk.com/?cro_mode=qa&_conv_eforce=100053237.1000258263\"}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Chrome",
+              "projectName": "Desktop Chrome",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 29555,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:48:14.838Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"atTop\":true,\"goals\":[\"100038581\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true},\"url\":\"https://www.auk.com/?cro_mode=qa&_conv_eforce=100053237.1000258263\"}"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-f0f990c8937963ea3155",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 282,
+          "column": 1
+        },
+        {
+          "title": "TC-08 Shared selection (accepted limitation of option #2): colour picked at the top is still selected at the bottom",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"topSel\":\"Sage / Ash\",\"bottomSel\":\"Sage / Ash\",\"atTop\":false}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Chrome",
+              "projectName": "Desktop Chrome",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27616,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:48:49.527Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"topSel\":\"Sage / Ash\",\"bottomSel\":\"Sage / Ash\",\"atTop\":false}"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-bfa78cf303303ee8f4a9",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 301,
+          "column": 1
+        },
+        {
+          "title": "TC-09 Early arrival (user reaches the section before the Buy Box has rendered): top place must not be empty / pop in",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"hydratedAtStart\":false,\"atTop\":true,\"s1h\":{\"block\":true,\"sectionKids\":3},\"jumps\":[]}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Chrome",
+              "projectName": "Desktop Chrome",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11306,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:49:17.156Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"hydratedAtStart\":false,\"atTop\":true,\"s1h\":{\"block\":true,\"sectionKids\":3},\"jumps\":[]}"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-f4c4770fb02794415433",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 322,
+          "column": 1
+        },
+        {
+          "title": "TC-12 Control: Buy Box never moves; Add to Cart fires Bottom + Either only",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"s1\":{\"active\":false,\"atTop\":false,\"bucket\":\"1000258262\",\"markers\":0},\"s2\":{\"atTop\":false},\"goals\":[\"100038580\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true}}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Chrome",
+              "projectName": "Desktop Chrome",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 28810,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:49:28.478Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"s1\":{\"active\":false,\"atTop\":false,\"bucket\":\"1000258262\",\"markers\":0},\"s2\":{\"atTop\":false},\"goals\":[\"100038580\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true}}"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-9efce80eea10b772b960",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 382,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T08:45:08.856Z",
+    "duration": 290182.89099999995,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

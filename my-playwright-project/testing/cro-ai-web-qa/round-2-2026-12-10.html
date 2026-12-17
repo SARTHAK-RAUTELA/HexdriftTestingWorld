@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRO AI Web QA – Round 2</title>
+<meta name="claude:search" content="Round 2 QA report on the web version of the CRO AI app, checked screen by screen (14 screens) against the app's own User guide. Bugs by severity with copied on-screen evidence, copyable bug tickets with user stories and steps, the status of every Round 1 bug, a pass or fail table per screen, desktop-only features leaking onto the web, and guide mismatches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Same datasheet look as Round 1 (index.html) */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d14,#e9ecf5);--mute:light-dark(#545b6b,#9aa3b8);--line:light-dark(#dde2ee,#232a3d);--zone:light-dark(#eef2ff,#121831);--co:#1240e0;--coi:light-dark(#1240e0,#7d9bff);--hi:light-dark(#c8102e,#ff6b7d);--md:light-dark(#b25e00,#ffb547);--lo:light-dark(#5b6476,#a4adc2);--ok:light-dark(#137a3a,#5fd98a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.4vw,48px)}
+h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:14px}
+h3{font-size:20px}
+p{margin:0 0 10px;max-width:72ch}
+a{color:var(--coi)}
+code{font:14px/1.4 ui-monospace,Consolas,monospace;background:var(--zone);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--co);color:#fff}
+.strip p{color:#dfe6ff}
+.strip .meta{font-size:14px;color:#c9d4ff;margin-top:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:26px}
+.fg{border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:12px 14px}
+.fg b{display:block;font:600 clamp(28px,3.4vw,40px)/1 "Space Grotesk",sans-serif}
+.fg span{font-size:14px;color:#dfe6ff}
+nav.scroll{display:flex;gap:6px 18px;flex-wrap:nowrap;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);font-size:15px}
+nav.scroll a{flex:none;text-decoration:none;color:var(--ink);padding:6px 0}
+nav.scroll a:hover{color:var(--coi)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px}
+.panel{background:var(--zone);border-radius:10px;padding:18px 20px}
+.tally .row{display:grid;grid-template-columns:5.5em minmax(0,1fr) 2.2em;align-items:center;gap:10px;margin:10px 0;font-size:15px}
+.bar{height:22px;border-radius:4px}
+.tally .n{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.verdict{font-size:17px;margin-top:16px}
+.find{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:26px;padding:26px 0;border-top:1px solid var(--line)}
+.find:first-of-type{border-top:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;margin-right:6px;vertical-align:2px;white-space:nowrap}
+.Critical{background:var(--hi);color:#fff}
+.High{background:color-mix(in srgb,var(--hi) 16%,transparent);color:var(--hi)}
+.Medium{background:color-mix(in srgb,var(--md) 18%,transparent);color:var(--md)}
+.Low{background:color-mix(in srgb,var(--lo) 18%,transparent);color:var(--lo)}
+.leak{background:color-mix(in srgb,var(--coi) 16%,transparent);color:var(--coi)}
+.find h3{margin:8px 0 10px}
+.find dl{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 12px;font-size:15px}
+.find dt{color:var(--mute)}
+.find dd{margin:0}
+.find ul{margin:0;padding-left:18px}
+figure{margin:0}
+figure img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+figure+figure,.msg+figure,figure+.msg,.msg+.msg{margin-top:14px}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.msg{border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:var(--zone);font-size:15px}
+.msg b{display:block;margin-bottom:8px}
+.msg q{display:block;quotes:none;border-left:3px solid var(--hi);padding-left:10px;margin:8px 0}
+.msg q.ok{border-color:var(--ok)}
+.msg small{color:var(--mute);display:block;margin-top:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+.res{font-weight:600;white-space:nowrap}
+.Pass,.Fixed{color:var(--ok)}.Partial,.Open-partly{color:var(--md)}.Fail,.Still-open{color:var(--hi)}.Unchecked,.Not-retested{color:var(--lo)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:20px}
+.cols ol,.cols ul{margin:0;padding-left:20px}
+.cols li{margin-bottom:8px}
+footer{font-size:14px;color:var(--mute)}
+.tk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,30em),1fr));gap:16px}
+.tc{border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:15px}
+.tc h3{font-size:18px;margin:8px 0 10px}
+.tc dl{margin:0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:6px 10px}
+.tc dt{color:var(--mute)}
+.tc dd{margin:0}
+.tc button{margin-top:12px;font:inherit;font-size:14px;min-height:36px;padding:6px 14px;border-radius:6px;border:1px solid var(--line);background:var(--zone);color:var(--ink);cursor:pointer}
+.tc button:focus-visible{outline:2px solid var(--coi);outline-offset:2px}
+@media(max-width:760px){.two,.find{grid-template-columns:minmax(0,1fr)}.find dl{grid-template-columns:minmax(0,1fr)}.find dt{margin-top:6px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);flex:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band strip">
+ <div class="wrap">
+  <h1>Round 2: Connect with Google is fixed, but one website's issue evidence shows another website's page</h1>
+  <p style="margin-top:14px">Round 2 QA of <code style="background:rgba(255,255,255,.15);color:#fff">cro-ai-bm.web.app</code>. Every one of the 14 sidebar screens was used the way a person would and compared line by line with the in-app User guide. Most desktop-only parts are correctly swapped for "… in the desktop app" and <b>Open in desktop app</b>. The problems: data from the wrong website, a GA4 period that shows the wrong numbers and then locks up, missing Clarity page tables, a "Mark as…" menu without marks, and three desktop-only features still live on the web.</p>
+  <div class="figs" id="figs"></div>
+  <p class="meta">10 Dec 2026 · Chrome desktop on Windows · signed in as workspace owner and super-user · websites GrowthHit (nothing saved) and Brillmark (saved GA4 and Clarity numbers) · read-only: nothing was created, marked, saved, uploaded or deleted</p>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#summary">Summary</a><a href="#r1">Round 1 bugs</a><a href="#run">Test run</a><a href="#findings">Bugs</a><a href="#tickets">Bug tickets</a><a href="#screens">Screen by screen</a><a href="#guide">Guide mismatches</a><a href="#scope">Not covered</a>
+</nav>
+
+<section class="band" id="summary">
+ <div class="wrap two">
+  <div class="panel tally">
+   <h2>Findings by severity</h2>
+   <div id="tally"></div>
+   <p class="verdict"><b>Verdict: not ready.</b> Fix C1 first: a client could see another client's page content as "evidence". Then H1–H4, which show wrong numbers or hide features the guide says work on the web.</p>
+  </div>
+  <div class="panel" id="r1">
+   <h2>Round 1 bugs, re-checked</h2>
+   <div class="scroll"><table class="stack"><thead><tr><th>R1</th><th>Status</th><th>Now</th></tr></thead><tbody id="r1tbl"></tbody></table></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="run" style="padding-top:0">
+ <div class="wrap">
+  <h2>Test run: 177 cases from the User guide</h2>
+  <p style="color:var(--mute)">Every case in <code>cro-ai-test-cases.md</code> was run or given a reason, later the same day on the same build. Bugs found only by the test run are tagged <b>NEW</b> in the list below. Per-case results with what was seen: <code>qa-knowledge-base/cro-ai/cro-ai-test-results-2026-12-10.md</code> (and <code>.csv</code>).</p>
+  <div class="two">
+   <div class="panel tally">
+    <h3 style="margin-bottom:6px">Results</h3>
+    <div id="runtally"></div>
+    <p style="font-size:15px;margin-top:12px"><b>Blocked</b>: needs the desktop app (not on this PC) or a Viewer, Editor or Reviewer account (only Owner was available). <b>Not run</b>: would change data in the real workspace, download a file or sign out, or needs a resizable window or another browser.</p>
+    <p style="font-size:15px">14 P1 cases failed: <span id="p1"></span>.</p>
+   </div>
+   <div class="panel">
+    <h3 style="margin-bottom:6px">By screen</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Screen</th><th>Pass</th><th>Fail</th><th>Partial</th><th>Blocked</th><th>Not run</th></tr></thead><tbody id="runtbl"></tbody></table></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="findings" style="padding-top:0">
+ <div class="wrap">
+  <h2>Bugs, most serious first</h2>
+  <p style="color:var(--mute)">The tag <span class="tag leak">Desktop-only on web</span> marks a feature the guide says belongs only to the desktop app. Step numbers (e.g. 7.8) point to the matching row in <code>qa-knowledge-base/cro-ai/cro-ai-web-screen-check-2026-12-10.md</code>.</p>
+  <div id="list"></div>
+ </div>
+</section>
+
+<section class="band" id="tickets" style="padding-top:0">
+ <div class="wrap">
+  <h2>Bug tickets</h2>
+  <p style="color:var(--mute)">One ticket per bug, ready to copy into your tracker. Acceptance criteria are the same for every ticket: the issue is fixed, the expected behaviour works, and nothing else is affected.</p>
+  <div class="tk" id="tk"></div>
+ </div>
+</section>
+
+<section class="band" id="screens" style="background:var(--zone)">
+ <div class="wrap">
+  <h2>Screen by screen against the guide</h2>
+  <p style="color:var(--mute)">In sidebar order. Expected behaviour comes from each screen's guide page plus "Desktop app and web version".</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Step</th><th>Screen</th><th>Result</th><th>What I saw</th></tr></thead><tbody id="tbl"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="guide">
+ <div class="wrap cols">
+  <div><h2>Guide out of date or contradicting itself</h2><ul>
+   <li>Today has an Agents card and a "Tell Claude about your business · 19 questions" box that its guide page doesn't list. Its button reads "Run an audit in desktop app".</li>
+   <li>Issues is a list of collapsed one-line rows that open into cards; the guide describes only cards.</li>
+   <li>Reports → New report offers "Custom report (Markdown)" on the web; the guide lists only Weekly report.</li>
+   <li>Agents shows 9 agents and 10 skills; the guide's checks expect 7 and 8.</li>
+   <li>Workspace theme: the web-version table says it works on the web; the Settings page (and the app) say "change it in the desktop app for now".</li>
+   <li>Settings → Reset offers "Reset business questions" on the web; not documented.</li>
+   <li>Settings shows a Setup block (Website setup 4 of 5, Agent setup) not in the guide.</li>
+   <li>Funnels shows its three numbers below the bars; the guide says above. Last 7 / 90 days are disabled with no tip.</li>
+  </ul></div>
+  <div><h2>What works well</h2><ul>
+   <li>Prompts & Instructions, Settings → Local agent and Data, the Agents Playground and Tool servers folds, and the Goals and Experiments Quick asks match the guide word for word.</li>
+   <li>Today's "Run an audit" is now "Run an audit in desktop app" (R1 B10).</li>
+   <li>Connect with Google now opens <code>#/data-sources/ga4</code> (R1 B1).</li>
+   <li>GA4 Filters: every option count matches the guide (5 continents, 18 countries, 18 fields, 12 conditions, 4 starters).</li>
+   <li>Issue totals add up: 38 on Today = 8 + 7 + 18 + 5 from the four audited pages.</li>
+   <li>Reports hides Export PDF on the web; Audits' Manage menu holds only Archive and Delete; Roles has no "Try as this role".</li>
+   <li>Goals: Verify event is greyed with the right tip on both screens.</li>
+  </ul></div>
+ </div>
+</section>
+
+<section class="band" id="scope" style="background:var(--zone)">
+ <div class="wrap">
+  <h2>Not covered in this round</h2>
+  <div class="cols">
+   <ul>
+    <li>Phone and tablet widths; Safari, Firefox and Edge.</li>
+    <li>Viewer, Editor and Reviewer roles.</li>
+    <li>Speed: not re-measured (Data Sources still took 6–10 s, an experiment 4 s to open).</li>
+   </ul>
+   <ul>
+    <li>Anything that writes: marking issues, saving agents or goals, uploads, On/Off switches, Reset, deleting.</li>
+    <li>The Open in desktop app hand-off with the desktop app installed.</li>
+    <li>Clarity's nothing-saved and CSV-only states; R1 B2, B3, B9 and B11 (see the Round 1 table).</li>
+   </ul>
+  </div>
+  <footer style="margin-top:26px">Evidence boxes quote the text copied from the app during the session. Round 2 screenshots were viewed live but not saved to disk, so the only picture here (theme bug) is the Round 1 screenshot of the same, unchanged state.</footer>
+ </div>
+</section>
+
+<script>
+{
+const F=[
+{id:"C1",sev:"Critical",t:"Brillmark's issue evidence is GrowthHit's home page",
+ where:"Issues → Brillmark → card “A page script failed to download” on / (Home) (step 7.8)",
+ exp:"Every part of an issue card (picture, evidence, links) comes from the website it belongs to.",
+ got:["The picture is Brillmark's home page.","The Evidence text is GrowthHit's home page: its headline, its main button and its links.","So a page from one website of the workspace is shown as proof on another website. With client websites in one workspace, one client's content can appear in another client's report."],
+ fix:"Key saved page evidence by website + page, not by page path alone (“/” exists on every website). Add a test with two websites that share a path and check each card shows its own website's evidence.",
+ ev:[{h:"Evidence shown on Brillmark's card (copied)",q:["Line under the headline: “GrowthHit is a growth marketing agency built by operators…”","Main button: “BOOK A STRATEGY CALL”","CTAs: form.typeform.com/to/yqpba9 · /neat-shopify-brand-growth-case-study"],note:"Website menu: Brillmark · picture caption “/ (Home) · desktop”"}],
+ k:["a CRO lead working on several client websites","each issue's evidence to come from that website","I never show one client another client's content","Open Brillmark → Issues → Page = / (Home) → open “A page script failed to download” → read Evidence"]},
+{id:"H1",sev:"High",t:"GA4 “Last 28 days” shows last week's numbers under a 28-day label",
+ where:"GA4 Dashboard → Brillmark → Last 28 days (step 2.13)",
+ exp:"Last 28 days shows the saved 28-day numbers, or says no 28-day numbers are saved.",
+ got:["Morning run: header reads “30 Nov to 6 Dec · vs the 28 days before”: a 7-day range under a 28-day label.","Every card is identical to Last week (Sessions 121 vs 72).","Bars still read “23 to 29 Nov / 30 Nov to 6 Dec”, while the subtitle says “Sessions in these 28 days against the 28 days before.”","Test run (afternoon, TC-GA-04): behaviour changed. Last 28 days now says “No GA4 numbers are saved for this website yet” and disables all four period buttons, though the website has saved numbers."],
+ fix:"Read the 28-day snapshot for this period; if none is saved, show “No numbers were saved for that 28 days.” Never fall back to the weekly snapshot under a 28-day label.",
+ ev:[{h:"Last 28 days header (copied)",q:["30 Nov to 6 Dec · vs the 28 days before","Sessions in these 28 days against the 28 days before."]}],
+ k:["a marketer reading GA4","the 28-day view to show 28 days of data","I don't report weekly numbers as monthly","Brillmark → GA4 Dashboard → Last week, note Sessions → Last 28 days → compare"]},
+{id:"H2",sev:"High",t:"GA4 period buttons lock up; only a browser reload gets out",
+ where:"GA4 Dashboard → Brillmark → ‹ back to a period with no saved numbers (steps 2.14, 2.15)",
+ exp:"Guide: “Click Last week or Last 28 days to jump back to the latest.” Going back from 28 days shows “No numbers were saved for that 28 days.”",
+ got:["On any period with nothing saved, all four period buttons (‹, ›, Last week, Last 28 days) are disabled.","Leaving the screen and coming back keeps it stuck; only a full browser reload (about 16 s) recovers.","‹ from Last 28 days also shows the wrong message: “No GA4 numbers are saved for this website yet…”."],
+ fix:"Keep Last week and Last 28 days enabled whenever any snapshot exists, and keep › enabled when a later period exists. Don't keep the empty period across navigation. Use the per-period empty message.",
+ ev:[{h:"After ‹ from Last 28 days (copied)",q:["No GA4 numbers are saved for this website yet."],note:"Expected: “No numbers were saved for that 28 days.”, with Last week / Last 28 days still clickable"}],
+ k:["a user browsing past GA4 periods","to get back to the latest period with one click","I'm not stuck on an empty screen","Brillmark → GA4 → Last 28 days → ‹ → try Last week / Last 28 days → leave and return"]},
+{id:"H3",sev:"High",t:"Issues “Mark as…” has no marks, and the Review row is missing",
+ where:"Issues → any card → Mark as… (steps 7.9, 7.10)",
+ exp:"Guide and web-version table: marking works on the web (Action item, Review later, Archive; no Check again). In a cloud workspace each card has a Review row (Comment, Approve, Ask for changes).",
+ got:["Mark as… lists only Delete, Change type and Duplicate.","The Status filter still offers Action items / Review later / Archived, which can never be set on the web.","No Review row on any card, though this is a cloud workspace."],
+ fix:"Add the three marks to the menu on the web (keep Check again desktop-only). Show the Review row in cloud workspaces, or update the guide if it was removed on purpose.",
+ ev:[{h:"Mark as… menu on the web",q:["Delete","Change type","Duplicate"],note:"Missing: Action item · Review later · Archive"}],
+ k:["a reviewer on the web","to mark and review issues","the team knows what to act on","Brillmark → Issues → open any card → Mark as…"]},
+{id:"H4",sev:"High",t:"Clarity page tables missing although page data is saved",
+ where:"Clarity Dashboard → Brillmark (steps 3.7, 3.8, 3.10)",
+ exp:"With per-URL data saved, the web shows Pages with the most rage clicks, dead clicks, quick backs, Popular pages, and the More numbers fold.",
+ got:["What Claude receives shows saved rows for the dimensions URL, Browser and Channel.","Yet the screen says page numbers are not loaded and shows none of the four page tables.","That sentence points to “(see Pages below)”, but the Pages card is desktop-only and not on the web.","The More numbers fold (scroll depth, dead/rage/error clicks, excessive scrolls, script errors) is missing too, though those totals are saved."],
+ fix:"Build the page tables and More numbers from the saved URL rows on the web. Drop the “see Pages below” pointer on the web.",
+ ev:[{h:"Shown on the web (copied)",q:["Page-by-page numbers are not loaded yet, so problems on single pages cannot show here (see Pages below)."]},{h:"Same screen, What Claude receives",q:["\"dimensions\": [\"URL\",\"Browser\",\"Channel\"]"],ok:true}],
+ k:["a CRO lead on the web","to see which pages frustrate visitors","I can pick pages to test","Brillmark → Clarity Dashboard → scroll; open What Claude receives"]},
+{id:"N1",sev:"High",isNew:true,t:"GA4 Dashboard ignores a website switch until the browser is reloaded",
+ where:"Website menu → switch website → GA4 Dashboard (test run, TC-TD-12 / TC-GA-02)",
+ exp:"After a switch, GA4 Dashboard shows the new website's saved numbers, like every other screen.",
+ got:["Switched GrowthHit → Brillmark inside the app; Today, Issues and Audits changed correctly.","GA4 Dashboard showed “No saved numbers yet” for Brillmark, with Last week, Last 28 days, ‹ and › all disabled.","Opening it again kept the same state; only a full browser reload showed Brillmark's saved numbers (as of 7 Dec 2026, 10:49).","This is probably what caused the GA4 lock-up seen in the morning run (H2)."],
+ fix:"Reload the GA4 snapshot list when the website changes (watch the website id, not only the route), and reset the chosen period to the latest one.",
+ ev:[{h:"GA4 Dashboard right after switching to Brillmark (copied)",q:["No saved numbers yet","No GA4 numbers are saved for this website yet. Open GA4 Dashboard in the desktop app once…"]},{h:"Same page after a browser reload",q:["30 Nov to 6 Dec · vs the week before","Saved numbers, as of 7 Dec 2026, 10:49."],ok:true}],
+ k:["a user working on several websites","GA4 to show the website I switched to","I don't think a website has no data","Open GrowthHit → Website menu → Brillmark → GA4 Dashboard → then reload the browser"]},
+{id:"M1",sev:"Medium",leak:true,t:"Five “Get test ideas with Claude” buttons still live on the audit page",
+ where:"Audits → any Brillmark audit → issues list (steps 6.11, 6.12) · R1 B5",
+ exp:"Guide: test-idea buttons on an audit are desktop-only, replaced by the grey line and Open in desktop app.",
+ got:["5 enabled buttons, one per issue.","Clicking one opens the Ask Claude panel, which can't answer on the web, and shows the desktop line twice."],
+ fix:"On the web, replace each button with “Claude finds test ideas in the desktop app.” + Open in desktop app (as on the Issues cards).",
+ ev:[{h:"Ask Claude panel after a click (copied)",q:["Claude answers in the desktop app.","Claude answers in the desktop app. Press Open in desktop app to ask it there."]}],
+ k:["a web user","desktop-only actions to look desktop-only","I'm not sent to a dead end","Audits → open an audit → press Get test ideas with Claude"]},
+{id:"M2",sev:"Medium",leak:true,t:"Knowledge shows Import and a Claude “Paste or upload notes” feature on the web",
+ where:"Knowledge → Explorer toolbar and title row (steps 10.4, 10.5)",
+ exp:"Guide: Import is desktop-only and “the button is not shown” on the web. Claude features run only in the desktop app.",
+ got:["Import ⤒ (“Import markdown files into Knowledge”) is shown.","“Paste or upload notes” opens a window: “Claude turns them into Knowledge files”, with Choose a file and Turn into Knowledge files. It's not in the guide at all."],
+ fix:"Hide Import on the web. Either hide Paste or upload notes on the web or swap it for Open in desktop app; then document it.",
+ ev:[{h:"Paste or upload notes window (copied, not submitted)",q:["Give Claude your notes in any shape … Claude turns them into Knowledge files … Nothing is saved until you press Save."]}],
+ k:["a web user","the web to offer only what works there","I don't start Claude jobs that can't run","Knowledge → look at the Explorer icons and the title row"]},
+{id:"M3",sev:"Medium",t:"Data Sources says GA4 and Clarity are not connected while both dashboards show saved data",
+ where:"Data Sources list, GA4 page, Clarity page (steps 9.6–9.9) · R1 B7",
+ exp:"The web says plainly what the desktop saved and when, with one consistent status per source.",
+ got:["GA4 page shows “Needs connection” and a yellow warning, and also the green line “Connected by Deepak Singh on 7 Dec 2026”.","GA4 page sections Configuration, Sync, Used by and Danger zone all show the same single line.","List: GA4 and Clarity “Last sync: Never”; Clarity page “Nothing is saved for this workspace yet”, “Last refreshed: Never”.","Clarity Dashboard: fetched 5 days ago. GA4 Dashboard: saved 7 Dec."],
+ fix:"Fill Last sync / Last refreshed from the saved snapshots. On the web, replace “Needs connection” with “Connected in the desktop app” when a snapshot or login exists. Give each GA4 section its own content.",
+ ev:[{h:"GA4 source page, both at once (copied)",q:["Connect GA4 to turn this source on.","Data quality warning: without GA4, funnels and conversion results stay unavailable…"]},{h:"…and on the same page",q:["Saved in this workspace, encrypted. Connected by Deepak Singh on 7 Dec 2026."],ok:true}],
+ k:["an owner","Data Sources to show the real state of each source","I don't reconnect something that works","Brillmark → GA4 Dashboard (saved) → Data Sources → Connect with Google"]},
+{id:"M4",sev:"Medium",t:"Numbers disagree between screens",
+ where:"Today, Issues, Agents, audit page (steps 7.13, 11.6, 6.13) · follows R1 B4",
+ exp:"The same fact shows the same value everywhere.",
+ got:["GrowthHit Today: “None high priority”; its Issues list flags 8 cards HIGH PRIORITY (test run, TC-TD-04).","Brillmark Today: “38 · 4 high priority”; the Issues list flags 2. Review issue opens the whole page (18 issues), not the named idea. “9-field Get Started form” is WATCH in the list but High on its audit page.","Today: “No agents are set up yet”; Agents shows 9 agents, all On.","Audit summary: “Audit score 100 of 100”; the same audit's observations and History row: 86. It also says “No analytics connected” for a site with saved GA4."],
+ fix:"Use one shared priority and score function for Today, Issues and audits. Today's Agents card should read the same agent list as Agents.",
+ ev:[{h:"Today vs Issues (Brillmark)",q:["Today: Issues found 38 · 4 high priority","Issues list: 2 cards flagged HIGH PRIORITY"]}],
+ k:["a CRO lead","one set of numbers across screens","I can trust the summary","Brillmark → Today → note high-priority count and Agents card → Issues → Agents → open the /ai-website-optimization/ audit"]},
+{id:"M5",sev:"Medium",t:"Open in desktop app does nothing visible when the desktop app isn't installed",
+ where:"Every Open in desktop app button, e.g. Today (step 1.12)",
+ exp:"Guide: if nothing opens, a note says “Install or update the desktop app, then press Open in desktop app again.”",
+ got:["The cro-ai:// link fires, but no note appears (checked at 4 s and 6 s).","The user just sees nothing happen."],
+ fix:"After firing the link, if the page keeps focus for about 2 s, show the install note with a download link.",
+ ev:[],
+ k:["a web user without the desktop app","to be told why nothing opened","I know to install it","On a PC without the CRO AI desktop app → Today → Open in desktop app → wait 5 s"]},
+{id:"M6",sev:"Medium",t:"Funnels shows the same page on every stage",
+ where:"Funnels → Brillmark Main → click each stage (step 4.7)",
+ exp:"The page pill shows the picked stage's page, or “No page was saved with this funnel.”",
+ got:["“Page /about-us/” appears on Session start, Viewed /about-us/ and Completed a key event."],
+ fix:"Take the pill from the selected stage, not the funnel's biggest-drop page.",
+ ev:[],
+ k:["an analyst","each stage to show its own page","I read the funnel correctly","Brillmark → Funnels → click Session start, then Completed a key event"]},
+{id:"M7",sev:"Medium",t:"Theme setting still ignored",
+ where:"Settings → Appearance → Theme (step 14.4) · R1 B6",
+ exp:"Light makes the app light.",
+ got:["Light is selected (data-theme=\"light\") but the background is dark: rgb(27, 28, 30)."],
+ fix:"Base dark colours on the saved setting; follow the computer only when the setting is System.",
+ img:[["07-theme.jpg","Light selected, dark app (Round 1 screenshot; same result on 10 Dec)"]],
+ k:["a user","my theme choice applied","the app looks the way I set it","Computer in dark mode → Settings → Appearance → Light"]},
+{id:"L1",sev:"Low",t:"Audits sort “Page, A to Z” is out of order",
+ where:"Audits → Sort → Page, A to Z (step 6.7)",
+ exp:"Rows sorted alphabetically by the page path shown.",
+ got:["Order shown: / , /contact-us , /ai-website-optimization/ , /case-studies-client-reviews/ , /pricing/ , /pricing/."],
+ fix:"Sort on the displayed path.",
+ ev:[],
+ k:["a user","A to Z to be alphabetical","I can find a page","Audits → Sort → Page, A to Z"]},
+{id:"L2",sev:"Low",leak:true,t:"Desktop wording and raw names left on web screens",
+ where:"Clarity, Audits, Reports, Knowledge, Settings (steps 3.6, 3.9, 6.9, 5.7, 10.8, 14.10)",
+ exp:"Web copy talks about saved numbers and this browser, in plain words.",
+ got:["Clarity: “Live from Microsoft Clarity” while loading (R1, still open), and on a website with nothing saved (“test”) it stays on screen permanently (test run, TC-CL-02).","Reports weekly summary: “Unavailable until GA4 is connected” although Brillmark has saved GA4 numbers (TC-RP-11).","Clarity “Also saved” lists DeadClickCount, ExcessiveScroll, RageClickCount, ScriptErrorCount, ErrorClickCount, ScrollDepth.","Audits → How audits work: “Paste an address … Start an audit” and “GA4 is not connected … Connect GA4”.","Reports: “Who can see it: CRO team, on this computer”. Knowledge: “Saved on this Mac”.","Team: “Owner cannot be given by changing a role…” repeated under every member."],
+ fix:"Swap each line for its web version, map metric keys to plain names, and show the Team hint once.",
+ ev:[],
+ k:["a web user","copy that fits the web","I'm not told to do things I can't do here","Visit Clarity, Audits (How audits work), a page report's About, Knowledge, Settings → Team"]},
+{id:"N2",sev:"Low",isNew:true,t:"Weekly summary can be ticked for Delete and Duplicate in the Reports list",
+ where:"Reports → tick only the Weekly CRO summary row (TC-RP-05)",
+ exp:"Guide: “… so it has no file to export, copy or delete. Tick a page report instead.”",
+ got:["Ticking only the weekly row shows Duplicate and Delete enabled, with no refusal.","On the weekly page itself both are correctly greyed with the reason."],
+ fix:"Apply the same rule in the list: disable the actions (or refuse with the guide's message) when only the weekly row is ticked.",
+ ev:[],
+ k:["a user","the list to refuse what the report page refuses","I don't try to delete a generated summary","Reports → tick Weekly CRO summary only → look at the selection actions (don't press)"]},
+{id:"N3",sev:"Low",isNew:true,leak:true,t:"Today offers “Get test ideas” on the web",
+ where:"Today → “test” website → Needs attention (TC-TD-13)",
+ exp:"Claude actions on the web show the desktop line and Open in desktop app.",
+ got:["Medium row “Turn the newest audit into test ideas” with a Get test ideas button.","On the web it only opens Issues, which then says test ideas are made in the desktop app."],
+ fix:"On the web, label it “Get test ideas in desktop app” with the Open in desktop app pattern, or point to the audit.",
+ ev:[],
+ k:["a web user","buttons that do what they say","I'm not sent around in circles","Switch to “test” → Today → Get test ideas"]},
+{id:"N4",sev:"Low",isNew:true,t:"Reports says a report needs an audit when the website has audits",
+ where:"Reports → “test” website (2 audits)",
+ exp:"The empty state matches the data: page reports for its audits, or a reason why there are none.",
+ got:["“No reports yet. A report needs at least one audit, like a one-page summary of the homepage with 3 fixes.”","Audits lists 2 finished audits for the same website."],
+ fix:"Explain the real reason (for example “no page report has been made from these audits yet”).",
+ ev:[],
+ k:["a user","empty states that match my data","I know what to do next","Switch to “test” → Audits (2) → Reports"]},
+{id:"N5",sev:"Low",isNew:true,t:"The same issue card appears three times",
+ where:"Issues → GrowthHit → / (Home)",
+ exp:"Each issue appears once.",
+ got:["“No call to action bar at the bottom of the phone screen” is listed three times (scores 57, 57, 52)."],
+ fix:"De-duplicate ideas per page and title when the audit is saved, or merge them on display.",
+ ev:[],
+ k:["a CRO lead","one card per issue","the count and priorities aren't inflated","GrowthHit → Issues → Page = / (Home)"]},
+{id:"N6",sev:"Low",isNew:true,t:"Escape doesn't close the funnel “…” menu",
+ where:"Funnels → Brillmark → … on Sessions at each stage (TC-FN-04)",
+ exp:"Guide: “Press Escape on an open ... menu. Expect it closes.”",
+ got:["Menu stays open after a real Escape key press."],
+ fix:"Close the menu on Escape and return focus to the … button.",
+ ev:[],
+ k:["a keyboard user","Escape to close menus","I can keep working without the mouse","Funnels → … → Escape"]},
+{id:"N7",sev:"Low",isNew:true,t:"Focus doesn't return to “Add data source” after closing the window",
+ where:"Data Sources → Add data source → Escape (TC-DS-03)",
+ exp:"Guide: Escape closes the window and focus returns to the button.",
+ got:["Focus stays trapped inside the window while open (correct).","After Escape, focus lands on the team menu at the top of the sidebar."],
+ fix:"Remember the opener and focus it when the window closes.",
+ ev:[],
+ k:["a keyboard user","focus to come back where I was","I don't lose my place","Data Sources → Add data source → Escape → press Tab"]},
+{id:"N8",sev:"Low",isNew:true,t:"Unknown Settings section address is ignored inside the app",
+ where:"#/settings?section=… (TC-ST-01)",
+ exp:"Guide: an unknown section opens General.",
+ got:["On a fresh load ?section=nonsense opens General (correct).","Changed inside the app (from Workspace or Roles), it keeps showing the previous section."],
+ fix:"Validate the section on every route change, not only on first load.",
+ ev:[],
+ k:["a user following a link","the address to decide the section","links always land in the right place","Open Settings → Workspace → change the address to ?section=nonsense"]}
+];
+const R1=[["B1 Connect with Google","Fixed","Opens #/data-sources/ga4 and the page loads. That page's content is wrong (M3)."],
+["B2 Header shows wrong website","Not-retested","Switching Brillmark ↔ GrowthHit updated the header; the two-tab case wasn't repeated."],
+["B3 False “manifest damaged”","Not-retested","Not seen during this round."],
+["B4 Issue counts differ","Open-partly","Totals now match (13 and 38 everywhere); high-priority count and audit score still differ (M4)."],
+["B5 Get test ideas on web","Still-open","5 live buttons on the audit page (M1)."],
+["B6 Theme ignored","Still-open","Light selected, app dark (M7)."],
+["B7 Data Sources vs dashboards","Still-open","Last sync Never, Needs connection (M3)."],
+["B8 App vs guide","Still-open","Workspace theme, Clarity “Live”, Today agents card (L2, M4, guide list)."],
+["B9 Small UI issues","Not-retested","—"],
+["B10 Run an audit on Today","Fixed","Now reads “Run an audit in desktop app”."],
+["B11 No loader on website switch","Fixed","Test run: switching shows “Loading this website…” until the new data is in. GA4 still doesn't follow the switch (N1)."]];
+const RUN={Pass:57,Fail:26,Partial:14,Blocked:33,"Not run":47};
+const RUNS=[["Today",6,3,4,1,1],["GA4 Dashboard",8,2,0,1,2],["Clarity Dashboard",3,3,0,1,1],["Funnels",6,2,0,0,2],["Audits",1,4,1,8,1],["Issues",5,3,2,1,4],["Experiments",2,0,1,2,8],["Reports",6,2,1,1,2],["Data Sources",4,4,1,4,0],["Knowledge",2,2,1,1,6],["Agents",4,0,1,0,4],["Prompts & Instructions",1,0,0,5,0],["Goals",2,0,1,2,6],["Settings",2,1,1,1,6],["Whole app and web hand-off",5,0,0,5,4]];
+const P1F=[["TD-04","M4"],["TD-10","M5"],["GA-04","H1"],["GA-05","H2"],["CL-03","H4"],["FN-07","M6"],["AU-12","M4"],["AU-13","M1"],["IS-01","C1"],["IS-06","H3"],["DS-07","M3"],["KN-02","M2"],["KN-03","M2"],["ST-03","M7"]];
+const T=[[1,"Today","Partial","Tiles, Needs attention, latest audit, Ask Claude and the fold match. Open in desktop app gives no feedback (M5); Agents card contradicts Agents (M4)."],
+[2,"GA4 Dashboard","Fail","Empty state, saved numbers and Filters match exactly. Last 28 days shows wrong data (H1); period lock-up (H2)."],
+[3,"Clarity Dashboard","Fail","Overview cards and desktop-only parts correct. Page tables and More numbers missing (H4); wording (L2)."],
+[4,"Funnels","Partial","Stages, numbers and desktop hand-off correct. Same page on every stage (M6)."],
+[5,"Reports","Pass","List, selection actions without PDF, report page and weekly summary match. Undocumented Custom report; “on this computer” (L2)."],
+[6,"Audits","Partial","Web Run-an-audit card, filters and Archive/Delete menu correct. Test-idea buttons (M1); sort (L1); score 100 vs 86 (M4)."],
+[7,"Issues","Fail","Filters and totals correct. Cross-website evidence (C1); Mark as… and Review row (H3); priority count (M4)."],
+[8,"Experiments","Pass","List, filters, editor, “Saved earlier.” and Idea coach web line match."],
+[9,"Data Sources","Partial","List, web note and Add data source match; R1 B1 fixed. GA4 / Clarity status wrong (M3); CSV upload hidden in the token fold."],
+[10,"Knowledge","Partial","Read-only business profile and 19-question window match. Import and Paste notes leak (M2)."],
+[11,"Agents","Pass","9 agents, read-only Skills, Playground and Tool servers hand-offs match."],
+[12,"Prompts & Instructions","Pass","Whole screen replaced by the desktop line, word for word."],
+[13,"Goals","Pass","Conversions, open panel, Goals and conversions screen and Quick asks match; Verify event greyed."],
+[14,"Settings","Partial","Account, Approvals, Local agent, Data, Roles and web wording match. Theme ignored (M7); Workspace theme contradicts the guide table."]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const SEV=["Critical","High","Medium","Low"], col={Critical:"hi",High:"hi",Medium:"md",Low:"lo"};
+const cnt=s=>F.filter(f=>f.sev===s).length;
+document.getElementById('figs').innerHTML=[[cnt("Critical")+cnt("High"),"Critical + High"],[cnt("Medium"),"Medium"],[cnt("Low"),"Low"],[F.filter(f=>f.leak).length,"desktop-only leaks"],[T.filter(r=>r[2]==="Pass").length+" / "+T.length,"screens pass"],[R1.filter(r=>r[1]==="Fixed").length+" / "+R1.length,"R1 bugs fixed"],[RUN.Pass+" / "+(RUN.Pass+RUN.Fail+RUN.Partial),"test cases pass (of those run)"]].map(([n,l])=>`<div class="fg"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('');
+const mx=Math.max(...SEV.map(cnt));
+document.getElementById('tally').innerHTML=SEV.map(s=>`<div class="row"><span>${s}</span><div class="bar" style="width:${cnt(s)/mx*100}%;background:var(--${col[s]})${s==="High"?";opacity:.6":""}"></div><span class="n">${cnt(s)}</span></div>`).join('')+'<p style="font-size:15px;margin-top:14px">IDs: '+F.map(f=>`<a href="#${f.id}">${f.id}</a>`).join(' · ')+'</p>';
+document.getElementById('r1tbl').innerHTML=R1.map(([b,s,n])=>`<tr><td>${esc(b)}</td><td class="res ${s}">${esc(s.replace('-',' '))}</td><td>${esc(n)}</td></tr>`).join('');
+const rcol={Pass:"ok",Fail:"hi",Partial:"md",Blocked:"lo","Not run":"lo"}, rmax=Math.max(...Object.values(RUN));
+document.getElementById('runtally').innerHTML=Object.entries(RUN).map(([s,v])=>`<div class="row"><span>${s}</span><div class="bar" style="width:${v/rmax*100}%;background:var(--${rcol[s]})${s==="Not run"?";opacity:.45":""}"></div><span class="n">${v}</span></div>`).join('');
+document.getElementById('runtbl').innerHTML=RUNS.map(([s,...v])=>`<tr><td>${esc(s)}</td>${v.map((x,i)=>`<td class="${x&&i===0?'Pass':x&&i===1?'Fail':x&&i===2?'Partial':''}">${x}</td>`).join('')}</tr>`).join('');
+document.getElementById('p1').innerHTML=P1F.map(([c,b])=>`TC-${c} (<a href="#${b}">${b}</a>)`).join(', ');
+const evidence=f=>{const parts=(f.ev||[]).map(e=>`<div class="msg"><b>${esc(e.h)}</b>${e.q.map(q=>`<q class="${e.ok?'ok':''}">${esc(q)}</q>`).join('')}${e.note?`<small>${esc(e.note)}</small>`:''}</div>`).join('')+(f.img||[]).map(([s,c])=>`<figure><img src="img/${s}" alt="${esc(c)}" loading="lazy" width="1536" height="695"><figcaption>${esc(c)}</figcaption></figure>`).join('');return parts||'<div class="msg" style="color:var(--mute)">No copied text for this one: the steps on the left reproduce it in under a minute.</div>'};
+document.getElementById('list').innerHTML=F.map(f=>`<article class="find" id="${f.id}">
+ <div><span class="tag ${f.sev}">${f.sev}</span>${f.leak?'<span class="tag leak">Desktop-only on web</span>':''}${f.isNew?'<span class="tag Low" style="background:var(--zone);color:var(--ink)">NEW · test run</span>':''}<b>${f.id}</b><h3>${esc(f.t)}</h3>
+ <dl><dt>Where</dt><dd>${esc(f.where)}</dd><dt>Expected</dt><dd>${esc(f.exp)}</dd><dt>Actual</dt><dd><ul>${f.got.map(g=>`<li>${esc(g)}</li>`).join('')}</ul></dd><dt>Fix</dt><dd>${esc(f.fix)}</dd></dl></div>
+ <div>${evidence(f)}</div>
+</article>`).join('');
+const plain=f=>`Bug: ${f.id} ${f.t}\nUser story: As ${f.k[0]}, I want ${f.k[1]}, so that ${f.k[2]}.\nCurrent: ${f.got.join(' ')}\nExpected: ${f.exp}\nSteps: ${f.k[3]}\nPriority: ${f.sev}\nWhere: ${f.where}`;
+document.getElementById('tk').innerHTML=F.map((f,i)=>`<article class="tc"><span class="tag ${f.sev}">${f.sev}</span><b>${f.id}</b><h3>${esc(f.t)}</h3><dl><dt>Story</dt><dd>As ${esc(f.k[0])}, I want ${esc(f.k[1])}, so that ${esc(f.k[2])}.</dd><dt>Current</dt><dd>${esc(f.got[0])}</dd><dt>Expected</dt><dd>${esc(f.exp)}</dd><dt>Steps</dt><dd>${esc(f.k[3])}</dd><dt>Ref</dt><dd><a href="#${f.id}">#${f.id}</a></dd></dl><button type="button" data-i="${i}">Copy ticket</button></article>`).join('');
+document.getElementById('tk').addEventListener('click',async e=>{const b=e.target.closest('button[data-i]');if(!b)return;try{await navigator.clipboard.writeText(plain(F[+b.dataset.i]));b.textContent='Copied'}catch(x){b.textContent='Copy blocked: select the text'}setTimeout(()=>{b.textContent='Copy ticket'},1800)});
+document.getElementById('tbl').innerHTML=T.map(([n,s,r,t])=>`<tr><td>${n}</td><td><b>${esc(s)}</b></td><td class="res ${r}">${r}</td><td>${esc(t)}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,598 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\auk22.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Chrome",
+        "name": "Desktop Chrome",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Edge",
+        "name": "Desktop Edge",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Firefox",
+        "name": "Desktop Firefox",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Desktop Safari",
+        "name": "Desktop Safari",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Tablet 1024",
+        "name": "Tablet 1024",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Pixel 5",
+        "name": "Pixel 5",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "iPhone 12",
+        "name": "iPhone 12",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/auk22-buy-card-higher\\.spec\\.js/"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/auk/auk22-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auk22-buy-card-higher.spec.js",
+      "file": "auk22-buy-card-higher.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TC-08 Shared selection (accepted limitation of option #2): colour picked at the top is still selected at the bottom",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"topSel\":\"Sage / Ash\",\"bottomSel\":\"Sage / Ash\",\"atTop\":false}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Edge",
+              "projectName": "Desktop Edge",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 43752,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:54:39.535Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"topSel\":\"Sage / Ash\",\"bottomSel\":\"Sage / Ash\",\"atTop\":false}"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-9e6ff073ef17e1ae3e96",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 301,
+          "column": 1
+        },
+        {
+          "title": "TC-09 Early arrival (user reaches the section before the Buy Box has rendered): top place must not be empty / pop in",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"hydratedAtStart\":false,\"atTop\":true,\"s1h\":{\"block\":false,\"sectionKids\":1},\"jumps\":[]}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Edge",
+              "projectName": "Desktop Edge",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12962,
+                  "error": {
+                    "message": "Error: Buy Box content is present when it is placed at the top\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: Buy Box content is present when it is placed at the top\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:342:80",
+                    "location": {
+                      "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                      "column": 80,
+                      "line": 342
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 340 |\u001b[39m   test\u001b[33m.\u001b[39mskip(hydratedAtStart\u001b[33m,\u001b[39m \u001b[32m'Buy Box already rendered at load in this run — early-arrival case not reproduced'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 341 |\u001b[39m   expect(s1\u001b[33m.\u001b[39matTop\u001b[33m,\u001b[39m \u001b[32m'precondition: moved to top'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 342 |\u001b[39m   expect(s1h\u001b[33m.\u001b[39mblock\u001b[33m,\u001b[39m \u001b[32m'Buy Box content is present when it is placed at the top'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 343 |\u001b[39m   expect(jumps\u001b[33m.\u001b[39mfilter(j \u001b[33m=>\u001b[39m \u001b[33mMath\u001b[39m\u001b[33m.\u001b[39mabs(j\u001b[33m.\u001b[39mpx) \u001b[33m>\u001b[39m \u001b[35m40\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'no content pushed down by a late-rendered Buy Box'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 344 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 345 |\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                        "column": 80,
+                        "line": 342
+                      },
+                      "message": "Error: Buy Box content is present when it is placed at the top\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  340 |   test.skip(hydratedAtStart, 'Buy Box already rendered at load in this run — early-arrival case not reproduced');\n  341 |   expect(s1.atTop, 'precondition: moved to top').toBe(true);\n> 342 |   expect(s1h.block, 'Buy Box content is present when it is placed at the top').toBe(true);\n      |                                                                                ^\n  343 |   expect(jumps.filter(j => Math.abs(j.px) > 40), 'no content pushed down by a late-rendered Buy Box').toEqual([]);\n  344 | });\n  345 |\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:342:80"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:55:23.689Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"hydratedAtStart\":false,\"atTop\":true,\"s1h\":{\"block\":false,\"sectionKids\":1},\"jumps\":[]}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-0-cded4-ce-must-not-be-empty-pop-in-Desktop-Edge\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-0-cded4-ce-must-not-be-empty-pop-in-Desktop-Edge\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                    "column": 80,
+                    "line": 342
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-d173688b44f477b72255",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 322,
+          "column": 1
+        },
+        {
+          "title": "TC-10 Reload while scrolled past the section (scroll restored): variation still applies",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"restoredY\":10649,\"y\":10649,\"active\":false,\"bucket\":null}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Edge",
+              "projectName": "Desktop Edge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 27020,
+                  "error": {
+                    "message": "Error: variation applied for a visitor who starts below the trigger point\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                    "stack": "Error: variation applied for a visitor who starts below the trigger point\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:358:90",
+                    "location": {
+                      "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                      "column": 90,
+                      "line": 358
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 356 |\u001b[39m   note(ti\u001b[33m,\u001b[39m \u001b[32m'diag'\u001b[39m\u001b[33m,\u001b[39m { restoredY\u001b[33m:\u001b[39m y0\u001b[33m,\u001b[39m y\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39my\u001b[33m,\u001b[39m active\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mactive\u001b[33m,\u001b[39m bucket\u001b[33m:\u001b[39m s\u001b[33m.\u001b[39mbucket })\u001b[33m;\u001b[39m\n \u001b[90m 357 |\u001b[39m   \u001b[36mawait\u001b[39m ctx\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 358 |\u001b[39m   expect(s\u001b[33m.\u001b[39mactive\u001b[33m,\u001b[39m \u001b[32m'variation applied for a visitor who starts below the trigger point'\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 359 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 360 |\u001b[39m\n \u001b[90m 361 |\u001b[39m test(\u001b[32m'TC-11 Resize with Buy Box at the top: layout stays intact, no errors'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ browser }\u001b[33m,\u001b[39m ti) \u001b[33m=>\u001b[39m {\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                        "column": 90,
+                        "line": 358
+                      },
+                      "message": "Error: variation applied for a visitor who starts below the trigger point\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  356 |   note(ti, 'diag', { restoredY: y0, y: s.y, active: s.active, bucket: s.bucket });\n  357 |   await ctx.close();\n> 358 |   expect(s.active, 'variation applied for a visitor who starts below the trigger point').toBe(true);\n      |                                                                                          ^\n  359 | });\n  360 |\n  361 | test('TC-11 Resize with Buy Box at the top: layout stays intact, no errors', async ({ browser }, ti) => {\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:358:90"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:55:40.525Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"restoredY\":10649,\"y\":10649,\"active\":false,\"bucket\":null}"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-1-d1fd8-red-variation-still-applies-Desktop-Edge\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-1-d1fd8-red-variation-still-applies-Desktop-Edge\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                    "column": 90,
+                    "line": 358
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-259a08a14fa6ca5451cd",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 346,
+          "column": 1
+        },
+        {
+          "title": "TC-11 Resize with Buy Box at the top: layout stays intact, no errors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "[{\"w\":1024,\"atTop\":true,\"blockW\":1024,\"overflowX\":false},{\"w\":768,\"atTop\":true,\"blockW\":768,\"overflowX\":false},{\"w\":390,\"atTop\":true,\"blockW\":390,\"overflowX\":false},{\"w\":1440,\"atTop\":true,\"blockW\":1440,\"overflowX\":false}]"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Edge",
+              "projectName": "Desktop Edge",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27808,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:56:10.007Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "[{\"w\":1024,\"atTop\":true,\"blockW\":1024,\"overflowX\":false},{\"w\":768,\"atTop\":true,\"blockW\":768,\"overflowX\":false},{\"w\":390,\"atTop\":true,\"blockW\":390,\"overflowX\":false},{\"w\":1440,\"atTop\":true,\"blockW\":1440,\"overflowX\":false}]"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-901d1190a56ab90ea1d2",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 361,
+          "column": 1
+        },
+        {
+          "title": "TC-12 Control: Buy Box never moves; Add to Cart fires Bottom + Either only",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "diag",
+                  "description": "{\"s1\":{\"active\":false,\"atTop\":false,\"bucket\":\"1000258262\",\"markers\":0},\"s2\":{\"atTop\":false},\"goals\":[\"100038580\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true}}"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Edge",
+              "projectName": "Desktop Edge",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27207,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:56:38.069Z",
+                  "annotations": [
+                    {
+                      "type": "diag",
+                      "description": "{\"s1\":{\"active\":false,\"atTop\":false,\"bucket\":\"1000258262\",\"markers\":0},\"s2\":{\"atTop\":false},\"goals\":[\"100038580\",\"100038582\"],\"cart\":{\"yourCart\":true,\"item\":true,\"checkout\":true}}"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-2171a48b88f40604a79e",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 382,
+          "column": 1
+        },
+        {
+          "title": "TC-13 Console: no leftover debug logging from the AUK22 trigger / variation",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "logs",
+                  "description": "[\"cre-t-22-auk scroll trigger ready\",\"cre-t-22-auk scroll trigger ready\",\"cre-t-22-auk activated for 100053237\"]"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "Desktop Edge",
+              "projectName": "Desktop Edge",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 18834,
+                  "error": {
+                    "message": "Error: no cre-t-22 console logs in production\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"cre-t-22-auk scroll trigger ready\",\u001b[39m\n\u001b[31m+   \"cre-t-22-auk scroll trigger ready\",\u001b[39m\n\u001b[31m+   \"cre-t-22-auk activated for 100053237\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: no cre-t-22 console logs in production\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"cre-t-22-auk scroll trigger ready\",\u001b[39m\n\u001b[31m+   \"cre-t-22-auk scroll trigger ready\",\u001b[39m\n\u001b[31m+   \"cre-t-22-auk activated for 100053237\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:409:63",
+                    "location": {
+                      "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                      "column": 63,
+                      "line": 409
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 407 |\u001b[39m   note(ti\u001b[33m,\u001b[39m \u001b[32m'logs'\u001b[39m\u001b[33m,\u001b[39m debugLogs)\u001b[33m;\u001b[39m\n \u001b[90m 408 |\u001b[39m   \u001b[36mawait\u001b[39m ctx\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 409 |\u001b[39m   expect(debugLogs\u001b[33m,\u001b[39m \u001b[32m'no cre-t-22 console logs in production'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 410 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 411 |\u001b[39m\n \u001b[90m 412 |\u001b[39m \u001b[90m// ───────────────────────── With AUK23 (mobile) ─────────────────────────\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                        "column": 63,
+                        "line": 409
+                      },
+                      "message": "Error: no cre-t-22 console logs in production\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"cre-t-22-auk scroll trigger ready\",\u001b[39m\n\u001b[31m+   \"cre-t-22-auk scroll trigger ready\",\u001b[39m\n\u001b[31m+   \"cre-t-22-auk activated for 100053237\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  407 |   note(ti, 'logs', debugLogs);\n  408 |   await ctx.close();\n> 409 |   expect(debugLogs, 'no cre-t-22 console logs in production').toEqual([]);\n      |                                                               ^\n  410 | });\n  411 |\n  412 | // ───────────────────────── With AUK23 (mobile) ─────────────────────────\n    at D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js:409:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:57:05.293Z",
+                  "annotations": [
+                    {
+                      "type": "logs",
+                      "description": "[\"cre-t-22-auk scroll trigger ready\",\"cre-t-22-auk scroll trigger ready\",\"cre-t-22-auk activated for 100053237\"]"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-1-01060-the-AUK22-trigger-variation-Desktop-Edge\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\test-results\\auk22-buy-card-higher-TC-1-01060-the-AUK22-trigger-variation-Desktop-Edge\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                    "column": 63,
+                    "line": 409
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-27658d9f85a7b9409032",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 403,
+          "column": 1
+        },
+        {
+          "title": "TC-14 Mobile with AUK23 sticky CTA also running: CTA scrolls to a visible Add to Cart and both tests work together",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "AUK23 is mobile-only",
+                  "location": {
+                    "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                    "line": 414,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "Desktop Edge",
+              "projectName": "Desktop Edge",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 2,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-10T08:57:26.039Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "AUK23 is mobile-only",
+                      "location": {
+                        "file": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\testing\\auk22-buy-card-higher.spec.js",
+                        "line": 414,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "d19c30a0277954e5adc1-941d5c8d6274b0efa77b",
+          "file": "auk22-buy-card-higher.spec.js",
+          "line": 413,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-10T08:54:37.373Z",
+    "duration": 187267.816,
+    "expected": 3,
+    "skipped": 1,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

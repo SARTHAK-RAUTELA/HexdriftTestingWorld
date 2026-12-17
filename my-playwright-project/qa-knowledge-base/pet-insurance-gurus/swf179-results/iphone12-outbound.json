@@ -1,0 +1,232 @@
+{
+  "config": {
+    "configFile": "D:\\Installed-apps-files\\Github\\Git_repos\\HexdriftTestingWorld\\my-playwright-project\\swf179.config.js",
+    "rootDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Chrome Desktop",
+        "name": "Chrome Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Safari Desktop",
+        "name": "Safari Desktop",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome (Pixel 5)",
+        "name": "Mobile Chrome (Pixel 5)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari (iPhone 12)",
+        "name": "Mobile Safari (iPhone 12)",
+        "testDir": "D:/Installed-apps-files/Github/Git_repos/HexdriftTestingWorld/my-playwright-project/testing",
+        "testIgnore": [],
+        "testMatch": [
+          "/swf179-donation-matching-v2\\.spec\\.js/"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "qa-knowledge-base/pet-insurance-gurus/swf179-results/iphone12-outbound.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "swf179-donation-matching-v2.spec.js",
+      "file": "swf179-donation-matching-v2.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Control",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "Control-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Safari (iPhone 12)",
+                  "projectName": "Mobile Safari (iPhone 12)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10838,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:50:07.291Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-5d9c248457fddc4e853b",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 305,
+              "column": 5
+            }
+          ]
+        },
+        {
+          "title": "V2",
+          "file": "swf179-donation-matching-v2.spec.js",
+          "line": 124,
+          "column": 8,
+          "specs": [
+            {
+              "title": "V2-10 Outbound partner click fires 100034508",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "note",
+                      "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "Mobile Safari (iPhone 12)",
+                  "projectName": "Mobile Safari (iPhone 12)",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10483,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-16T06:50:18.393Z",
+                      "annotations": [
+                        {
+                          "type": "note",
+                          "description": "CTA https://go.petinsurancegurus.com/9W598/GTSC3/?sub1=Guru → goals [100034508,100034510,100034512,100034513] console [Outbound Partner Clicks - All Sources click / Outbound Partner Clicks - All Partner Logos click / Outbound Partner Clicks - All Lemonade / Outbound Partner Clicks - Lemonade Top Listing Only]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "412eb60fba84331e3fea-1591503bcb266e3a33a4",
+              "file": "swf179-donation-matching-v2.spec.js",
+              "line": 305,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-16T06:50:05.354Z",
+    "duration": 23680.074,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
